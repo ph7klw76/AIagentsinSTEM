@@ -5,6 +5,7 @@ import {setupExporter,writeActivity} from './h5p.mjs';
 const c=JSON.parse(await fs.readFile('course.config.json','utf8'));
 const preview=process.argv.includes('--local-preview');
 const output=preview?'.local/preview':'dist';
+const paper='resources/deepseek2.pdf';
 await fs.mkdir(output,{recursive:true});
 const context=await setupExporter();
 for(const lesson of c.lessons){
@@ -14,6 +15,8 @@ for(const lesson of c.lessons){
 }
 for(const name of ['index.html','style.css','app.js','favicon.svg'])await fs.copyFile(`web/${name}`,`${output}/${name}`);
 await fs.cp('web/workshop-09',`${output}/workshop-09`,{recursive:true});
+await fs.mkdir(`${output}/resources`,{recursive:true});
+await fs.copyFile(`web/${paper}`,`${output}/${paper}`);
 await fs.copyFile('course.config.json',`${output}/course.config.json`);
 if(!preview){
  await fs.mkdir('dist/captions',{recursive:true});await fs.mkdir('dist/lab',{recursive:true});await fs.mkdir('dist/evidence',{recursive:true});
@@ -22,7 +25,7 @@ if(!preview){
  await fs.copyFile('vendor/provenance.json','dist/evidence/library-provenance.json');
  let sha;try{sha=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim()}catch{sha='uncommitted'}
  const files=await fs.readdir('dist/exports');const artifacts=[];
- for(const path of ['course.config.json',...files.map(f=>`exports/${f}`),...(await fs.readdir('dist/downloads')).map(f=>`downloads/${f}`)])artifacts.push({path,sha256:crypto.createHash('sha256').update(await fs.readFile(`dist/${path}`)).digest('hex')});
+ for(const path of ['course.config.json',paper,...files.map(f=>`exports/${f}`),...(await fs.readdir('dist/downloads')).map(f=>`downloads/${f}`)])artifacts.push({path,sha256:crypto.createHash('sha256').update(await fs.readFile(`dist/${path}`)).digest('hex')});
  await fs.writeFile('dist/build-manifest.json',JSON.stringify({revision:sha,createdAt:new Date().toISOString(),basePath:c.basePath,edition:c.activeEdition,artifacts},null,2)+'\n');
  await fs.writeFile('dist/.nojekyll','');
 }
