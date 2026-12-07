@@ -15,3 +15,7 @@ Regenerate the build notebook with `python scripts/build-team-notebook.py`. Recr
 3. From the repository root run `python scripts/package-frozen.py OUTPUT_DIRECTORY` to mux and decode the H.264/AAC 1080p master and its 720p Pages delivery. The upload kit includes a WAV, SRT/VTT, thumbnail, chapters, quiz entries and checksums.
 4. Run `npm run build`, `npm test` and `node scripts/import-h5p.mjs`. After deployment run `node scripts/check-swarm-player.mjs https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/ --section11` for real playback, question pauses, feedback, replay and retries on desktop and phone. Until a matching YouTube upload has been verified, the Pages video powers the player.
 
+
+## Recorded Astra closing experiment
+
+Chapters eight and nine document one real GPT-6.2 Astra proposal and paired, fresh-context solver calls. Reproduce the independent score with `python content/lab/astra_replay.py score --record content/frozen-lecture/astra-replay.json`. The player links to the portable kit, including instructions for a new Codex run. All seven earlier chapter boundaries and three prediction pauses are preserved.

@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill,Composition,registerRoot,useCurrentFrame} from 'remotion';
 import timing from '../timing.json';
 import report from '../example-report.json';
+import astra from '../astra-replay.json';
 const ink='#f1efe5', sea='#81e2bf', gold='#ffd193', ice='#9bc9f1', grey='#a6b8c2';
 const stageTitles=[
  ['Two clocks, one frozen model','A decision becomes a trace','Who controls the answer key?'],
@@ -10,7 +11,9 @@ const stageTitles=[
  ['Change one field','Keep the parent intact','Match the edit to the error'],
  ['Same cases, same ceiling','Read the paired scores','Would you pay for another reviewer?'],
  ['Record both decisions','Move the active pointer','Reload from a fresh process'],
- ['Open the final audit','Read the transfer result','Connect a real model']
+ ['Open the final audit','Read the transfer result','Connect a real model'],
+ ['Start a read-only Astra session','Give the editor one failure','Save the candidate skill'],
+ ['Two fresh contexts','Independent scoring','Decide the next experiment']
 ];
 const short=(s:string)=>s.slice(0,10);
 const beats=timing.scenes.flatMap((s,i)=>{
@@ -28,10 +31,23 @@ const notes=[
  ['Write the reason and parent ID beside the candidate.','A matched replay can now attribute the change.','Replay with the other two mechanisms held fixed.'],
  ['Budget: at most three role calls per case.','Every attempted or missed case counts in the denominator.','The reviewer proposal changes cost while accuracy stays tied.'],
  ['Both decisions remain visible in the run log.','Only a passing candidate receives an active release.','python build_scientific_team.py inspect demo'],
- ['Selection is complete before reading these cases.','Small fixtures demonstrate the method; estimate uncertainty on larger trials.','Pin model, tools, costs and evaluation; repeat across independent runs.']
+ ['Selection is complete before reading these cases.','Small fixtures demonstrate the method; estimate uncertainty on larger trials.','Pin model, tools, costs and evaluation; repeat across independent runs.'],
+ ['In Codex: select GPT-6.2 Astra and open the editor prompt.','Request target, replacement instruction and rationale as JSON.','Keep the original skill available for the control run.'],
+ ['Each solver receives only its own skill and the same three cases.','Tolerance: 0.0005 m/s².  The 45° case tests equality.','Cost: one editor call, one call per arm. Repeat on a larger blind set.']
 ];
 function Panel({i,k,p}:{i:number,k:number,p:number}){
- const fix=report.events[0],rev=report.events[1];
+ const fix=report.events[0],rev=report.events[1]; 
+ if(i===7){
+  if(k===0)return diagram(['TRACE','ASTRA','PROPOSAL'],['one development case',astra.model,'one replacement'],1,p);
+  if(k===1)return <>{row(448,'current skill','Always use sliding friction.',true)}{row(562,'development trace','Solver: 2.356  /  Referee: 0.000 m/s²',true)}{row(676,'editor scope','Only the solver skill file',false)}</>;
+  return <>{row(448,'target',astra.proposal.target,true)}{row(562,'at or below limit','Hold equilibrium.',true)}{row(676,'above limit','Apply sliding friction.',true)}</>;
+ }
+ if(i===8){
+  if(k===0)return diagram(['PARENT','REFEREE','CANDIDATE'],['original skill','answer key stays here','edited skill'],1,p);
+  if(k===1)return <>{row(448,'Case     /     degrees','20°                 38°                 45°',false)}{row(562,'original   ·   m/s²',astra.parentResponse.accelerations.map(n=>n.toFixed(3)).join('              '),false)}{row(676,'edited      ·   m/s²',astra.candidateResponse.accelerations.map(n=>n.toFixed(3)).join('              '),true)}</>;
+  return bars('Recorded Astra responses · independently scored cases',1,3,3,' / 3',p);
+ }
+
  if(i===0)return diagram(k===2?['TEAM','TRACE','EVALUATOR']:['RUN CASE','PROPOSE','REPLAY'],k===2?['editable procedures','recorded evidence','separate permissions']:['fast clock','slow clock','slow clock'],k,p);
  if(i===1){const r=k===2?[['AGENTS.md / PROGRAM.md','Governance and budget'],['TEAM.md / ROUTER.md','Roles and routing'],['COLLABORATION.md / skills/','Messages and local procedures']]:[['demo/releases/','Content-addressed snapshots'],['demo/proposals/','One edit and its rationale'],['demo/memory/run.jsonl','Trace and release decisions']];return <>{r.map(([a,b],j)=><React.Fragment key={a}>{row(450+j*111,a,b,j===k)}</React.Fragment>)}</>}
  if(i===2){const t=report.baseline_trace;return <>{row(448,'observation',t.observation.value+'° from '+t.observation.reference,k===0)}{row(562,'solver → sliding',t.result_m_s2.toFixed(3)+' m/s²',k===1)}{row(676,'independent force balance','0.000 m/s²  ·  block stays still',k===2)}</>}
@@ -51,7 +67,7 @@ function Film({packed=false}:{packed?:boolean}){
  <g opacity={.55+.45*p} transform={'translate(0 '+(1-p)*12+')'}><Panel i={i} k={k} p={p}/></g>
  <path d="M98 790 H1822" stroke="#405766" strokeWidth="2"/>
  {txt(98,871,notes[i][k],35,k===1?ink:gold,i===1&&k===0||i===5&&k===2)}
- {timing.scenes.map((s,j)=><rect key={s.start} x={100+j*247} y="975" width="221" height="8" fill={j<=i?sea:'#314956'}/>)}
+ {timing.scenes.slice(0,i<7?7:9).map((s,j)=><rect key={s.start} x={100+j*(i<7?247:191)} y="975" width={i<7?221:173} height="8" fill={j<=i?sea:'#314956'}/>)}
  </svg></AbsoluteFill>
 }
 registerRoot(()=> <><Composition id="FrozenScientificAgent" component={Film} durationInFrames={timing.frames} fps={30} width={1920} height={1080}/><Composition id="AnimatedBeats" component={Film} defaultProps={{packed:true}} durationInFrames={beats.length*24} fps={30} width={1920} height={1080}/></>);

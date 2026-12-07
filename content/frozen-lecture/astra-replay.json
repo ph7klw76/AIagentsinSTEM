@@ -1,0 +1,51 @@
+{
+  "model": "gpt-6.2-astra",
+  "method": "Recorded Codex calls in three isolated contexts. One proposal, one parent replay and one candidate replay. Tools disabled by instruction. Each replay received three cases together and only its assigned skill. No final-test or referee answers were provided to the replay solvers.",
+  "parentInstruction": "For a body released from rest, apply kinetic friction along the incline.",
+  "developmentTrace": {
+    "angleDegrees": 30,
+    "reference": "horizontal",
+    "massKg": 2,
+    "staticCoefficient": 0.65,
+    "kineticCoefficient": 0.3,
+    "predictedAcceleration": 2.356,
+    "refereeAcceleration": 0
+  },
+  "proposal": {
+    "target": "skills/solver/SKILL.md",
+    "instruction": "For a body released from rest, compare the magnitude of the net force along the incline before friction with the maximum static friction μₛN. If the force is at or below that limit, static friction balances it and acceleration is zero. If it exceeds the limit, apply kinetic friction of magnitude μₖN opposite the direction of sliding.",
+    "rationale": "At 30°, balancing gravity requires a friction-to-normal-force ratio of tan(30°) ≈ 0.577, below the static coefficient of 0.65. Static friction therefore holds the body at rest, consistent with the referee’s zero acceleration."
+  },
+  "cases": [
+    [
+      20,
+      0.65,
+      0.1
+    ],
+    [
+      38,
+      0.65,
+      0.1
+    ],
+    [
+      45,
+      1,
+      0.1
+    ]
+  ],
+  "parentResponse": {
+    "accelerations": [
+      2.433,
+      5.267,
+      6.243
+    ]
+  },
+  "candidateResponse": {
+    "accelerations": [
+      0,
+      5.267,
+      0
+    ]
+  },
+  "roundingDecimals": 3
+}
