@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import AdmZip from 'adm-zip';
 import {writeActivity} from './h5p.mjs';
 
 export async function frozenLesson(){
@@ -17,6 +18,12 @@ export async function buildFrozen(context,output,{localMediaUrl}={}){
  await fs.cp('web/lesson-11',dir,{recursive:true});
  await fs.copyFile('content/frozen-lecture/example-report.json',dir+'/example-report.json');
  for(const name of ['frozen-scientific-agents.ipynb','scientific_agent_lab.py','build_scientific_team.py','build-scientific-team.ipynb'])await fs.copyFile('content/lab/'+name,dir+'/'+name);
+ const kit=new AdmZip();
+ for(const [source,name] of [['content/frozen-lecture/astra-guide.md','README.md'],['content/frozen-lecture/astra-replay.json','astra-replay.json'],['content/lab/astra_replay.py','astra_replay.py']]){
+  kit.addFile(name,await fs.readFile(source));
+ }
+ await fs.writeFile(dir+'/astra-skill-replay.zip',kit.toBuffer());
+ await fs.copyFile('content/frozen-lecture/astra-replay.json',dir+'/astra-replay.json');
  if(localMediaUrl)lesson.captionUrl=new URL('frozen.vtt',localMediaUrl).href;
  await writeActivity(lesson,context,{prefix:output,localMediaUrl});
  const url=lesson.youtubeId?'https://youtu.be/'+lesson.youtubeId:'build-scientific-intelligence-720p.mp4';

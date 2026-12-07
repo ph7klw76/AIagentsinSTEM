@@ -1,6 +1,6 @@
 {
   "fps": 30,
-  "frames": 7986,
+  "frames": 10695,
   "scenes": [
     {
       "start": 0,
@@ -43,6 +43,18 @@
       "hold": 7961,
       "end": 7986,
       "title": "Test what transferred"
+    },
+    {
+      "start": 7986,
+      "hold": 9260,
+      "end": 9285,
+      "title": "Ask Astra for one skill edit"
+    },
+    {
+      "start": 9285,
+      "hold": 10670,
+      "end": 10695,
+      "title": "Test the Astra edit"
     }
   ],
   "cues": [
@@ -340,6 +352,121 @@
       "start": 7772,
       "end": 7945,
       "text": "The evidence you want is a change you can reload, and an improvement that follows it to new work."
+    },
+    {
+      "start": 8001,
+      "end": 8158,
+      "text": "Here is how to put that loop into practice with OpenAI\u2019s Astra model in Codex."
+    },
+    {
+      "start": 8166,
+      "end": 8219,
+      "text": "Start a fresh read-only session."
+    },
+    {
+      "start": 8227,
+      "end": 8362,
+      "text": "Give Astra just the current solver instruction and the failed development trace."
+    },
+    {
+      "start": 8370,
+      "end": 8493,
+      "text": "Ask for one replacement instruction, its target file, and a reason."
+    },
+    {
+      "start": 8501,
+      "end": 8577,
+      "text": "Keep the test cases in a separate workspace."
+    },
+    {
+      "start": 8593,
+      "end": 8716,
+      "text": "In our recorded run, the old skill always applied sliding friction."
+    },
+    {
+      "start": 8724,
+      "end": 8817,
+      "text": "Astra proposed a change to the solver skill file."
+    },
+    {
+      "start": 8825,
+      "end": 8964,
+      "text": "Its instruction says to compare the applied force with the static limit first."
+    },
+    {
+      "start": 8972,
+      "end": 9034,
+      "text": "It explicitly includes equality."
+    },
+    {
+      "start": 9042,
+      "end": 9104,
+      "text": "Save that response as a candidate."
+    },
+    {
+      "start": 9112,
+      "end": 9173,
+      "text": "The editor has made a proposal."
+    },
+    {
+      "start": 9181,
+      "end": 9244,
+      "text": "It still needs independent testing."
+    },
+    {
+      "start": 9300,
+      "end": 9405,
+      "text": "Start two fresh Astra sessions with identical settings."
+    },
+    {
+      "start": 9413,
+      "end": 9520,
+      "text": "Give one the original skill and the other the new instruction."
+    },
+    {
+      "start": 9528,
+      "end": 9742,
+      "text": "Give both the same three unseen cases, request numerical answers, and keep the answer key out of both prompts."
+    },
+    {
+      "start": 9750,
+      "end": 9856,
+      "text": "Now score their recorded responses with the Python referee."
+    },
+    {
+      "start": 9872,
+      "end": 9952,
+      "text": "The original skill passed one case out of three."
+    },
+    {
+      "start": 9960,
+      "end": 10118,
+      "text": "The edited skill passed all three, including the equality boundary and the sliding control."
+    },
+    {
+      "start": 10126,
+      "end": 10196,
+      "text": "Each solver used one call for its batch."
+    },
+    {
+      "start": 10204,
+      "end": 10271,
+      "text": "The proposal also cost one call."
+    },
+    {
+      "start": 10279,
+      "end": 10366,
+      "text": "That is enough to keep the candidate for a larger trial."
+    },
+    {
+      "start": 10374,
+      "end": 10500,
+      "text": "Three cases and one run do not establish a general learning effect."
+    },
+    {
+      "start": 10508,
+      "end": 10654,
+      "text": "Download the record under the player to reproduce the score and design the next test."
     }
   ]
 }

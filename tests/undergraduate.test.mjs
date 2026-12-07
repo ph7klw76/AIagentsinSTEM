@@ -30,3 +30,19 @@ test('undergraduate force cases and three prediction holds match the delivered e
  }
 });
 
+
+test('Astra replay kit reproduces the blind trial and preserves earlier quiz pauses',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const zip=new AdmZip('dist/lesson-11/astra-skill-replay.zip');
+ const record=JSON.parse(zip.readAsText('astra-replay.json'));
+ assert.equal(record.model,'gpt-6.2-astra');
+ assert.equal(record.proposal.target,'skills/solver/SKILL.md');
+ assert.equal(zip.readAsText('astra_replay.py'),await fs.readFile('content/lab/astra_replay.py','utf8'));
+ const report=JSON.parse(execFileSync('python',['content/lab/astra_replay.py','score','--record','content/frozen-lecture/astra-replay.json'],{encoding:'utf8'}));
+ assert.deepEqual(report.parent.passes,[false,true,false]);
+ assert.deepEqual(report.candidate.passes,[true,true,true]);
+ const lesson=await frozenLesson();
+ assert.deepEqual(lesson.questions.map(q=>q.time),[34.2,111.2,182.2]);
+ assert.equal(lesson.chapters[7].time,266.2);
+ assert.equal(lesson.chapters[8].label,'Test the Astra edit');
+});

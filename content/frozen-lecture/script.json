@@ -49,6 +49,20 @@
         "Reserve fresh cases for a final audit after selecting the release. Compare the starting and active policies on those cases. Preserve the scores and the costs, including any losses. The small deterministic runner makes the release mechanism inspectable. It does not establish that a language model learned autonomously.",
         "To test a real frozen model, replace the demonstration solver with a pinned model adapter. Give parent and candidate the same tool permissions, budgets and evaluation protocol. Repeat across independent runs, report variation, and keep the final test set sealed during development. The evidence you want is a change you can reload, and an improvement that follows it to new work."
       ]
+    },
+    {
+      "title": "Ask Astra for one skill edit",
+      "lines": [
+        "Here is how to put that loop into practice with OpenAI’s Astra model in Codex. Start a fresh read-only session. Give Astra just the current solver instruction and the failed development trace. Ask for one replacement instruction, its target file, and a reason. Keep the test cases in a separate workspace.",
+        "In our recorded run, the old skill always applied sliding friction. Astra proposed a change to the solver skill file. Its instruction says to compare the applied force with the static limit first. It explicitly includes equality. Save that response as a candidate. The editor has made a proposal. It still needs independent testing."
+      ]
+    },
+    {
+      "title": "Test the Astra edit",
+      "lines": [
+        "Start two fresh Astra sessions with identical settings. Give one the original skill and the other the new instruction. Give both the same three unseen cases, request numerical answers, and keep the answer key out of both prompts. Now score their recorded responses with the Python referee.",
+        "The original skill passed one case out of three. The edited skill passed all three, including the equality boundary and the sliding control. Each solver used one call for its batch. The proposal also cost one call. That is enough to keep the candidate for a larger trial. Three cases and one run do not establish a general learning effect. Download the record under the player to reproduce the score and design the next test."
+      ]
     }
   ],
   "questions": [
