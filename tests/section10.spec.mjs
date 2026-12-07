@@ -1,0 +1,21 @@
+import {test,expect} from '@playwright/test';
+test('section 10 prediction, source data, retry and film selection',async({page})=>{
+ await page.goto('/AIagentsinSTEM/lesson-10/');
+ const reveal=page.locator('#reveal');
+ await expect(reveal).toBeDisabled();
+ await expect(page.locator('#results')).toBeHidden();
+ await page.locator('#guess').selectOption('lower');
+ await reveal.click();
+ await expect(page.locator('#feedback')).toContainText('0.9844 GPa at round 32');
+ await expect(page.locator('#reading')).toContainText('1.3727 GPa');
+ await page.locator('#size').selectOption('256');
+ await page.locator('#round').press('End');
+ await expect(page.locator('#reading')).toContainText('1.6183 GPa');
+ await page.locator('#retry').click();
+ await expect(reveal).toBeDisabled();
+ await expect(page.locator('#results')).toBeHidden();
+ await expect(page.locator('#clip option')).toHaveCount(6);
+ await page.locator('#clip').selectOption('3');
+ await expect(page.locator('#research-video')).toHaveAttribute('src',/Network_256Agent_32Round.mp4$/);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+});
