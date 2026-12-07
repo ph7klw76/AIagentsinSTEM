@@ -10,3 +10,16 @@ form.addEventListener('submit',event=>{
 });
 form.addEventListener('change',()=>{result.textContent='';});
 
+
+document.querySelector('#copy-master').addEventListener('click',async()=>{
+ const prompt=document.querySelector('#master-text');
+ const status=document.querySelector('#copy-status');
+ try{
+  await navigator.clipboard.writeText(prompt.textContent);
+  status.textContent='Complete prompt copied.';
+ }catch{
+  const range=document.createRange();range.selectNodeContents(prompt);
+  const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+  status.textContent='Prompt selected. Use your device’s Copy command.';
+ }
+});

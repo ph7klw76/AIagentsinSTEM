@@ -46,3 +46,17 @@ test('Astra replay kit reproduces the blind trial and preserves earlier quiz pau
  assert.equal(lesson.chapters[7].time,266.2);
  assert.equal(lesson.chapters[8].label,'Test the Astra edit');
 });
+
+test('section 11 materials ship the complete prompt, executable references and eight ablations',async()=>{
+ const zip=new AdmZip('dist/lesson-11/section-11-materials.zip');
+ const prompt=await fs.readFile('docs/section-11/codex-master-prompt.md','utf8');
+ assert.equal(zip.readAsText('docs/section-11/codex-master-prompt.md'),prompt);
+ assert.equal(await fs.readFile('dist/lesson-11/codex-master-prompt.md','utf8'),prompt);
+ const {execFileSync}=await import('node:child_process');
+ const report=JSON.parse(execFileSync('python',['content/lab/physics_benchmark.py'],{encoding:'utf8'}));
+ assert.equal(report.ablations.length,8);
+ assert.equal(report.ablations[7].mean_absolute_error_m_s2,0);
+ assert.equal(report.rc_handoff_transfer.True.correct,3);
+ assert.equal(report.rc_handoff_transfer.False.correct,2);
+ for(const path of ['docs/section-11/evolution-pseudocode.md','docs/section-11/team-protocols.md','content/lab/physics_benchmark.py','docs/section-11/skill-revisions/candidate/skills/solver/SKILL.md'])assert.ok(zip.getEntry(path),path);
+});

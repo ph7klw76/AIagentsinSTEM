@@ -3,3 +3,5 @@
 
 .chapter pre{background:#102d38;color:#edf5ec;padding:1rem;overflow-x:auto}.chapter select{max-width:100%;font:inherit}.chapter #proposal-outcome{font-weight:600}
 .chapter fieldset{min-inline-size:0}.chapter #field{width:100%}
+
+#master-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:26rem}
