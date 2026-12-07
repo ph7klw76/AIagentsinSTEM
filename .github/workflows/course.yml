@@ -31,6 +31,15 @@ jobs:
         run: node scripts/publication-check.mjs
       - name: Canonical scientific model and actual desktop notebook
         run: python scripts/execute-notebook.py
+      - name: Render the section 10 course-hosted edition while YouTube publication is pending
+        run: |
+          if python -c "import json,sys; sys.exit(bool(json.load(open('content/swarm-lecture/edition.json'))['youtubeId']))"; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+            python scripts/swarm-assets.py
+            python scripts/swarm_video.py
+            mkdir -p dist/lesson-10
+            cp .local/swarm/upload/Section_10_How_a_Swarm_Learns_1080p.mp4 dist/lesson-10/swarm.mp4
+          fi
       - name: Native H5P and Lumi HTML
         run: npm run build
       - run: npm test

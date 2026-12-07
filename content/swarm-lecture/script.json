@@ -1,0 +1,140 @@
+{
+  "title": "How a swarm learns from experiments",
+  "scenes": [
+    {
+      "title": "One question for a swarm",
+      "focus": "What would count as a discovery?",
+      "visual": "intro",
+      "lines": [
+        "Imagine giving a hundred scientists the same notebook on their first day. By the end of a month, would you rather have a hundred copies of one answer, or several ways to measure something nobody knew how to describe?",
+        "In this experiment the question is mechanical. Given the arrangement of atoms in a crystal, can we predict how much stress it carries when it is deformed? Follow one idea from an atomic neighborhood to a measured prediction error."
+      ]
+    },
+    {
+      "title": "A crystal becomes an experiment",
+      "focus": "Atomic arrangement → deformation → reference stress",
+      "visual": "apparatus",
+      "lines": [
+        "Picture two crystals under the same strain. One has missing atoms clustered into a void. In the other, extra atoms crowd their neighbors. Equal strain need not produce equal stress.",
+        "The researchers use an interatomic potential, trained on quantum calculations, inside an atomistic simulator. It supplies a reference stress for each configuration. The swarm can design computational experiments and compare candidates against that reference.",
+        "Before looking at the results, predict which test would tell you more. Should a proposed law explain the crystals used to fit it, or predict stresses for crystals deliberately held aside?"
+      ]
+    },
+    {
+      "title": "What a useful measurement buys",
+      "focus": "Test a structural feature on unseen configurations",
+      "visual": "network",
+      "lines": [
+        "The held-aside crystals give the stronger test of generalization. A formula can fit its training examples by remembering peculiarities that disappear on the next crystal.",
+        "Watch the network change. The animation comes from the authors' recorded run. Connections help us follow a shared scientific workspace. They do not, by themselves, tell us which idea is physically right.",
+        "One agent might measure how crowded an atom is compared with its neighbors. Another can reuse that measurement in a stress law. A third can probe configurations where the law fails. The useful object moving between them is a reproducible measurement."
+      ]
+    },
+    {
+      "title": "Why identical agents diverge",
+      "focus": "Common starting point · different experimental histories",
+      "visual": "traits",
+      "lines": [
+        "The base model begins the same across agents. Their experimental histories diverge. One finds useful structural measurements, another gets better at combining those measurements into equations. The system can adjust preferences among available roles.",
+        "There are two kinds of learned memory. Shared updates compress experience across the group. A smaller personal adapter records experience specific to an individual agent.",
+        "Predict what happens if every personal update is forced to be exactly the same as the shared update. Which kind of information becomes harder to preserve?"
+      ]
+    },
+    {
+      "title": "Keeping a shared and a personal component",
+      "focus": "Project the personal update away from the shared directions",
+      "visual": "projection",
+      "lines": [
+        "The individual differences become harder to preserve in those updates. Imagine a horizontal arrow representing a shared direction in parameter space. A proposed personal update points diagonally. Remove its horizontal component. The vertical component remains available for a specialist.",
+        "This two-dimensional picture illustrates a projection. The actual system uses low-rank weight updates in a much larger space. Orthogonality constrains update directions. Whether earlier knowledge is retained still needs an empirical test.",
+        "A common scratchboard lets agents leave useful features and open problems for others. The score for a proposed expression weighs prediction quality against complexity. Agreement among agents alone cannot make a poor stress prediction accurate."
+      ]
+    },
+    {
+      "title": "Follow the held-out error",
+      "focus": "128 agents · recorded trajectory · error in gigapascals",
+      "visual": "graph1",
+      "lines": [
+        "Now follow the reported mean absolute error. Take the difference between a predicted stress and its simulation reference, ignore the sign, and average across evaluation cases. A lower value is better.",
+        "The starting error is about six point eight nine gigapascals. At round four it is about one point six three. At round thirty-two it is just under one. The selected expression has gained predictive power on this benchmark.",
+        "Make one last prediction. After sixteen more rounds of experimentation, must the held-out error be lower?"
+      ]
+    },
+    {
+      "title": "The later round is less accurate",
+      "focus": "Round 32 · 0.9844 GPa     Round 48 · 1.3727 GPa",
+      "visual": "graph2",
+      "lines": [
+        "No. In the released data the error rises from about zero point nine eight at round thirty-two to one point three seven gigapascals at round forty-eight. More experiments can change which features and terms survive.",
+        "The authors identify round thirty-two through cross-validation. Choosing a checkpoint after looking for the lowest test error would make that test less independent. Use validation data to choose, then evaluate the chosen law on a separate test set.",
+        "The second animation shows a larger population. To credit better performance to agent count alone, we would also need matched compute budgets, repeated seeds, and the same evaluation cases."
+      ]
+    },
+    {
+      "title": "Design the next test",
+      "focus": "Keep the compute budget fixed. Change one mechanism.",
+      "visual": "compare",
+      "lines": [
+        "What has this swarm actually demonstrated? It can propose ways to describe simulated crystals, share those measurements, and discover compact expressions that predict simulated stress. A physical specimen introduces uncertainties that this benchmark cannot settle.",
+        "Try the two recorded trajectories in section ten. Choose one mechanism to remove, such as personal memory. Keep the simulator, data split, and total computation fixed. Write down the result that would change your mind before you run the comparison.",
+        "The original research animations and data are by Markus J. Buehler and the Laboratory for Atomistic and Molecular Mechanics at M I T. The course page links the code and both complete run records."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "S10-Q1",
+      "scene": 1,
+      "review": 0,
+      "prompt": "Which comparison best tests a stress law’s generalization?",
+      "answers": [
+        {
+          "text": "Predict stresses on reserved crystal configurations.",
+          "correct": true,
+          "feedback": "Reserved cases test transfer beyond the fit."
+        },
+        {
+          "text": "Refit and report the error on the same crystals.",
+          "correct": false,
+          "feedback": "Training error can hide memorization."
+        }
+      ]
+    },
+    {
+      "id": "S10-Q2",
+      "scene": 3,
+      "review": 2,
+      "prompt": "What would identical personal and shared updates make harder to retain?",
+      "answers": [
+        {
+          "text": "Agent-specific experience in the adapters.",
+          "correct": true,
+          "feedback": "Individual histories need room to differ."
+        },
+        {
+          "text": "The numerical units of the reference stresses.",
+          "correct": false,
+          "feedback": "Changing parameter directions does not redefine stress units."
+        }
+      ]
+    },
+    {
+      "id": "S10-Q3",
+      "scene": 5,
+      "review": 4,
+      "prompt": "Must the round-48 held-out error beat round 32?",
+      "answers": [
+        {
+          "text": "No. Later model selection can worsen held-out predictions.",
+          "correct": true,
+          "feedback": "An evolving law has no guarantee of monotone test performance."
+        },
+        {
+          "text": "Yes. The error must fall after every round.",
+          "correct": false,
+          "feedback": "More observations do not guarantee lower test error at every checkpoint."
+        }
+      ]
+    }
+  ]
+}

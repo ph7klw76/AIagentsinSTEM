@@ -1,0 +1,411 @@
+{
+  "fps": 30,
+  "frames": 10229,
+  "scenes": [
+    {
+      "start": 0,
+      "hold": 825,
+      "end": 850,
+      "title": "One question for a swarm"
+    },
+    {
+      "start": 850,
+      "hold": 2053,
+      "end": 2188,
+      "title": "A crystal becomes an experiment"
+    },
+    {
+      "start": 2188,
+      "hold": 3398,
+      "end": 3423,
+      "title": "What a useful measurement buys"
+    },
+    {
+      "start": 3423,
+      "hold": 4556,
+      "end": 4691,
+      "title": "Why identical agents diverge"
+    },
+    {
+      "start": 4691,
+      "hold": 6240,
+      "end": 6265,
+      "title": "Keeping a shared and a personal component"
+    },
+    {
+      "start": 6265,
+      "hold": 7331,
+      "end": 7466,
+      "title": "Follow the held-out error"
+    },
+    {
+      "start": 7466,
+      "hold": 8753,
+      "end": 8778,
+      "title": "The later round is less accurate"
+    },
+    {
+      "start": 8778,
+      "hold": 10204,
+      "end": 10229,
+      "title": "Design the next test"
+    }
+  ],
+  "cues": [
+    {
+      "start": 15,
+      "end": 141,
+      "text": "Imagine giving a hundred scientists the same notebook on their first day."
+    },
+    {
+      "start": 149,
+      "end": 388,
+      "text": "By the end of a month, would you rather have a hundred copies of one answer, or several ways to measure something nobody knew how to describe?"
+    },
+    {
+      "start": 404,
+      "end": 490,
+      "text": "In this experiment the question is mechanical."
+    },
+    {
+      "start": 498,
+      "end": 672,
+      "text": "Given the arrangement of atoms in a crystal, can we predict how much stress it carries when it is deformed?"
+    },
+    {
+      "start": 680,
+      "end": 809,
+      "text": "Follow one idea from an atomic neighborhood to a measured prediction error."
+    },
+    {
+      "start": 865,
+      "end": 939,
+      "text": "Picture two crystals under the same strain."
+    },
+    {
+      "start": 947,
+      "end": 1027,
+      "text": "One has missing atoms clustered into a void."
+    },
+    {
+      "start": 1035,
+      "end": 1116,
+      "text": "In the other, extra atoms crowd their neighbors."
+    },
+    {
+      "start": 1124,
+      "end": 1201,
+      "text": "Equal strain need not produce equal stress."
+    },
+    {
+      "start": 1217,
+      "end": 1433,
+      "text": "The researchers use an interatomic potential, trained on quantum calculations, inside an atomistic simulator."
+    },
+    {
+      "start": 1441,
+      "end": 1532,
+      "text": "It supplies a reference stress for each configuration."
+    },
+    {
+      "start": 1540,
+      "end": 1706,
+      "text": "The swarm can design computational experiments and compare candidates against that reference."
+    },
+    {
+      "start": 1722,
+      "end": 1829,
+      "text": "Before looking at the results, predict which test would tell you more."
+    },
+    {
+      "start": 1837,
+      "end": 2037,
+      "text": "Should a proposed law explain the crystals used to fit it, or predict stresses for crystals deliberately held aside?"
+    },
+    {
+      "start": 2203,
+      "end": 2328,
+      "text": "The held-aside crystals give the stronger test of generalization."
+    },
+    {
+      "start": 2336,
+      "end": 2529,
+      "text": "A formula can fit its training examples by remembering peculiarities that disappear on the next crystal."
+    },
+    {
+      "start": 2545,
+      "end": 2590,
+      "text": "Watch the network change."
+    },
+    {
+      "start": 2598,
+      "end": 2687,
+      "text": "The animation comes from the authors' recorded run."
+    },
+    {
+      "start": 2695,
+      "end": 2790,
+      "text": "Connections help us follow a shared scientific workspace."
+    },
+    {
+      "start": 2798,
+      "end": 2912,
+      "text": "They do not, by themselves, tell us which idea is physically right."
+    },
+    {
+      "start": 2928,
+      "end": 3057,
+      "text": "One agent might measure how crowded an atom is compared with its neighbors."
+    },
+    {
+      "start": 3065,
+      "end": 3149,
+      "text": "Another can reuse that measurement in a stress law."
+    },
+    {
+      "start": 3157,
+      "end": 3253,
+      "text": "A third can probe configurations where the law fails."
+    },
+    {
+      "start": 3261,
+      "end": 3382,
+      "text": "The useful object moving between them is a reproducible measurement."
+    },
+    {
+      "start": 3438,
+      "end": 3523,
+      "text": "The base model begins the same across agents."
+    },
+    {
+      "start": 3531,
+      "end": 3600,
+      "text": "Their experimental histories diverge."
+    },
+    {
+      "start": 3608,
+      "end": 3800,
+      "text": "One finds useful structural measurements, another gets better at combining those measurements into equations."
+    },
+    {
+      "start": 3808,
+      "end": 3913,
+      "text": "The system can adjust preferences among available roles."
+    },
+    {
+      "start": 3929,
+      "end": 3983,
+      "text": "There are two kinds of learned memory."
+    },
+    {
+      "start": 3991,
+      "end": 4080,
+      "text": "Shared updates compress experience across the group."
+    },
+    {
+      "start": 4088,
+      "end": 4247,
+      "text": "A smaller personal adapter records experience specific to an individual agent."
+    },
+    {
+      "start": 4263,
+      "end": 4443,
+      "text": "Predict what happens if every personal update is forced to be exactly the same as the shared update."
+    },
+    {
+      "start": 4451,
+      "end": 4540,
+      "text": "Which kind of information becomes harder to preserve?"
+    },
+    {
+      "start": 4706,
+      "end": 4831,
+      "text": "The individual differences become harder to preserve in those updates."
+    },
+    {
+      "start": 4839,
+      "end": 4995,
+      "text": "Imagine a horizontal arrow representing a shared direction in parameter space."
+    },
+    {
+      "start": 5003,
+      "end": 5087,
+      "text": "A proposed personal update points diagonally."
+    },
+    {
+      "start": 5095,
+      "end": 5158,
+      "text": "Remove its horizontal component."
+    },
+    {
+      "start": 5166,
+      "end": 5273,
+      "text": "The vertical component remains available for a specialist."
+    },
+    {
+      "start": 5289,
+      "end": 5385,
+      "text": "This two-dimensional picture illustrates a projection."
+    },
+    {
+      "start": 5393,
+      "end": 5531,
+      "text": "The actual system uses low-rank weight updates in a much larger space."
+    },
+    {
+      "start": 5539,
+      "end": 5622,
+      "text": "Orthogonality constrains update directions."
+    },
+    {
+      "start": 5630,
+      "end": 5755,
+      "text": "Whether earlier knowledge is retained still needs an empirical test."
+    },
+    {
+      "start": 5771,
+      "end": 5932,
+      "text": "A common scratchboard lets agents leave useful features and open problems for others."
+    },
+    {
+      "start": 5940,
+      "end": 6084,
+      "text": "The score for a proposed expression weighs prediction quality against complexity."
+    },
+    {
+      "start": 6092,
+      "end": 6224,
+      "text": "Agreement among agents alone cannot make a poor stress prediction accurate."
+    },
+    {
+      "start": 6280,
+      "end": 6361,
+      "text": "Now follow the reported mean absolute error."
+    },
+    {
+      "start": 6369,
+      "end": 6610,
+      "text": "Take the difference between a predicted stress and its simulation reference, ignore the sign, and average across evaluation cases."
+    },
+    {
+      "start": 6618,
+      "end": 6668,
+      "text": "A lower value is better."
+    },
+    {
+      "start": 6684,
+      "end": 6795,
+      "text": "The starting error is about six point eight nine gigapascals."
+    },
+    {
+      "start": 6803,
+      "end": 6884,
+      "text": "At round four it is about one point six three."
+    },
+    {
+      "start": 6892,
+      "end": 6967,
+      "text": "At round thirty-two it is just under one."
+    },
+    {
+      "start": 6975,
+      "end": 7098,
+      "text": "The selected expression has gained predictive power on this benchmark."
+    },
+    {
+      "start": 7114,
+      "end": 7162,
+      "text": "Make one last prediction."
+    },
+    {
+      "start": 7170,
+      "end": 7315,
+      "text": "After sixteen more rounds of experimentation, must the held-out error be lower?"
+    },
+    {
+      "start": 7481,
+      "end": 7502,
+      "text": "No."
+    },
+    {
+      "start": 7510,
+      "end": 7775,
+      "text": "In the released data the error rises from about zero point nine eight at round thirty-two to one point three seven gigapascals at round forty-eight."
+    },
+    {
+      "start": 7783,
+      "end": 7886,
+      "text": "More experiments can change which features and terms survive."
+    },
+    {
+      "start": 7902,
+      "end": 8016,
+      "text": "The authors identify round thirty-two through cross-validation."
+    },
+    {
+      "start": 8024,
+      "end": 8198,
+      "text": "Choosing a checkpoint after looking for the lowest test error would make that test less independent."
+    },
+    {
+      "start": 8206,
+      "end": 8361,
+      "text": "Use validation data to choose, then evaluate the chosen law on a separate test set."
+    },
+    {
+      "start": 8377,
+      "end": 8471,
+      "text": "The second animation shows a larger population."
+    },
+    {
+      "start": 8479,
+      "end": 8737,
+      "text": "To credit better performance to agent count alone, we would also need matched compute budgets, repeated seeds, and the same evaluation cases."
+    },
+    {
+      "start": 8793,
+      "end": 8863,
+      "text": "What has this swarm actually demonstrated?"
+    },
+    {
+      "start": 8871,
+      "end": 9142,
+      "text": "It can propose ways to describe simulated crystals, share those measurements, and discover compact expressions that predict simulated stress."
+    },
+    {
+      "start": 9150,
+      "end": 9302,
+      "text": "A physical specimen introduces uncertainties that this benchmark cannot settle."
+    },
+    {
+      "start": 9318,
+      "end": 9413,
+      "text": "Try the two recorded trajectories in section ten."
+    },
+    {
+      "start": 9421,
+      "end": 9531,
+      "text": "Choose one mechanism to remove, such as personal memory."
+    },
+    {
+      "start": 9539,
+      "end": 9659,
+      "text": "Keep the simulator, data split, and total computation fixed."
+    },
+    {
+      "start": 9667,
+      "end": 9796,
+      "text": "Write down the result that would change your mind before you run the comparison."
+    },
+    {
+      "start": 9812,
+      "end": 10073,
+      "text": "The original research animations and data are by Markus J Buehler and the Laboratory for Atomistic and Molecular Mechanics at M I T."
+    },
+    {
+      "start": 10081,
+      "end": 10188,
+      "text": "The course page links the code and both complete run records."
+    }
+  ]
+}

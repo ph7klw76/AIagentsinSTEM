@@ -1,4 +1,12 @@
 const get = id => document.getElementById(id);
+const lecture = get('swarm-player');
+if (lecture) addEventListener('message', event => {
+ const message=event.data;
+ if (event.origin===location.origin && event.source===lecture.contentWindow &&
+     message?.channel==='stem-h5p-v1' && message.lesson==='10' && message.kind==='resize' &&
+     Number.isFinite(message.height) && message.height>100 && message.height<4000)
+   lecture.style.height=message.height+'px';
+});
 const clips = [
  ['Anim_CoEvolution_128Agent_48Round','128 agents · specialization across 48 rounds','Compare changes in role preferences with the spread of personal weight updates.'],
  ['Anim_SwarmWorld_Network_128Agent_48Round','128 agents · discovery network','Follow connections among agents and the tools or laws that others reuse.'],
