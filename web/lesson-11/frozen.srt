@@ -1,0 +1,168 @@
+1
+00:00:00,500 --> 00:00:05,567
+A two kilogram block rests on a ramp tilted thirty degrees above the horizontal.
+
+2
+00:00:05,833 --> 00:00:08,033
+Imagine releasing it without a push.
+
+3
+00:00:08,300 --> 00:00:15,233
+Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves.
+
+4
+00:00:15,767 --> 00:00:19,267
+The static friction coefficient is zero point six five.
+
+5
+00:00:19,533 --> 00:00:22,200
+The kinetic coefficient is zero point three.
+
+6
+00:00:22,467 --> 00:00:27,433
+Which comparison should a mechanics specialist make before calculating acceleration?
+
+7
+00:00:32,967 --> 00:00:36,700
+The downhill component of weight is nine point eight one newtons.
+
+8
+00:00:36,967 --> 00:00:41,367
+The surfaces can supply a little over eleven newtons of static friction.
+
+9
+00:00:41,633 --> 00:00:44,067
+They only need to supply nine point eight one.
+
+10
+00:00:44,333 --> 00:00:45,700
+The block stays still.
+
+11
+00:00:46,233 --> 00:00:47,733
+Watch the ramp steepen.
+
+12
+00:00:48,000 --> 00:00:52,167
+The downhill demand rises and the available static friction falls.
+
+13
+00:00:52,433 --> 00:00:55,500
+Just above thirty-three degrees the balance fails.
+
+14
+00:00:55,767 --> 00:01:00,100
+Only then does the sliding equation apply to a block released from rest.
+
+15
+00:01:00,367 --> 00:01:04,033
+Revising this decision rule is an individual skill change.
+
+16
+00:01:05,900 --> 00:01:08,200
+Now the block is already sliding downward.
+
+17
+00:01:08,467 --> 00:01:11,967
+A geometry specialist sends the message, thirty degrees.
+
+18
+00:01:12,233 --> 00:01:15,333
+The mechanics specialist knows the correct force law.
+
+19
+00:01:15,600 --> 00:01:18,000
+Does it have enough information to use that law?
+
+20
+00:01:18,533 --> 00:01:21,467
+One diagram measures the angle from the floor.
+
+21
+00:01:21,733 --> 00:01:23,767
+The other measures it from the vertical.
+
+22
+00:01:24,033 --> 00:01:30,067
+Before the result appears, decide what the message must include to make the calculation reproducible.
+
+23
+00:01:35,600 --> 00:01:39,633
+Thirty degrees from vertical means sixty degrees above horizontal.
+
+24
+00:01:39,900 --> 00:01:51,667
+With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference.
+
+25
+00:01:52,200 --> 00:01:55,667
+Replay the two messages with exactly the same solver.
+
+26
+00:01:55,933 --> 00:02:00,200
+The change in its answer isolates the information supplied at the handoff.
+
+27
+00:02:00,467 --> 00:02:06,000
+Include the value, unit and reference direction, and record the assumed direction of sliding.
+
+28
+00:02:07,867 --> 00:02:13,933
+Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass.
+
+29
+00:02:14,200 --> 00:02:17,300
+The string passes over a two kilogram solid disk.
+
+30
+00:02:17,567 --> 00:02:19,833
+The string stays taut and does not slip.
+
+31
+00:02:20,100 --> 00:02:22,367
+The axle has negligible friction.
+
+32
+00:02:22,900 --> 00:02:25,800
+As the hanging mass descends, the disk speeds up.
+
+33
+00:02:26,067 --> 00:02:29,967
+Predict which string tension must be larger to provide its torque.
+
+34
+00:02:30,233 --> 00:02:33,400
+What would the team lose by treating this disk as massless?
+
+35
+00:02:38,933 --> 00:02:41,367
+The hanging side has the larger tension.
+
+36
+00:02:41,633 --> 00:02:46,600
+Some of the released gravitational energy becomes rotational kinetic energy.
+
+37
+00:02:46,867 --> 00:02:52,767
+The acceleration falls from three point nine two to three point two seven metres per second squared.
+
+38
+00:02:53,033 --> 00:02:56,333
+A rotational specialist can flag the missing inertia.
+
+39
+00:02:56,867 --> 00:03:02,933
+To test recruitment, run the old and revised policies on the same fresh cases with the same budget.
+
+40
+00:03:03,200 --> 00:03:05,500
+Record the error and the extra calls.
+
+41
+00:03:05,767 --> 00:03:10,033
+These mechanics examples demonstrate how to test a proposed change.
+
+42
+00:03:10,300 --> 00:03:17,300
+Evidence of learning would require a retained change that improves later performance with the model weights held fixed.
+

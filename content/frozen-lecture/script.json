@@ -1,0 +1,100 @@
+{
+  "title": "Can a physics team learn with frozen model weights?",
+  "scenes": [
+    {
+      "title": "Will the block move?",
+      "lines": [
+        "A two kilogram block rests on a ramp tilted thirty degrees above the horizontal. Imagine releasing it without a push. Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves.",
+        "The static friction coefficient is zero point six five. The kinetic coefficient is zero point three. Which comparison should a mechanics specialist make before calculating acceleration?"
+      ]
+    },
+    {
+      "title": "Test the friction regime",
+      "lines": [
+        "The downhill component of weight is nine point eight one newtons. The surfaces can supply a little over eleven newtons of static friction. They only need to supply nine point eight one. The block stays still.",
+        "Watch the ramp steepen. The downhill demand rises and the available static friction falls. Just above thirty-three degrees the balance fails. Only then does the sliding equation apply to a block released from rest. Revising this decision rule is an individual skill change."
+      ]
+    },
+    {
+      "title": "Which thirty degrees?",
+      "lines": [
+        "Now the block is already sliding downward. A geometry specialist sends the message, thirty degrees. The mechanics specialist knows the correct force law. Does it have enough information to use that law?",
+        "One diagram measures the angle from the floor. The other measures it from the vertical. Before the result appears, decide what the message must include to make the calculation reproducible."
+      ]
+    },
+    {
+      "title": "Replay the message",
+      "lines": [
+        "Thirty degrees from vertical means sixty degrees above horizontal. With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference.",
+        "Replay the two messages with exactly the same solver. The change in its answer isolates the information supplied at the handoff. Include the value, unit and reference direction, and record the assumed direction of sliding."
+      ]
+    },
+    {
+      "title": "Does the pulley matter?",
+      "lines": [
+        "Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass. The string passes over a two kilogram solid disk. The string stays taut and does not slip. The axle has negligible friction.",
+        "As the hanging mass descends, the disk speeds up. Predict which string tension must be larger to provide its torque. What would the team lose by treating this disk as massless?"
+      ]
+    },
+    {
+      "title": "What counts as learning?",
+      "lines": [
+        "The hanging side has the larger tension. Some of the released gravitational energy becomes rotational kinetic energy. The acceleration falls from three point nine two to three point two seven metres per second squared. A rotational specialist can flag the missing inertia.",
+        "To test recruitment, run the old and revised policies on the same fresh cases with the same budget. Record the error and the extra calls. These mechanics examples demonstrate how to test a proposed change. Evidence of learning would require a retained change that improves later performance with the model weights held fixed."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "scene": 0,
+      "id": "S11-Q1",
+      "prompt": "Which quantity should the solver compare with the downhill weight component?",
+      "answers": [
+        {
+          "text": "Maximum available static friction.",
+          "correct": true,
+          "feedback": "The comparison determines whether equilibrium is possible at release."
+        },
+        {
+          "text": "Kinetic friction for a sliding block.",
+          "correct": false,
+          "feedback": "First establish whether the surfaces begin sliding."
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "id": "S11-Q2",
+      "prompt": "Which handoff makes a reported angle usable here?",
+      "answers": [
+        {
+          "text": "Value, unit and the line from which the angle is measured.",
+          "correct": true,
+          "feedback": "The solver can now convert the observation to its horizontal-reference convention."
+        },
+        {
+          "text": "A value in degrees alone.",
+          "correct": false,
+          "feedback": "Both diagrams use degrees. Their reference lines differ."
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "id": "S11-Q3",
+      "prompt": "As the hanging mass accelerates downward, how do the tensions compare?",
+      "answers": [
+        {
+          "text": "The tension on the hanging side is larger.",
+          "correct": true,
+          "feedback": "A nonzero tension difference supplies the disk’s angular acceleration."
+        },
+        {
+          "text": "The tensions are equal because the string is massless.",
+          "correct": false,
+          "feedback": "Equal tensions would give this disk zero net torque."
+        }
+      ]
+    }
+  ]
+}

@@ -3,9 +3,12 @@ import {chromium} from 'playwright';
 import {expect} from '@playwright/test';
 import {readSwarmLesson} from './swarm-lesson.mjs';
 
-const lesson = await readSwarmLesson();
+import {frozenLesson} from './frozen-lesson.mjs';
+const section11=process.argv.includes('--section11');
+const standalone=process.argv.includes('--standalone');
+const lesson = section11 ? await frozenLesson() : await readSwarmLesson();
 const url = process.argv[2];
-if (!url) throw Error('Supply the URL of the section 10 page to exercise.');
+if (!url) throw Error('Supply the URL of the lesson to exercise.');
 const browser = await chromium.launch({executablePath:process.env.CHROME_PATH || undefined});
 try {
  for (const width of [1280,390]) {
@@ -20,10 +23,10 @@ try {
    }
   }
   await page.goto(url, {waitUntil:'domcontentloaded'});
-  const player = page.frameLocator('#swarm-player');
+  const player = standalone ? page : page.frameLocator(section11 ? '#frozen-player' : '#swarm-player');
   const root = player.locator('body');
   await player.getByRole('button',{name:'Play (k)',exact:true}).click();
-  const video = lesson.youtubeId
+  const video = lesson.youtubeId && !process.argv.includes('--local-media')
     ? player.frameLocator('iframe[id^="h5p-youtube-"]').locator('video').first()
     : player.locator('video');
   const state=()=>video.evaluate(v=>({time:v.currentTime,paused:v.paused,width:v.videoWidth,duration:v.duration}));
@@ -70,6 +73,14 @@ try {
    await player.getByText('You got 1 out of 1 points',{exact:true}).waitFor();
    await player.getByRole('button',{name:/Continue with video/}).click();
    console.log(width,q.id,actual.time.toFixed(2),'s: pause, feedback, review, retry, 1/1');
+  }
+  if(section11){
+   await root.evaluate((el,duration)=>{const iv=el.ownerDocument.defaultView.H5P.instances[0];iv.seek(duration-5);iv.play();},lesson.frames/30);
+   await player.locator('.h5p-interaction.h5p-end-summary').press('Enter');
+   await player.getByRole('radio',{name:lesson.question.answers.find(a=>a.correct).text,exact:true}).check();
+   await player.getByRole('radio',{name:'Preserve inputs, versions, assumptions and outputs so another scientist can check the claim.',exact:true}).check();
+   await player.getByRole('button',{name:/Continue$/}).click();
+   console.log(width,'Summary passed');
   }
   await page.close();
  }

@@ -1,0 +1,254 @@
+{
+  "fps": 30,
+  "frames": 5960,
+  "scenes": [
+    {
+      "start": 0,
+      "hold": 839,
+      "end": 974,
+      "title": "Will the block move?"
+    },
+    {
+      "start": 974,
+      "hold": 1937,
+      "end": 1962,
+      "title": "Test the friction regime"
+    },
+    {
+      "start": 1962,
+      "hold": 2718,
+      "end": 2853,
+      "title": "Which thirty degrees?"
+    },
+    {
+      "start": 2853,
+      "hold": 3796,
+      "end": 3821,
+      "title": "Replay the message"
+    },
+    {
+      "start": 3821,
+      "hold": 4618,
+      "end": 4753,
+      "title": "Does the pulley matter?"
+    },
+    {
+      "start": 4753,
+      "hold": 5935,
+      "end": 5960,
+      "title": "What counts as learning?"
+    }
+  ],
+  "cues": [
+    {
+      "start": 15,
+      "end": 167,
+      "text": "A two kilogram block rests on a ramp tilted thirty degrees above the horizontal."
+    },
+    {
+      "start": 175,
+      "end": 241,
+      "text": "Imagine releasing it without a push."
+    },
+    {
+      "start": 249,
+      "end": 457,
+      "text": "Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves."
+    },
+    {
+      "start": 473,
+      "end": 578,
+      "text": "The static friction coefficient is zero point six five."
+    },
+    {
+      "start": 586,
+      "end": 666,
+      "text": "The kinetic coefficient is zero point three."
+    },
+    {
+      "start": 674,
+      "end": 823,
+      "text": "Which comparison should a mechanics specialist make before calculating acceleration?"
+    },
+    {
+      "start": 989,
+      "end": 1101,
+      "text": "The downhill component of weight is nine point eight one newtons."
+    },
+    {
+      "start": 1109,
+      "end": 1241,
+      "text": "The surfaces can supply a little over eleven newtons of static friction."
+    },
+    {
+      "start": 1249,
+      "end": 1322,
+      "text": "They only need to supply nine point eight one."
+    },
+    {
+      "start": 1330,
+      "end": 1371,
+      "text": "The block stays still."
+    },
+    {
+      "start": 1387,
+      "end": 1432,
+      "text": "Watch the ramp steepen."
+    },
+    {
+      "start": 1440,
+      "end": 1565,
+      "text": "The downhill demand rises and the available static friction falls."
+    },
+    {
+      "start": 1573,
+      "end": 1665,
+      "text": "Just above thirty-three degrees the balance fails."
+    },
+    {
+      "start": 1673,
+      "end": 1803,
+      "text": "Only then does the sliding equation apply to a block released from rest."
+    },
+    {
+      "start": 1811,
+      "end": 1921,
+      "text": "Revising this decision rule is an individual skill change."
+    },
+    {
+      "start": 1977,
+      "end": 2046,
+      "text": "Now the block is already sliding downward."
+    },
+    {
+      "start": 2054,
+      "end": 2159,
+      "text": "A geometry specialist sends the message, thirty degrees."
+    },
+    {
+      "start": 2167,
+      "end": 2260,
+      "text": "The mechanics specialist knows the correct force law."
+    },
+    {
+      "start": 2268,
+      "end": 2340,
+      "text": "Does it have enough information to use that law?"
+    },
+    {
+      "start": 2356,
+      "end": 2444,
+      "text": "One diagram measures the angle from the floor."
+    },
+    {
+      "start": 2452,
+      "end": 2513,
+      "text": "The other measures it from the vertical."
+    },
+    {
+      "start": 2521,
+      "end": 2702,
+      "text": "Before the result appears, decide what the message must include to make the calculation reproducible."
+    },
+    {
+      "start": 2868,
+      "end": 2989,
+      "text": "Thirty degrees from vertical means sixty degrees above horizontal."
+    },
+    {
+      "start": 2997,
+      "end": 3350,
+      "text": "With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference."
+    },
+    {
+      "start": 3366,
+      "end": 3470,
+      "text": "Replay the two messages with exactly the same solver."
+    },
+    {
+      "start": 3478,
+      "end": 3606,
+      "text": "The change in its answer isolates the information supplied at the handoff."
+    },
+    {
+      "start": 3614,
+      "end": 3780,
+      "text": "Include the value, unit and reference direction, and record the assumed direction of sliding."
+    },
+    {
+      "start": 3836,
+      "end": 4018,
+      "text": "Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass."
+    },
+    {
+      "start": 4026,
+      "end": 4119,
+      "text": "The string passes over a two kilogram solid disk."
+    },
+    {
+      "start": 4127,
+      "end": 4195,
+      "text": "The string stays taut and does not slip."
+    },
+    {
+      "start": 4203,
+      "end": 4271,
+      "text": "The axle has negligible friction."
+    },
+    {
+      "start": 4287,
+      "end": 4374,
+      "text": "As the hanging mass descends, the disk speeds up."
+    },
+    {
+      "start": 4382,
+      "end": 4499,
+      "text": "Predict which string tension must be larger to provide its torque."
+    },
+    {
+      "start": 4507,
+      "end": 4602,
+      "text": "What would the team lose by treating this disk as massless?"
+    },
+    {
+      "start": 4768,
+      "end": 4841,
+      "text": "The hanging side has the larger tension."
+    },
+    {
+      "start": 4849,
+      "end": 4998,
+      "text": "Some of the released gravitational energy becomes rotational kinetic energy."
+    },
+    {
+      "start": 5006,
+      "end": 5183,
+      "text": "The acceleration falls from three point nine two to three point two seven metres per second squared."
+    },
+    {
+      "start": 5191,
+      "end": 5290,
+      "text": "A rotational specialist can flag the missing inertia."
+    },
+    {
+      "start": 5306,
+      "end": 5488,
+      "text": "To test recruitment, run the old and revised policies on the same fresh cases with the same budget."
+    },
+    {
+      "start": 5496,
+      "end": 5565,
+      "text": "Record the error and the extra calls."
+    },
+    {
+      "start": 5573,
+      "end": 5701,
+      "text": "These mechanics examples demonstrate how to test a proposed change."
+    },
+    {
+      "start": 5709,
+      "end": 5919,
+      "text": "Evidence of learning would require a retained change that improves later performance with the model weights held fixed."
+    }
+  ]
+}
