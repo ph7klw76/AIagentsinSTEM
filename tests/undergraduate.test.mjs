@@ -19,7 +19,7 @@ test('undergraduate force cases and three prediction holds match the delivered e
  const lesson=await frozenLesson();
  const iv=JSON.parse(new AdmZip('dist/downloads/lesson-11.h5p').readAsText('content/content.json')).interactiveVideo;
  assert.equal(iv.video.files[0].path,lesson.mediaUrl||'https://www.youtube.com/watch?v='+lesson.youtubeId);
- assert.equal(iv.assets.bookmarks.length,6);
+ assert.equal(iv.assets.bookmarks.length,lesson.chapters.length);
  const timing=JSON.parse(await fs.readFile('content/frozen-lecture/timing.json','utf8'));
  assert.equal(iv.assets.interactions.length,3);
  for(const [i,q] of iv.assets.interactions.entries()){

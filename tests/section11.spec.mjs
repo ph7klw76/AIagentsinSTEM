@@ -1,6 +1,12 @@
 import {test,expect} from '@playwright/test';
 test('section 11 prediction, parameter limits, reading, retry and lab links',async({page})=>{
  await page.goto('/AIagentsinSTEM/lesson-11/',{waitUntil:'domcontentloaded'});
+ await page.getByRole('button',{name:'Compare matched replays'}).click();
+ await expect(page.locator('#proposal-outcome')).toContainText('PROMOTE. Correct cases: 1 → 3');
+ await page.locator('#field').selectOption('extra_review');
+ await page.locator('#predict').selectOption('reject');
+ await page.getByRole('button',{name:'Compare matched replays'}).click();
+ await expect(page.locator('#proposal-outcome')).toContainText('REJECT. Correct cases: 3 → 3');
  await expect(page.locator('#result')).toBeHidden();
  await page.getByLabel('It slides immediately.').check();
  await page.getByRole('button',{name:'Test my prediction'}).click();
@@ -24,9 +30,9 @@ test('section 11 prediction, parameter limits, reading, retry and lab links',asy
  await page.getByRole('link',{name:'Read the undergraduate lecture notes'}).click();
  await expect(page.getByRole('heading',{name:/27\. Research literature/})).toBeAttached();
 });
-test('section 11 notebook executes in a fresh Pyodide kernel',async({page},info)=>{
+for(const notebook of ['build-scientific-team','frozen-scientific-agents']) test('section 11 executes '+notebook+' in a fresh Pyodide kernel',async({page},info)=>{
  test.skip(info.project.name!=='desktop');test.setTimeout(200000);
- await page.goto('/AIagentsinSTEM/lite/lab/index.html?path=frozen-scientific-agents.ipynb');
+ await page.goto('/AIagentsinSTEM/lite/lab/index.html?path='+notebook+'.ipynb');
  const idle=page.getByRole('button',{name:/^Python \(Pyodide\)\s*\|\s*Idle$/});
  await expect.poll(async()=>{
   const dialog=page.locator('.jp-Dialog').filter({hasText:'Select Kernel'});
@@ -37,6 +43,6 @@ test('section 11 notebook executes in a fresh Pyodide kernel',async({page},info)
  await page.getByRole('menuitem',{name:'Run All Cells',exact:true}).click();
  await expect(page.locator('.jp-OutputArea-output').filter({hasText:'REPLAY_COMPLETE'})).toBeVisible({timeout:65000});
  const output=(await page.locator('.jp-OutputArea-output').allTextContents()).join(' ');
- expect(output).toContain('3.27');expect(output).toContain("extra calls");expect(output).not.toContain('Traceback');
+ if(notebook.startsWith('build')){expect(output).toContain('promote');expect(output).toContain('reject');}else{expect(output).toContain('3.27');expect(output).toContain('extra calls');}expect(output).not.toContain('Traceback');
 });
 

@@ -1,0 +1,27 @@
+{
+  "master": "Build_Self_Evolving_Scientific_Intelligence_1080p.mp4",
+  "frames": 7986,
+  "fps": 30,
+  "duration": 266.2,
+  "sha256": "dab9b2d0976dfd8064cbe6ba0c7231c08377667c715cdeb52b6f35bf69aeb3ec",
+  "fullDecode": "passed",
+  "questions": [
+    {
+      "id": "S11-Q1",
+      "pauseSeconds": 34.2,
+      "reviewFrame": 0
+    },
+    {
+      "id": "S11-Q2",
+      "pauseSeconds": 111.2,
+      "reviewFrame": 2381
+    },
+    {
+      "id": "S11-Q3",
+      "pauseSeconds": 182.2,
+      "reviewFrame": 4462
+    }
+  ],
+  "pagesFile": "build-scientific-intelligence-720p.mp4",
+  "pagesSha256": "297c60ed340f188f53ad48644f4bd588b9b62cc45807abc00aa652944fa8fceb"
+}

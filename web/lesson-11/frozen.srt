@@ -1,168 +1,236 @@
 1
-00:00:00,500 --> 00:00:05,567
-A two kilogram block rests on a ramp tilted thirty degrees above the horizontal.
+00:00:00,500 --> 00:00:06,900
+How do you build a scientific team that improves between assignments while its language model stays frozen?
 
 2
-00:00:05,833 --> 00:00:08,033
-Imagine releasing it without a push.
+00:00:07,167 --> 00:00:08,567
+Start with two clocks.
 
 3
-00:00:08,300 --> 00:00:15,233
-Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves.
+00:00:08,833 --> 00:00:12,967
+On the fast clock, agents solve one case and record their decisions.
 
 4
-00:00:15,767 --> 00:00:19,267
-The static friction coefficient is zero point six five.
+00:00:13,233 --> 00:00:19,033
+On the slow clock, a reviewer can change a reusable instruction, handoff, or recruitment rule.
 
 5
-00:00:19,533 --> 00:00:22,200
-The kinetic coefficient is zero point three.
+00:00:19,300 --> 00:00:22,100
+The next session loads the accepted version.
 
 6
-00:00:22,467 --> 00:00:27,433
-Which comparison should a mechanics specialist make before calculating acceleration?
+00:00:22,633 --> 00:00:26,100
+Draw a boundary around the evaluator and its answer key.
 
 7
-00:00:32,967 --> 00:00:36,700
-The downhill component of weight is nine point eight one newtons.
+00:00:26,367 --> 00:00:33,467
+If the team can edit everything in this diagram, what stops it from improving its score simply by changing the grading rule?
 
 8
-00:00:36,967 --> 00:00:41,367
-The surfaces can supply a little over eleven newtons of static friction.
+00:00:39,000 --> 00:00:42,167
+Keep the evaluator outside the team's edit permissions.
 
 9
-00:00:41,633 --> 00:00:44,067
-They only need to supply nine point eight one.
+00:00:42,433 --> 00:00:46,733
+Download the starter from this lesson and run the Python command on screen.
 
 10
-00:00:44,333 --> 00:00:45,700
-The block stays still.
+00:00:47,000 --> 00:00:51,000
+It creates a release store, a proposal directory, and a memory log.
 
 11
-00:00:46,233 --> 00:00:47,733
-Watch the ramp steepen.
+00:00:51,267 --> 00:00:52,767
+Open the first release.
 
 12
-00:00:48,000 --> 00:00:52,167
-The downhill demand rises and the available static friction falls.
+00:00:53,033 --> 00:00:58,433
+Its policies specify a solver rule, an observation contract, and a recruitment rule.
 
 13
-00:00:52,433 --> 00:00:55,500
-Just above thirty-three degrees the balance fails.
+00:00:58,967 --> 00:01:02,700
+In a larger team, put immutable governance in the agents file.
 
 14
-00:00:55,767 --> 00:01:00,100
-Only then does the sliding equation apply to a block released from rest.
+00:01:02,967 --> 00:01:10,267
+Put objectives and budgets in the program file, roles in the team file, and routing and message formats in their own files.
 
 15
-00:01:00,367 --> 00:01:04,033
-Revising this decision rule is an individual skill change.
+00:01:10,533 --> 00:01:12,767
+A role's skill file tells it how to work.
 
 16
-00:01:05,900 --> 00:01:08,200
-Now the block is already sliding downward.
+00:01:13,033 --> 00:01:18,000
+Give each run a release identifier so you can reconstruct exactly what it loaded.
 
 17
-00:01:08,467 --> 00:01:11,967
-A geometry specialist sends the message, thirty degrees.
+00:01:19,867 --> 00:01:22,367
+Follow one small physics case through the runner.
 
 18
-00:01:12,233 --> 00:01:15,333
-The mechanics specialist knows the correct force law.
+00:01:22,633 --> 00:01:27,767
+An observer passes a thirty degree slope, measured from horizontal, to a solver.
 
 19
-00:01:15,600 --> 00:01:18,000
-Does it have enough information to use that law?
+00:01:28,033 --> 00:01:30,833
+The release tells the solver to use sliding friction.
 
 20
-00:01:18,533 --> 00:01:21,467
-One diagram measures the angle from the floor.
+00:01:31,100 --> 00:01:33,367
+It reports a positive acceleration.
 
 21
-00:01:21,733 --> 00:01:23,767
-The other measures it from the vertical.
+00:01:33,633 --> 00:01:37,733
+An independent check finds that static friction can hold the block still.
 
 22
-00:01:24,033 --> 00:01:30,067
-Before the result appears, decide what the message must include to make the calculation reproducible.
+00:01:38,267 --> 00:01:40,500
+Look at the trace before changing the team.
 
 23
-00:01:35,600 --> 00:01:39,633
-Thirty degrees from vertical means sixty degrees above horizontal.
+00:01:40,767 --> 00:01:43,333
+The angle and its reference arrived intact.
 
 24
-00:01:39,900 --> 00:01:51,667
-With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference.
+00:01:43,600 --> 00:01:47,200
+The wrong answer first appears at the solver's choice of regime.
 
 25
-00:01:52,200 --> 00:01:55,667
-Replay the two messages with exactly the same solver.
+00:01:47,467 --> 00:01:50,400
+Which single edit would let you test that diagnosis?
 
 26
-00:01:55,933 --> 00:02:00,200
-The change in its answer isolates the information supplied at the handoff.
+00:01:55,933 --> 00:01:57,600
+Change just the solver rule.
 
 27
-00:02:00,467 --> 00:02:06,000
-Include the value, unit and reference direction, and record the assumed direction of sliding.
+00:01:57,867 --> 00:02:02,133
+Have it check whether static friction can hold before choosing a sliding model.
 
 28
-00:02:07,867 --> 00:02:13,933
-Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass.
+00:02:02,400 --> 00:02:05,867
+Record the parent release, the field to change, and the reason.
 
 29
-00:02:14,200 --> 00:02:17,300
-The string passes over a two kilogram solid disk.
+00:02:06,133 --> 00:02:08,200
+Write the proposal beside the release.
 
 30
-00:02:17,567 --> 00:02:19,833
-The string stays taut and does not slip.
+00:02:08,467 --> 00:02:10,600
+Leave the parent available for a replay.
 
 31
-00:02:20,100 --> 00:02:22,367
-The axle has negligible friction.
+00:02:11,133 --> 00:02:13,700
+A different trace would call for a different edit.
 
 32
-00:02:22,900 --> 00:02:25,800
-As the hanging mass descends, the disk speeds up.
+00:02:13,967 --> 00:02:17,067
+A missing reference belongs in the message contract.
 
 33
-00:02:26,067 --> 00:02:29,967
-Predict which string tension must be larger to provide its torque.
+00:02:17,333 --> 00:02:22,767
+A calculation that genuinely needs an absent specialty belongs in the recruitment rule.
 
 34
-00:02:30,233 --> 00:02:33,400
-What would the team lose by treating this disk as massless?
+00:02:23,033 --> 00:02:27,367
+Replaying one change at a time lets you tell these explanations apart.
 
 35
-00:02:38,933 --> 00:02:41,367
-The hanging side has the larger tension.
+00:02:29,233 --> 00:02:34,600
+Run the parent and candidate against the same validation cases with the same call ceiling.
 
 36
-00:02:41,633 --> 00:02:46,600
-Some of the released gravitational energy becomes rotational kinetic energy.
+00:02:34,867 --> 00:02:36,300
+Open the comparison.
 
 37
-00:02:46,867 --> 00:02:52,767
-The acceleration falls from three point nine two to three point two seven metres per second squared.
+00:02:36,567 --> 00:02:39,667
+Count correct answers, attempted cases and calls.
 
 38
-00:02:53,033 --> 00:02:56,333
-A rotational specialist can flag the missing inertia.
+00:02:39,933 --> 00:02:43,233
+An unanswered case still belongs in the denominator.
 
 39
-00:02:56,867 --> 00:03:02,933
-To test recruitment, run the old and revised policies on the same fresh cases with the same budget.
+00:02:43,500 --> 00:02:47,667
+A gain on one case cannot compensate for breaking a protected case.
 
 40
-00:03:03,200 --> 00:03:05,500
-Record the error and the extra calls.
+00:02:48,200 --> 00:02:50,133
+Now consider another proposal.
 
 41
-00:03:05,767 --> 00:03:10,033
-These mechanics examples demonstrate how to test a proposed change.
+00:02:50,400 --> 00:02:55,700
+It recruits an extra reviewer for every case and produces exactly the same answers.
 
 42
-00:03:10,300 --> 00:03:17,300
-Evidence of learning would require a retained change that improves later performance with the model weights held fixed.
+00:02:55,967 --> 00:03:00,533
+Should the release pointer move when the score is tied and the team costs more to run?
+
+43
+00:03:06,067 --> 00:03:07,767
+Reject the extra reviewer.
+
+44
+00:03:08,033 --> 00:03:09,900
+Keep the cheaper release active.
+
+45
+00:03:10,167 --> 00:03:15,800
+For the solver fix, the runner first checks improvement, coverage, budget and the protected case.
+
+46
+00:03:16,067 --> 00:03:22,500
+When those checks pass, it fingerprints the candidate's contents and atomically replaces the active pointer.
+
+47
+00:03:22,767 --> 00:03:24,833
+Read the log to see both decisions.
+
+48
+00:03:25,367 --> 00:03:28,300
+Start a fresh process and run the inspect command.
+
+49
+00:03:28,567 --> 00:03:30,400
+It follows the pointer on disk.
+
+50
+00:03:30,667 --> 00:03:38,300
+That reload distinguishes a persistent procedure from a correction that survived only inside yesterday's conversation.
+
+51
+00:03:40,167 --> 00:03:44,367
+Reserve fresh cases for a final audit after selecting the release.
+
+52
+00:03:44,633 --> 00:03:47,833
+Compare the starting and active policies on those cases.
+
+53
+00:03:48,100 --> 00:03:51,467
+Preserve the scores and the costs, including any losses.
+
+54
+00:03:51,733 --> 00:03:56,267
+The small deterministic runner makes the release mechanism inspectable.
+
+55
+00:03:56,533 --> 00:04:00,300
+It does not establish that a language model learned autonomously.
+
+56
+00:04:00,833 --> 00:04:06,533
+To test a real frozen model, replace the demonstration solver with a pinned model adapter.
+
+57
+00:04:06,800 --> 00:04:11,900
+Give parent and candidate the same tool permissions, budgets and evaluation protocol.
+
+58
+00:04:12,167 --> 00:04:18,800
+Repeat across independent runs, report variation, and keep the final test set sealed during development.
+
+59
+00:04:19,067 --> 00:04:24,833
+The evidence you want is a change you can reload, and an improvement that follows it to new work.
 

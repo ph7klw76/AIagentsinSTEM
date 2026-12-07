@@ -1,254 +1,345 @@
 {
   "fps": 30,
-  "frames": 5960,
+  "frames": 7986,
   "scenes": [
     {
       "start": 0,
-      "hold": 839,
-      "end": 974,
-      "title": "Will the block move?"
+      "hold": 1020,
+      "end": 1155,
+      "title": "Draw the trust boundary"
     },
     {
-      "start": 974,
-      "hold": 1937,
-      "end": 1962,
-      "title": "Test the friction regime"
+      "start": 1155,
+      "hold": 2356,
+      "end": 2381,
+      "title": "Create a runnable workspace"
     },
     {
-      "start": 1962,
-      "hold": 2718,
-      "end": 2853,
-      "title": "Which thirty degrees?"
+      "start": 2381,
+      "hold": 3328,
+      "end": 3463,
+      "title": "Run one case and keep the trace"
     },
     {
-      "start": 2853,
-      "hold": 3796,
-      "end": 3821,
-      "title": "Replay the message"
+      "start": 3463,
+      "hold": 4437,
+      "end": 4462,
+      "title": "Propose one reversible edit"
     },
     {
-      "start": 3821,
-      "hold": 4618,
-      "end": 4753,
-      "title": "Does the pulley matter?"
+      "start": 4462,
+      "hold": 5432,
+      "end": 5567,
+      "title": "Replay both releases"
     },
     {
-      "start": 4753,
-      "hold": 5935,
-      "end": 5960,
-      "title": "What counts as learning?"
+      "start": 5567,
+      "hold": 6565,
+      "end": 6590,
+      "title": "Promote, reject and reload"
+    },
+    {
+      "start": 6590,
+      "hold": 7961,
+      "end": 7986,
+      "title": "Test what transferred"
     }
   ],
   "cues": [
     {
       "start": 15,
-      "end": 167,
-      "text": "A two kilogram block rests on a ramp tilted thirty degrees above the horizontal."
+      "end": 207,
+      "text": "How do you build a scientific team that improves between assignments while its language model stays frozen?"
     },
     {
-      "start": 175,
-      "end": 241,
-      "text": "Imagine releasing it without a push."
+      "start": 215,
+      "end": 257,
+      "text": "Start with two clocks."
     },
     {
-      "start": 249,
-      "end": 457,
-      "text": "Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves."
+      "start": 265,
+      "end": 389,
+      "text": "On the fast clock, agents solve one case and record their decisions."
     },
     {
-      "start": 473,
-      "end": 578,
-      "text": "The static friction coefficient is zero point six five."
+      "start": 397,
+      "end": 571,
+      "text": "On the slow clock, a reviewer can change a reusable instruction, handoff, or recruitment rule."
     },
     {
-      "start": 586,
-      "end": 666,
-      "text": "The kinetic coefficient is zero point three."
+      "start": 579,
+      "end": 663,
+      "text": "The next session loads the accepted version."
     },
     {
-      "start": 674,
-      "end": 823,
-      "text": "Which comparison should a mechanics specialist make before calculating acceleration?"
+      "start": 679,
+      "end": 783,
+      "text": "Draw a boundary around the evaluator and its answer key."
     },
     {
-      "start": 989,
-      "end": 1101,
-      "text": "The downhill component of weight is nine point eight one newtons."
+      "start": 791,
+      "end": 1004,
+      "text": "If the team can edit everything in this diagram, what stops it from improving its score simply by changing the grading rule?"
     },
     {
-      "start": 1109,
-      "end": 1241,
-      "text": "The surfaces can supply a little over eleven newtons of static friction."
+      "start": 1170,
+      "end": 1265,
+      "text": "Keep the evaluator outside the team's edit permissions."
     },
     {
-      "start": 1249,
-      "end": 1322,
-      "text": "They only need to supply nine point eight one."
+      "start": 1273,
+      "end": 1402,
+      "text": "Download the starter from this lesson and run the Python command on screen."
     },
     {
-      "start": 1330,
-      "end": 1371,
-      "text": "The block stays still."
+      "start": 1410,
+      "end": 1530,
+      "text": "It creates a release store, a proposal directory, and a memory log."
     },
     {
-      "start": 1387,
-      "end": 1432,
-      "text": "Watch the ramp steepen."
+      "start": 1538,
+      "end": 1583,
+      "text": "Open the first release."
     },
     {
-      "start": 1440,
-      "end": 1565,
-      "text": "The downhill demand rises and the available static friction falls."
+      "start": 1591,
+      "end": 1753,
+      "text": "Its policies specify a solver rule, an observation contract, and a recruitment rule."
     },
     {
-      "start": 1573,
-      "end": 1665,
-      "text": "Just above thirty-three degrees the balance fails."
+      "start": 1769,
+      "end": 1881,
+      "text": "In a larger team, put immutable governance in the agents file."
     },
     {
-      "start": 1673,
-      "end": 1803,
-      "text": "Only then does the sliding equation apply to a block released from rest."
+      "start": 1889,
+      "end": 2108,
+      "text": "Put objectives and budgets in the program file, roles in the team file, and routing and message formats in their own files."
     },
     {
-      "start": 1811,
-      "end": 1921,
-      "text": "Revising this decision rule is an individual skill change."
+      "start": 2116,
+      "end": 2183,
+      "text": "A role's skill file tells it how to work."
     },
     {
-      "start": 1977,
-      "end": 2046,
-      "text": "Now the block is already sliding downward."
-    },
-    {
-      "start": 2054,
-      "end": 2159,
-      "text": "A geometry specialist sends the message, thirty degrees."
-    },
-    {
-      "start": 2167,
-      "end": 2260,
-      "text": "The mechanics specialist knows the correct force law."
-    },
-    {
-      "start": 2268,
+      "start": 2191,
       "end": 2340,
-      "text": "Does it have enough information to use that law?"
+      "text": "Give each run a release identifier so you can reconstruct exactly what it loaded."
     },
     {
-      "start": 2356,
-      "end": 2444,
-      "text": "One diagram measures the angle from the floor."
+      "start": 2396,
+      "end": 2471,
+      "text": "Follow one small physics case through the runner."
     },
     {
-      "start": 2452,
-      "end": 2513,
-      "text": "The other measures it from the vertical."
+      "start": 2479,
+      "end": 2633,
+      "text": "An observer passes a thirty degree slope, measured from horizontal, to a solver."
     },
     {
-      "start": 2521,
-      "end": 2702,
-      "text": "Before the result appears, decide what the message must include to make the calculation reproducible."
+      "start": 2641,
+      "end": 2725,
+      "text": "The release tells the solver to use sliding friction."
     },
     {
-      "start": 2868,
-      "end": 2989,
-      "text": "Thirty degrees from vertical means sixty degrees above horizontal."
+      "start": 2733,
+      "end": 2801,
+      "text": "It reports a positive acceleration."
     },
     {
-      "start": 2997,
-      "end": 3350,
-      "text": "With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference."
+      "start": 2809,
+      "end": 2932,
+      "text": "An independent check finds that static friction can hold the block still."
     },
     {
-      "start": 3366,
-      "end": 3470,
-      "text": "Replay the two messages with exactly the same solver."
+      "start": 2948,
+      "end": 3015,
+      "text": "Look at the trace before changing the team."
+    },
+    {
+      "start": 3023,
+      "end": 3100,
+      "text": "The angle and its reference arrived intact."
+    },
+    {
+      "start": 3108,
+      "end": 3216,
+      "text": "The wrong answer first appears at the solver's choice of regime."
+    },
+    {
+      "start": 3224,
+      "end": 3312,
+      "text": "Which single edit would let you test that diagnosis?"
     },
     {
       "start": 3478,
-      "end": 3606,
-      "text": "The change in its answer isolates the information supplied at the handoff."
+      "end": 3528,
+      "text": "Change just the solver rule."
     },
     {
-      "start": 3614,
-      "end": 3780,
-      "text": "Include the value, unit and reference direction, and record the assumed direction of sliding."
+      "start": 3536,
+      "end": 3664,
+      "text": "Have it check whether static friction can hold before choosing a sliding model."
     },
     {
-      "start": 3836,
-      "end": 4018,
-      "text": "Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass."
+      "start": 3672,
+      "end": 3776,
+      "text": "Record the parent release, the field to change, and the reason."
     },
     {
-      "start": 4026,
-      "end": 4119,
-      "text": "The string passes over a two kilogram solid disk."
+      "start": 3784,
+      "end": 3846,
+      "text": "Write the proposal beside the release."
     },
     {
-      "start": 4127,
-      "end": 4195,
-      "text": "The string stays taut and does not slip."
+      "start": 3854,
+      "end": 3918,
+      "text": "Leave the parent available for a replay."
     },
     {
-      "start": 4203,
-      "end": 4271,
-      "text": "The axle has negligible friction."
+      "start": 3934,
+      "end": 4011,
+      "text": "A different trace would call for a different edit."
     },
     {
-      "start": 4287,
-      "end": 4374,
-      "text": "As the hanging mass descends, the disk speeds up."
+      "start": 4019,
+      "end": 4112,
+      "text": "A missing reference belongs in the message contract."
     },
     {
-      "start": 4382,
-      "end": 4499,
-      "text": "Predict which string tension must be larger to provide its torque."
+      "start": 4120,
+      "end": 4283,
+      "text": "A calculation that genuinely needs an absent specialty belongs in the recruitment rule."
     },
     {
-      "start": 4507,
-      "end": 4602,
-      "text": "What would the team lose by treating this disk as massless?"
+      "start": 4291,
+      "end": 4421,
+      "text": "Replaying one change at a time lets you tell these explanations apart."
     },
     {
-      "start": 4768,
-      "end": 4841,
-      "text": "The hanging side has the larger tension."
+      "start": 4477,
+      "end": 4638,
+      "text": "Run the parent and candidate against the same validation cases with the same call ceiling."
     },
     {
-      "start": 4849,
-      "end": 4998,
-      "text": "Some of the released gravitational energy becomes rotational kinetic energy."
+      "start": 4646,
+      "end": 4689,
+      "text": "Open the comparison."
     },
     {
-      "start": 5006,
-      "end": 5183,
-      "text": "The acceleration falls from three point nine two to three point two seven metres per second squared."
+      "start": 4697,
+      "end": 4790,
+      "text": "Count correct answers, attempted cases and calls."
     },
     {
-      "start": 5191,
-      "end": 5290,
-      "text": "A rotational specialist can flag the missing inertia."
+      "start": 4798,
+      "end": 4897,
+      "text": "An unanswered case still belongs in the denominator."
     },
     {
-      "start": 5306,
-      "end": 5488,
-      "text": "To test recruitment, run the old and revised policies on the same fresh cases with the same budget."
+      "start": 4905,
+      "end": 5030,
+      "text": "A gain on one case cannot compensate for breaking a protected case."
     },
     {
-      "start": 5496,
-      "end": 5565,
-      "text": "Record the error and the extra calls."
+      "start": 5046,
+      "end": 5104,
+      "text": "Now consider another proposal."
     },
     {
-      "start": 5573,
-      "end": 5701,
-      "text": "These mechanics examples demonstrate how to test a proposed change."
+      "start": 5112,
+      "end": 5271,
+      "text": "It recruits an extra reviewer for every case and produces exactly the same answers."
     },
     {
-      "start": 5709,
-      "end": 5919,
-      "text": "Evidence of learning would require a retained change that improves later performance with the model weights held fixed."
+      "start": 5279,
+      "end": 5416,
+      "text": "Should the release pointer move when the score is tied and the team costs more to run?"
+    },
+    {
+      "start": 5582,
+      "end": 5633,
+      "text": "Reject the extra reviewer."
+    },
+    {
+      "start": 5641,
+      "end": 5697,
+      "text": "Keep the cheaper release active."
+    },
+    {
+      "start": 5705,
+      "end": 5874,
+      "text": "For the solver fix, the runner first checks improvement, coverage, budget and the protected case."
+    },
+    {
+      "start": 5882,
+      "end": 6075,
+      "text": "When those checks pass, it fingerprints the candidate's contents and atomically replaces the active pointer."
+    },
+    {
+      "start": 6083,
+      "end": 6145,
+      "text": "Read the log to see both decisions."
+    },
+    {
+      "start": 6161,
+      "end": 6249,
+      "text": "Start a fresh process and run the inspect command."
+    },
+    {
+      "start": 6257,
+      "end": 6312,
+      "text": "It follows the pointer on disk."
+    },
+    {
+      "start": 6320,
+      "end": 6549,
+      "text": "That reload distinguishes a persistent procedure from a correction that survived only inside yesterday's conversation."
+    },
+    {
+      "start": 6605,
+      "end": 6731,
+      "text": "Reserve fresh cases for a final audit after selecting the release."
+    },
+    {
+      "start": 6739,
+      "end": 6835,
+      "text": "Compare the starting and active policies on those cases."
+    },
+    {
+      "start": 6843,
+      "end": 6944,
+      "text": "Preserve the scores and the costs, including any losses."
+    },
+    {
+      "start": 6952,
+      "end": 7088,
+      "text": "The small deterministic runner makes the release mechanism inspectable."
+    },
+    {
+      "start": 7096,
+      "end": 7209,
+      "text": "It does not establish that a language model learned autonomously."
+    },
+    {
+      "start": 7225,
+      "end": 7396,
+      "text": "To test a real frozen model, replace the demonstration solver with a pinned model adapter."
+    },
+    {
+      "start": 7404,
+      "end": 7557,
+      "text": "Give parent and candidate the same tool permissions, budgets and evaluation protocol."
+    },
+    {
+      "start": 7565,
+      "end": 7764,
+      "text": "Repeat across independent runs, report variation, and keep the final test set sealed during development."
+    },
+    {
+      "start": 7772,
+      "end": 7945,
+      "text": "The evidence you want is a change you can reload, and an improvement that follows it to new work."
     }
   ]
 }

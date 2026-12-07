@@ -1,0 +1,99 @@
+{
+  "baseline_trace": {
+    "observation": {
+      "value": 30,
+      "unit": "degree",
+      "reference": "horizontal"
+    },
+    "decision": "sliding",
+    "result_m_s2": 2.3562872366623964,
+    "calls": 2
+  },
+  "referee_m_s2": 0,
+  "events": [
+    {
+      "field": "check_static",
+      "before": {
+        "correct": 1,
+        "total": 3,
+        "covered": 3,
+        "calls": 6,
+        "within_budget": true,
+        "passes": [
+          false,
+          false,
+          true
+        ]
+      },
+      "after": {
+        "correct": 3,
+        "total": 3,
+        "covered": 3,
+        "calls": 6,
+        "within_budget": true,
+        "passes": [
+          true,
+          true,
+          true
+        ]
+      },
+      "protected_pass": true,
+      "decision": "promote",
+      "active": "fb1f8298cdb9fc41a196c6f200a0edcc03abe421d5c5c98635ef02e437cf3cee"
+    },
+    {
+      "field": "extra_review",
+      "before": {
+        "correct": 3,
+        "total": 3,
+        "covered": 3,
+        "calls": 6,
+        "within_budget": true,
+        "passes": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after": {
+        "correct": 3,
+        "total": 3,
+        "covered": 3,
+        "calls": 9,
+        "within_budget": true,
+        "passes": [
+          true,
+          true,
+          true
+        ]
+      },
+      "protected_pass": true,
+      "decision": "reject",
+      "active": "fb1f8298cdb9fc41a196c6f200a0edcc03abe421d5c5c98635ef02e437cf3cee"
+    }
+  ],
+  "final_baseline": {
+    "correct": 2,
+    "total": 3,
+    "covered": 3,
+    "calls": 6,
+    "within_budget": true,
+    "passes": [
+      false,
+      true,
+      true
+    ]
+  },
+  "final_active": {
+    "correct": 3,
+    "total": 3,
+    "covered": 3,
+    "calls": 6,
+    "within_budget": true,
+    "passes": [
+      true,
+      true,
+      true
+    ]
+  }
+}
