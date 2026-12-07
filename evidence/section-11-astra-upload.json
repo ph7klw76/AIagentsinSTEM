@@ -1,0 +1,21 @@
+{
+  "id": "03h5ia_dFg0",
+  "watchUrl": "https://youtu.be/03h5ia_dFg0",
+  "masterSha256": "08450734c2974ff48ec083f7f63db48575600134efd5ecac824d99c0c7d7bf9b",
+  "masterDuration": 356.5,
+  "embeddedDuration": 356.521,
+  "decodedWidth": 1280,
+  "comparison": [
+    {
+      "seek": 285,
+      "observed": 285.287869,
+      "matchingContent": "Solver skill, development trace and editor scope in Ask Astra for one skill edit"
+    },
+    {
+      "seek": 336,
+      "observed": 336.309618,
+      "matchingContent": "20°, 38°, 45° and both triples of solver responses in Test the Astra edit"
+    }
+  ],
+  "verifiedWith": "Chrome through the native H5P YouTube adapter, visually compared to corresponding local master frames"
+}
