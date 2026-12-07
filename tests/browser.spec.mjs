@@ -4,7 +4,7 @@ function adapter(page,logs){return{playwright:page,url:async()=>page.url(),getAX
 function diagnostics(page){const logs=[];page.on('pageerror',e=>logs.push({level:'error',message:e.name==='AbortError'?`AbortError: ${e.message}`:String(e),timestamp:new Date().toISOString(),url:page.url()}));page.on('console',e=>{if(e.type()==='error')logs.push({level:'error',message:e.text(),timestamp:new Date().toISOString(),url:e.location().url||page.url()})});page.on('response',r=>{if(r.status()>=400)logs.push({level:'error',message:`HTTP ${r.status()}`,timestamp:new Date().toISOString(),url:r.url()})});return logs}
 // This exact optional YouTube telemetry denial was reproduced with successful
 // streaming. Retain it separately; every other script/resource error fails.
-const isVendorPressure=e=>e.message==='Permissions policy violation: compute-pressure is not allowed in this document.'&&/^https:\/\/www\.youtube\.com\/s\/player\/[^/]+\/player_embed\.vflset\//.test(e.url);
+const isVendorPressure=e=>e.message==='Permissions policy violation: compute-pressure is not allowed in this document.'&&/^https:\/\/www\.youtube\.com\/s\/player\/[^/]+\/player_embed(?:_tcl)?\.vflset\//.test(e.url);
 for(const l of cfg.lessons){
  if(process.env.COURSE_REAL_STREAM==='1')for(const context of ['embedded','standalone'])test(`real YouTube streaming ${context} ${l.id}`,async({page},info)=>{
   const logs=diagnostics(page);await page.goto(context==='embedded'?'/AIagentsinSTEM/':`/AIagentsinSTEM/exports/lesson-${l.id}.html`);
