@@ -47,6 +47,7 @@ async function setup() {
   get('reading').textContent=`Round ${round} · ${error.toFixed(4)} GPa mean absolute error · ${observed} observed supercells.`;
   get('round').setAttribute('aria-valuetext',get('reading').textContent);
  }
+ get('guess').disabled=false;
  get('guess').onchange=()=>{get('reveal').disabled=!get('guess').value;};
  get('reveal').onclick=()=>{
   const data=runs[128];get('feedback').textContent=(get('guess').value==='higher'?'Correct. ':'Compare the two checkpoints. ')+`Error rises from ${data[32].error.toFixed(4)} GPa at round 32 to ${data[48].error.toFixed(4)} GPa at round 48. Later experiments can change the selected law and its held-out error.`;
