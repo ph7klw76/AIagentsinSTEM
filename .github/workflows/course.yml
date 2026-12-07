@@ -54,6 +54,14 @@ jobs:
           npx playwright install --with-deps chromium
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+      - name: Exercise the rendered section 10 film and all three native H5P checkpoints
+        run: |
+          if [ -f dist/lesson-10/swarm.mp4 ]; then
+            PORT=4189 node scripts/serve.mjs &
+            server_pid=$!
+            trap 'kill "$server_pid"' EXIT
+            SWARM_LOCAL_ARTIFACT=1 node scripts/check-swarm-player.mjs http://127.0.0.1:4189/AIagentsinSTEM/lesson-10/
+          fi
       - name: Synthetic native CI fixtures (never published)
         run: |
           python scripts/ci-fixtures.py
