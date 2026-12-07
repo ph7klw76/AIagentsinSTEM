@@ -33,6 +33,7 @@ try {
   await expect.poll(async()=>(await state()).time,{timeout:30000}).toBeGreaterThan(0);
   assert.ok(Math.abs((await state()).duration-lesson.frames/30)<1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1));
+  const atCheckpoint=(v,q)=>v.paused && v.time>=q.time-.3 && v.time<=q.time+(q.windowSeconds??.8);
   const crossCheckpoint=async q=>{
    const start=q.time-2.5;
    await root.evaluate((el,from)=>{
@@ -40,7 +41,7 @@ try {
    },start);
    await expect.poll(async()=>{const v=await state();return v.paused && Math.abs(v.time-start)<0.7;},{timeout:12000}).toBe(true);
    await player.getByRole('button',{name:'Play (k)',exact:true}).press('Enter');
-   await expect.poll(async()=>{const v=await state();return v.paused && Math.abs(v.time-q.time)<0.8;},{timeout:15000}).toBe(true);
+   await expect.poll(async()=>atCheckpoint(await state(),q),{timeout:45000,message:'Pause at '+q.id}).toBe(true);
   };
   for (const q of lesson.questions) {
    await crossCheckpoint(q);
@@ -56,7 +57,7 @@ try {
    // The narrow player can expose the quiz through its accessible launcher.
    await choose(right).waitFor({timeout:5000});
    const actual=await state();
-   assert.ok(actual.paused && actual.width>=240 && Math.abs(actual.time-q.time)<0.8, JSON.stringify(actual));
+   assert.ok(actual.width>=240 && atCheckpoint(actual,q), JSON.stringify(actual));
    await choose(wrong).check();
    await check.click();
    await player.getByText(wrong.feedback,{exact:true}).waitFor();

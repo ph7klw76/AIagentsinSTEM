@@ -69,3 +69,9 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 ## Section 10
 
 [Breaking symmetry](https://ph7klw76.github.io/AIagentsinSTEM/lesson-10/) pairs the original film and six research animations with two recorded trajectories. Regenerate the graph data using python scripts/extract-swarm-data.py.
+
+## Section 11 · Build self-evolving scientific intelligence
+
+The [course materials index](docs/section-11/README.md) covers EvoTeam, EvoMoSkill, SkillOpt and AutoResearch, the three levels of intelligence, analytical mechanics and RC circuits, evolving skills and specialist recruitment, Python pseudocode, ablations and generalization tests.
+
+[Watch the verified Astra lecture](https://youtu.be/03h5ia_dFg0) · [Open the interactive lesson](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) · [Copy the complete Codex master prompt](docs/section-11/codex-master-prompt.md)
