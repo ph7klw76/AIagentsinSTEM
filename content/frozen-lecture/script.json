@@ -1,46 +1,46 @@
 {
-  "title": "What can a frozen scientific agent learn?",
+  "title": "Can a physics team learn with frozen model weights?",
   "scenes": [
     {
-      "title": "The missing measurement",
+      "title": "Will the block move?",
       "lines": [
-        "Two molecular snapshots give different electronic couplings. One gives ten millielectronvolts. The other gives thirty. The chemistry agent sends their average, twenty, to a transport specialist. The message has the correct units. But has the specialist received enough information?",
-        "Imagine a second pair of snapshots, both equal to twenty. The two messages would look identical. Predict whether they must also give the same average hopping rate. Keep the temperature, driving force and reorganization energy fixed."
+        "A two kilogram block rests on a ramp tilted thirty degrees above the horizontal. Imagine releasing it without a push. Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves.",
+        "The static friction coefficient is zero point six five. The kinetic coefficient is zero point three. Which comparison should a mechanics specialist make before calculating acceleration?"
       ]
     },
     {
-      "title": "What averaging erases",
+      "title": "Test the friction regime",
       "lines": [
-        "Under the localized, nonadiabatic Marcus model in this example, the rate is proportional to the squared magnitude of the coupling. Follow the two samples separately. Ten squared is one hundred. Thirty squared is nine hundred. Their average is five hundred, in squared millielectronvolts.",
-        "Squaring the message gives four hundred. The missing hundred is the variance of these equally weighted real couplings. The shortcut underestimates the specified mean rate by twenty percent. A bulk mobility also depends on the transport network and the physical regime. This calculation alone cannot predict its error."
+        "The downhill component of weight is nine point eight one newtons. The surfaces can supply a little over eleven newtons of static friction. They only need to supply nine point eight one. The block stays still.",
+        "Watch the ramp steepen. The downhill demand rises and the available static friction falls. Just above thirty-three degrees the balance fails. Only then does the sliding equation apply to a block released from rest. Revising this decision rule is an individual skill change."
       ]
     },
     {
-      "title": "Replay the handoff",
+      "title": "Which thirty degrees?",
       "lines": [
-        "Keep the model and the transport procedure fixed. Replay the same case twice. First supply only the mean. Then supply the samples, their units and weights. Predict what it would tell you if the second replay succeeded.",
-        "Would you first revise the specialist’s arithmetic, change the message, or recruit another scientist? Decide which comparison isolates the lost information."
+        "Now the block is already sliding downward. A geometry specialist sends the message, thirty degrees. The mechanics specialist knows the correct force law. Does it have enough information to use that law?",
+        "One diagram measures the angle from the floor. The other measures it from the vertical. Before the result appears, decide what the message must include to make the calculation reproducible."
       ]
     },
     {
-      "title": "Three places a team can learn",
+      "title": "Replay the message",
       "lines": [
-        "If the unchanged specialist succeeds with the samples, the handoff is the first candidate for repair. If it still squares the mean, examine its procedure. If the arithmetic passes but the physical model fails across a regime, test whether recruiting a model assessor earns its cost.",
-        "EvoTeam studies reusable teams, specialist experience and interaction rules. EvoMoSkill gives a frozen executor a shared procedure and at most one routed expert procedure per invocation. Combining those two mechanisms for a materials investigation is a proposed experiment. Each paper evaluated its own system."
+        "Thirty degrees from vertical means sixty degrees above horizontal. With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference.",
+        "Replay the two messages with exactly the same solver. The change in its answer isolates the information supplied at the handoff. Include the value, unit and reference direction, and record the assumed direction of sliding."
       ]
     },
     {
-      "title": "Decide what survives",
+      "title": "Does the pulley matter?",
       "lines": [
-        "Separate the clock of one investigation from the clock of a release. Within a case, the team can ask for the missing unit or rerun a calculation. Between cases, a candidate edit must earn a place in the next snapshot.",
-        "Compare parent and candidate on the same validation compounds with the same tool budget. Suppose their average errors improve, but two compounds get worse. Should the coordinator immediately inspect the locked test set to choose the best draft?"
+        "Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass. The string passes over a two kilogram solid disk. The string stays taut and does not slip. The axle has negligible friction.",
+        "As the hanging mass descends, the disk speeds up. Predict which string tension must be larger to provide its torque. What would the team lose by treating this disk as massless?"
       ]
     },
     {
-      "title": "Design the final exam",
+      "title": "What counts as learning?",
       "lines": [
-        "Use validation to select the draft. Reserve fresh compounds for the final test, group related snapshots, and start every test case from the same accepted state. A score on that test estimates transfer under the declared conditions.",
-        "The four illustrative paired errors in the notes improve on average by zero point one zero five log units. Two cases improve and two regress. Record those differences alongside cost and coverage. In the lab, change the coupling spread while keeping its mean fixed. Then design a paired replay that could disprove your explanation."
+        "The hanging side has the larger tension. Some of the released gravitational energy becomes rotational kinetic energy. The acceleration falls from three point nine two to three point two seven metres per second squared. A rotational specialist can flag the missing inertia.",
+        "To test recruitment, run the old and revised policies on the same fresh cases with the same budget. Record the error and the extra calls. These mechanics examples demonstrate how to test a proposed change. Evidence of learning would require a retained change that improves later performance with the model weights held fixed."
       ]
     }
   ],
@@ -48,51 +48,51 @@
     {
       "scene": 0,
       "id": "S11-Q1",
-      "prompt": "With the same mean coupling, must the two snapshot pairs give the same mean rate?",
+      "prompt": "Which quantity should the solver compare with the downhill weight component?",
       "answers": [
         {
-          "text": "No. The two pairs can have different second moments.",
+          "text": "Maximum available static friction.",
           "correct": true,
-          "feedback": "The rate weights each coupling by its squared magnitude."
+          "feedback": "The comparison determines whether equilibrium is possible at release."
         },
         {
-          "text": "Yes. A shared mean fixes the average rate.",
+          "text": "Kinetic friction for a sliding block.",
           "correct": false,
-          "feedback": "Try squaring each of the two values before averaging, and compare with two identical snapshots."
+          "feedback": "First establish whether the surfaces begin sliding."
         }
       ]
     },
     {
       "scene": 2,
       "id": "S11-Q2",
-      "prompt": "The unchanged specialist succeeds when it receives both samples. Which change should be tested first?",
+      "prompt": "Which handoff makes a reported angle usable here?",
       "answers": [
         {
-          "text": "Send a sufficient statistic or the weighted samples in the handoff.",
+          "text": "Value, unit and the line from which the angle is measured.",
           "correct": true,
-          "feedback": "The replay isolated the evidence available to the recipient."
+          "feedback": "The solver can now convert the observation to its horizontal-reference convention."
         },
         {
-          "text": "Retrain the model and add a specialist at the same time.",
+          "text": "A value in degrees alone.",
           "correct": false,
-          "feedback": "Changing two mechanisms together obscures which one repaired the error."
+          "feedback": "Both diagrams use degrees. Their reference lines differ."
         }
       ]
     },
     {
       "scene": 4,
       "id": "S11-Q3",
-      "prompt": "Which data should select a candidate release?",
+      "prompt": "As the hanging mass accelerates downward, how do the tensions compare?",
       "answers": [
         {
-          "text": "Matched validation compounds under the declared budget.",
+          "text": "The tension on the hanging side is larger.",
           "correct": true,
-          "feedback": "The locked test remains available to estimate transfer after selection."
+          "feedback": "A nonzero tension difference supplies the disk’s angular acceleration."
         },
         {
-          "text": "The locked final compounds, after checking each draft.",
+          "text": "The tensions are equal because the string is massless.",
           "correct": false,
-          "feedback": "Repeated inspection turns the final compounds into selection data."
+          "feedback": "Equal tensions would give this disk zero net torque."
         }
       ]
     }

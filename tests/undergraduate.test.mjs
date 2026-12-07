@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import AdmZip from 'adm-zip';
+import {frozenLesson} from '../scripts/frozen-lesson.mjs';
+
+test('undergraduate force cases and three prediction holds match the delivered edition',async()=>{
+ const data=JSON.parse(await fs.readFile('web/lesson-11/mechanics.json','utf8'));
+ for(const row of data.ramp){
+  const angle=row.theta*Math.PI/180;
+  assert.equal(row.regime==='static',Math.tan(angle)<=.65);
+  assert.ok(Math.abs(row.demand-row.friction-2*row.a)<1e-10);
+ }
+ for(const row of data.pulley){
+  assert.ok(Math.abs(19.62-(5+row.disk_mass/2)*row.a)<1e-10);
+  assert.ok(Math.abs(row.T2-row.T1-row.disk_mass*row.a/2)<1e-10);
+ }
+ assert.ok(Math.abs(data.angles[1].a-7.515)<.001);
+ const lesson=await frozenLesson();
+ const iv=JSON.parse(new AdmZip('dist/downloads/lesson-11.h5p').readAsText('content/content.json')).interactiveVideo;
+ assert.equal(iv.video.files[0].path,lesson.mediaUrl||'https://www.youtube.com/watch?v='+lesson.youtubeId);
+ assert.equal(iv.assets.bookmarks.length,6);
+ const timing=JSON.parse(await fs.readFile('content/frozen-lecture/timing.json','utf8'));
+ assert.equal(iv.assets.interactions.length,3);
+ for(const [i,q] of iv.assets.interactions.entries()){
+  const scene=timing.scenes[lesson.questions[i].scene];
+  assert.equal(q.pause,true);
+  assert.ok(q.duration.from>=scene.hold/30 && q.adaptivity.correct.seekTo<scene.end/30);
+  assert.equal(q.adaptivity.wrong.seekTo,scene.start/30);
+ }
+});
+

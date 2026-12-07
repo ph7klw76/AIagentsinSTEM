@@ -1,16 +1,17 @@
-# Section 11 · Scientific learning with a frozen language model
+# Section 11 · Self-evolving scientific intelligence using undergraduate physics
 
-The reading in `web/lesson-11/notes.html` is adapted from the supplied Scientific Agent Lecture Notes. It includes the 20 sections, tables, equations, the two-clock diagram and seminar problems. The paper comparisons refer to separate preprints. The proposed combined system and teaching examples are distinguished from measured material mobility.
+The source reading is the supplied *Undergraduate Physics: Self-Evolving Scientific Intelligence*. The HTML edition preserves all 27 numbered topics, 14 diagrams, equations, example prompts and references. The chapter teaches a proposed research design. The lecture and notebook use analytical solutions and deterministic replay examples. They do not report a live-model experiment.
 
-The section adds one narrated lecture, three prediction holds and an executable notebook. The separate offline replay is an independent reconstruction from the notes. Its synthetic draws and scores differ from the unseen original companion. All three libraries of data (development, validation and test) have distinct seeded draws. The gate compares paired errors and geometry calls against the same validation cases before scoring the frozen snapshot on the final cases.
+## Model and replay
 
-The existing sections on checked workflows, model choice and experimental swarm learning are linked at their relevant published players. Section 10 links forward to the comparison with frozen weights.
+The canonical Python implementation is `content/lab/scientific_agent_lab.py`. It uses SI units, downward along the ramp for incline acceleration, and downward for the hanging mass in the pulley case. `web/lesson-11/mechanics.json` contains its results for the browser and film. Regenerate the table with `python content/lab/scientific_agent_lab.py --export web/lesson-11/mechanics.json`. The notebook embeds the same functions and checks the pulley calculation by independent mechanical-energy accounting. The three interventions are tested separately and jointly on the same nine teaching cases.
 
-## Reproduce the edition
+## Film production and publication
 
-- Run `python content/lab/scientific_agent_lab.py --seed 17`. Change `--geometry-budget` to compare recruitment policies.
-- The lecture uses the established local stock Kokoro af_heart profile, equivalent to section 10. From the configured voice environment, run `python scripts/swarm_voice.py PATH_TO_PHYSICS_TOOLKIT --lesson 11`. This writes the WAV, captions and 30 fps scene manifest.
-- In `content/frozen-lecture/film`, install the locked dependencies with pnpm. Preview with `pnpm preview`, then run `node render.mjs sample` or `node render.mjs full`. Set `CHROME_PATH` for an installed Chrome. This uses Remotion 4.0.540 under the individual producer's eligibility. It renders model-derived diagrams directly. Generated masters are excluded from Git.
-- From the repository root, run `python scripts/package-frozen.py OUTPUT_DIRECTORY`. The muxer includes chapter markers, loudness normalization, a full decode check, an upload-specific filename and SHA-256.
-- Set the confirmed YouTube ID in `content/frozen-lecture/edition.json` after comparing embedded playback to the master at the coupling bars, handoff replay and paired-error plot. The course build then exports one H5P interactive video with the measured holds and review jumps. Until then the reading, experiment, lab and existing prerequisite videos are available independently.
+The measured 30 fps schedule in `content/frozen-lecture/timing.json` drives chapters, subtitles and H5P pause/review targets. The course reuses the local stock Kokoro af_heart voice. These are new checkpoints for an undergraduate lecture; the graduate draft was never a released edition.
+
+1. Run `python scripts/swarm_voice.py PATH_TO_PHYSICS_TOOLKIT --lesson 11` with the local toolkit's configured voice environment.
+2. Install the locked dependencies under `content/frozen-lecture/film` with pnpm. Use `pnpm preview`, then `node render.mjs sample` and `node render.mjs full`. The individual producer uses Remotion 4.0.540. Set `CHROME_PATH` if needed.
+3. Run `python scripts/package-frozen.py OUTPUT_DIRECTORY` to create the chaptered 1080p upload master, narration WAV, SRT/VTT, thumbnail, description and verification report. The delivery encode is 720p. Video masters and render caches remain outside Git.
+4. The Pages edition serves the finished 720p video to the H5P player. The full-size HTML export and native download use the same timeline. To publish a YouTube edition, confirm its ID and actual playback against the master before setting `youtubeId` in `content/frozen-lecture/edition.json`. Rebuild and exercise all checkpoints.
 

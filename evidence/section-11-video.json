@@ -1,0 +1,27 @@
+{
+  "master": "Section_11_Undergraduate_Physics_Agent_1080p.mp4",
+  "frames": 5960,
+  "fps": 30,
+  "duration": 198.66666666666666,
+  "sha256": "3b3a4dd3757e1bfd51a4cb427dc7c4cd947aaa3e9e13e2dffa12369bbf25890c",
+  "fullDecode": "passed",
+  "questions": [
+    {
+      "id": "S11-Q1",
+      "pauseSeconds": 28.2,
+      "reviewFrame": 0
+    },
+    {
+      "id": "S11-Q2",
+      "pauseSeconds": 91.2,
+      "reviewFrame": 1962
+    },
+    {
+      "id": "S11-Q3",
+      "pauseSeconds": 154.2,
+      "reviewFrame": 3821
+    }
+  ],
+  "pagesFile": "undergraduate-mechanics-720p.mp4",
+  "pagesSha256": "19434a2dc5d78ea7cae03ae3daac6ddf5bdb8743d18937e24c4faba4ab2b7157"
+}
