@@ -1,46 +1,53 @@
 {
-  "title": "Can a physics team learn with frozen model weights?",
+  "title": "How to build self-evolving scientific intelligence",
   "scenes": [
     {
-      "title": "Will the block move?",
+      "title": "Draw the trust boundary",
       "lines": [
-        "A two kilogram block rests on a ramp tilted thirty degrees above the horizontal. Imagine releasing it without a push. Gravity pulls downhill, but the fact that gravity has a downhill component does not settle whether the block moves.",
-        "The static friction coefficient is zero point six five. The kinetic coefficient is zero point three. Which comparison should a mechanics specialist make before calculating acceleration?"
+        "How do you build a scientific team that improves between assignments while its language model stays frozen? Start with two clocks. On the fast clock, agents solve one case and record their decisions. On the slow clock, a reviewer can change a reusable instruction, handoff, or recruitment rule. The next session loads the accepted version.",
+        "Draw a boundary around the evaluator and its answer key. If the team can edit everything in this diagram, what stops it from improving its score simply by changing the grading rule?"
       ]
     },
     {
-      "title": "Test the friction regime",
+      "title": "Create a runnable workspace",
       "lines": [
-        "The downhill component of weight is nine point eight one newtons. The surfaces can supply a little over eleven newtons of static friction. They only need to supply nine point eight one. The block stays still.",
-        "Watch the ramp steepen. The downhill demand rises and the available static friction falls. Just above thirty-three degrees the balance fails. Only then does the sliding equation apply to a block released from rest. Revising this decision rule is an individual skill change."
+        "Keep the evaluator outside the team's edit permissions. Download the starter from this lesson and run the Python command on screen. It creates a release store, a proposal directory, and a memory log. Open the first release. Its policies specify a solver rule, an observation contract, and a recruitment rule.",
+        "In a larger team, put immutable governance in the agents file. Put objectives and budgets in the program file, roles in the team file, and routing and message formats in their own files. A role's skill file tells it how to work. Give each run a release identifier so you can reconstruct exactly what it loaded."
       ]
     },
     {
-      "title": "Which thirty degrees?",
+      "title": "Run one case and keep the trace",
       "lines": [
-        "Now the block is already sliding downward. A geometry specialist sends the message, thirty degrees. The mechanics specialist knows the correct force law. Does it have enough information to use that law?",
-        "One diagram measures the angle from the floor. The other measures it from the vertical. Before the result appears, decide what the message must include to make the calculation reproducible."
+        "Follow one small physics case through the runner. An observer passes a thirty degree slope, measured from horizontal, to a solver. The release tells the solver to use sliding friction. It reports a positive acceleration. An independent check finds that static friction can hold the block still.",
+        "Look at the trace before changing the team. The angle and its reference arrived intact. The wrong answer first appears at the solver's choice of regime. Which single edit would let you test that diagnosis?"
       ]
     },
     {
-      "title": "Replay the message",
+      "title": "Propose one reversible edit",
       "lines": [
-        "Thirty degrees from vertical means sixty degrees above horizontal. With a kinetic friction coefficient of zero point two, the acceleration changes from about three point two one to seven point five two metres per second squared when we correct the reference.",
-        "Replay the two messages with exactly the same solver. The change in its answer isolates the information supplied at the handoff. Include the value, unit and reference direction, and record the assumed direction of sliding."
+        "Change just the solver rule. Have it check whether static friction can hold before choosing a sliding model. Record the parent release, the field to change, and the reason. Write the proposal beside the release. Leave the parent available for a replay.",
+        "A different trace would call for a different edit. A missing reference belongs in the message contract. A calculation that genuinely needs an absent specialty belongs in the recruitment rule. Replaying one change at a time lets you tell these explanations apart."
       ]
     },
     {
-      "title": "Does the pulley matter?",
+      "title": "Replay both releases",
       "lines": [
-        "Connect a two kilogram block on a frictionless thirty degree incline to a three kilogram hanging mass. The string passes over a two kilogram solid disk. The string stays taut and does not slip. The axle has negligible friction.",
-        "As the hanging mass descends, the disk speeds up. Predict which string tension must be larger to provide its torque. What would the team lose by treating this disk as massless?"
+        "Run the parent and candidate against the same validation cases with the same call ceiling. Open the comparison. Count correct answers, attempted cases and calls. An unanswered case still belongs in the denominator. A gain on one case cannot compensate for breaking a protected case.",
+        "Now consider another proposal. It recruits an extra reviewer for every case and produces exactly the same answers. Should the release pointer move when the score is tied and the team costs more to run?"
       ]
     },
     {
-      "title": "What counts as learning?",
+      "title": "Promote, reject and reload",
       "lines": [
-        "The hanging side has the larger tension. Some of the released gravitational energy becomes rotational kinetic energy. The acceleration falls from three point nine two to three point two seven metres per second squared. A rotational specialist can flag the missing inertia.",
-        "To test recruitment, run the old and revised policies on the same fresh cases with the same budget. Record the error and the extra calls. These mechanics examples demonstrate how to test a proposed change. Evidence of learning would require a retained change that improves later performance with the model weights held fixed."
+        "Reject the extra reviewer. Keep the cheaper release active. For the solver fix, the runner first checks improvement, coverage, budget and the protected case. When those checks pass, it fingerprints the candidate's contents and atomically replaces the active pointer. Read the log to see both decisions.",
+        "Start a fresh process and run the inspect command. It follows the pointer on disk. That reload distinguishes a persistent procedure from a correction that survived only inside yesterday's conversation."
+      ]
+    },
+    {
+      "title": "Test what transferred",
+      "lines": [
+        "Reserve fresh cases for a final audit after selecting the release. Compare the starting and active policies on those cases. Preserve the scores and the costs, including any losses. The small deterministic runner makes the release mechanism inspectable. It does not establish that a language model learned autonomously.",
+        "To test a real frozen model, replace the demonstration solver with a pinned model adapter. Give parent and candidate the same tool permissions, budgets and evaluation protocol. Repeat across independent runs, report variation, and keep the final test set sealed during development. The evidence you want is a change you can reload, and an improvement that follows it to new work."
       ]
     }
   ],
@@ -48,51 +55,51 @@
     {
       "scene": 0,
       "id": "S11-Q1",
-      "prompt": "Which quantity should the solver compare with the downhill weight component?",
+      "prompt": "Which component must the team be unable to rewrite?",
       "answers": [
         {
-          "text": "Maximum available static friction.",
+          "text": "The independent evaluator and its answer key.",
           "correct": true,
-          "feedback": "The comparison determines whether equilibrium is possible at release."
+          "feedback": "Otherwise a candidate could raise its score by redefining success."
         },
         {
-          "text": "Kinetic friction for a sliding block.",
+          "text": "A role’s reusable procedure.",
           "correct": false,
-          "feedback": "First establish whether the surfaces begin sliding."
+          "feedback": "Role procedures are precisely what a proposal can improve."
         }
       ]
     },
     {
       "scene": 2,
       "id": "S11-Q2",
-      "prompt": "Which handoff makes a reported angle usable here?",
+      "prompt": "Which edit most directly tests the first error in the trace?",
       "answers": [
         {
-          "text": "Value, unit and the line from which the angle is measured.",
+          "text": "Change the solver’s regime-selection rule.",
           "correct": true,
-          "feedback": "The solver can now convert the observation to its horizontal-reference convention."
+          "feedback": "The geometry arrived intact. Vary just the first decision that disagreed with the referee."
         },
         {
-          "text": "A value in degrees alone.",
+          "text": "Require the observer to resend the same angle.",
           "correct": false,
-          "feedback": "Both diagrams use degrees. Their reference lines differ."
+          "feedback": "Replaying the same correct observation leaves the faulty decision in place."
         }
       ]
     },
     {
       "scene": 4,
       "id": "S11-Q3",
-      "prompt": "As the hanging mass accelerates downward, how do the tensions compare?",
+      "prompt": "The candidate costs more and ties the parent. What should happen?",
       "answers": [
         {
-          "text": "The tension on the hanging side is larger.",
+          "text": "Keep the active parent and log the rejection.",
           "correct": true,
-          "feedback": "A nonzero tension difference supplies the disk’s angular acceleration."
+          "feedback": "The extra calls produced no measured benefit."
         },
         {
-          "text": "The tensions are equal because the string is massless.",
+          "text": "Promote the candidate because a reviewer participated.",
           "correct": false,
-          "feedback": "Equal tensions would give this disk zero net torque."
+          "feedback": "Participation is a cost. Check whether it improved outcomes."
         }
       ]
     }

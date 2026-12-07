@@ -44,6 +44,10 @@
     "web/lesson-11/undergraduate-mechanics-720p.mp4": {
       "maxFileBytes": 15000000,
       "reason": "Public 720p delivery copy of the requested undergraduate section 11 film; full masters stay local."
+    },
+    "web/lesson-11/build-scientific-intelligence-720p.mp4": {
+      "maxFileBytes": 15000000,
+      "reason": "Course-hosted delivery of the section 11 build walkthrough for native H5P playback."
     }
   }
 }
