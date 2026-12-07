@@ -15,6 +15,7 @@ for(const lesson of c.lessons){
 }
 for(const name of ['index.html','style.css','app.js','favicon.svg'])await fs.copyFile(`web/${name}`,`${output}/${name}`);
 await fs.cp('web/workshop-09',`${output}/workshop-09`,{recursive:true});
+await fs.cp('web/lesson-10',`${output}/lesson-10`,{recursive:true});
 await fs.mkdir(`${output}/resources`,{recursive:true});
 await fs.copyFile(`web/${paper}`,`${output}/${paper}`);
 await fs.copyFile('course.config.json',`${output}/course.config.json`);
