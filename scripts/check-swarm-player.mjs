@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {expect} from '@playwright/test';
 import {readSwarmLesson} from './swarm-lesson.mjs';
 
 const lesson = await readSwarmLesson();
@@ -10,7 +11,7 @@ try {
  for (const width of [1280,390]) {
   const page = await browser.newPage({viewport:{width,height:860}});
   // During CI, test the artifact that is about to deploy under its repository subpath.
-  if (process.env.SWARM_LOCAL_ARTIFACT==='1') {
+  if (process.env.SWARM_LOCAL_ARTIFACT==='1' && lesson.mediaUrl) {
    const site=new URL(url);
    if(site.hostname!=='127.0.0.1') throw Error('Expected a local staging site');
    for(const source of [lesson.mediaUrl,lesson.captionUrl]) {
@@ -22,22 +23,21 @@ try {
   const player = page.frameLocator('#swarm-player');
   const root = player.locator('body');
   await player.getByRole('button',{name:'Play (k)',exact:true}).click();
-  await page.waitForFunction(()=>document.querySelector('#swarm-player')?.contentDocument?.querySelector('video')?.currentTime>0);
+  const video = lesson.youtubeId
+    ? player.frameLocator('iframe[id^="h5p-youtube-"]').locator('video').first()
+    : player.locator('video');
+  const state=()=>video.evaluate(v=>({time:v.currentTime,paused:v.paused,width:v.videoWidth,duration:v.duration}));
+  await expect.poll(async()=>(await state()).time,{timeout:30000}).toBeGreaterThan(0);
+  assert.ok(Math.abs((await state()).duration-lesson.frames/30)<1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1));
   const crossCheckpoint=async q=>{
    const start=q.time-2.5;
    await root.evaluate((el,from)=>{
     const iv=el.ownerDocument.defaultView.H5P.instances[0];iv.pause();iv.seek(from);
    },start);
-   await page.waitForFunction(from=>{
-    const v=document.querySelector('#swarm-player').contentDocument.querySelector('video');
-    return v.paused && !v.seeking && Math.abs(v.currentTime-from)<0.2;
-   },start);
+   await expect.poll(async()=>{const v=await state();return v.paused && Math.abs(v.time-start)<0.7;},{timeout:12000}).toBe(true);
    await player.getByRole('button',{name:'Play (k)',exact:true}).press('Enter');
-   await page.waitForFunction(at=>{
-    const v=document.querySelector('#swarm-player').contentDocument.querySelector('video');
-    return v.paused && Math.abs(v.currentTime-at)<0.8;
-   },q.time,{timeout:8000});
+   await expect.poll(async()=>{const v=await state();return v.paused && Math.abs(v.time-q.time)<0.8;},{timeout:15000}).toBe(true);
   };
   for (const q of lesson.questions) {
    await crossCheckpoint(q);
@@ -52,20 +52,13 @@ try {
    }
    // The narrow player can expose the quiz through its accessible launcher.
    await choose(right).waitFor({timeout:5000});
-   await page.waitForFunction(()=>document.querySelector('#swarm-player').contentDocument.querySelector('video').paused,undefined,{timeout:2500});
-   const actual=await root.evaluate(el=>{
-    const video=el.ownerDocument.querySelector('video');
-    return {paused:video.paused,time:video.currentTime,width:video.videoWidth};
-   });
-   assert.ok(actual.paused && actual.width===1920 && Math.abs(actual.time-q.time)<0.8, JSON.stringify(actual));
+   const actual=await state();
+   assert.ok(actual.paused && actual.width>=240 && Math.abs(actual.time-q.time)<0.8, JSON.stringify(actual));
    await choose(wrong).check();
    await check.click();
    await player.getByText(wrong.feedback,{exact:true}).waitFor();
    await player.getByRole('button',{name:/Review the explanation/}).click();
-   await page.waitForFunction(({target})=>{
-    const media=document.querySelector('#swarm-player').contentDocument.querySelector('video');
-    return Math.abs(media.currentTime-target)<3;
-   },{target:q.review});
+   await expect.poll(async()=>Math.abs((await state()).time-q.review),{timeout:10000}).toBeLessThan(3);
    await crossCheckpoint(q);
    const launcher=player.getByRole('button',{name:'Multiple Choice',exact:true});
    for(let n=0;n<60 && !await choose(right).isVisible();n++){

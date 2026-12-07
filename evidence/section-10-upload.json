@@ -1,0 +1,17 @@
+{
+  "titleOnYouTube": "How an AI Swarm Learns",
+  "url": "https://youtu.be/vynqBpDNjmc",
+  "channel": "DR. WOON KAI LIN",
+  "localMasterSha256": "00f51ea8c81603d498cf171b539be24dbccdee7d4cad5adb35359f552ddb438f",
+  "timelineFrames": 10229,
+  "fps": 30,
+  "embeddedVideoDurationSeconds": 341.021,
+  "decodedEmbeddedResolution": [854, 480],
+  "verificationMethod": "Played the YouTube upload inside the section 10 H5P export in Chrome. Sought to three interior times and visually compared decoded frames side by side with the local master.",
+  "observedFrames": [
+    {"seconds": 95, "visual": "128-agent research network and shared feature prompt"},
+    {"seconds": 175, "visual": "Parameter-space projection with personal residual"},
+    {"seconds": 270, "visual": "Later-round stress error graph and 1.37 GPa endpoint"}
+  ]
+}
+

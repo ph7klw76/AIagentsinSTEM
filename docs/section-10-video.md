@@ -19,5 +19,5 @@ The Pages workflow renders the MP4 while the YouTube ID is pending. The section 
 
 Upload the master and English SRT to YouTube Studio and enable embedding. Confirm playback and compare the duration and distinctive frames at 1:35 (discovery network), 2:55 (projection), and 4:30 (held-out error). Put the verified ID in `content/swarm-lecture/edition.json`. Rebuilding switches the player and downloadable H5P activity to YouTube. The website build and native-package import checks run in GitHub Actions.
 
-For the course-hosted edition, run `node scripts/check-swarm-player.mjs SECTION_10_PAGE_URL` with Playwright Chromium installed, or supply a local browser path through `CHROME_PATH`. It exercises every pause, incorrect answer, feedback, review, retry and correct answer at two viewport widths.
+The verified YouTube upload is [How an AI Swarm Learns](https://youtu.be/vynqBpDNjmc). For either edition, run `node scripts/check-swarm-player.mjs SECTION_10_PAGE_URL` with Playwright Chromium installed, or supply a local browser path through `CHROME_PATH`. It exercises every pause, incorrect answer, feedback, review, retry and correct answer at two viewport widths.
 
