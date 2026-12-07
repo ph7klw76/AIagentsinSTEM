@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.300
+Two molecular snapshots give different electronic couplings.
+
+2
+00:00:04.567 --> 00:00:06.633
+One gives ten millielectronvolts.
+
+3
+00:00:06.900 --> 00:00:08.267
+The other gives thirty.
+
+4
+00:00:08.533 --> 00:00:13.133
+The chemistry agent sends their average, twenty, to a transport specialist.
+
+5
+00:00:13.400 --> 00:00:15.467
+The message has the correct units.
+
+6
+00:00:15.733 --> 00:00:18.533
+But has the specialist received enough information?
+
+7
+00:00:19.067 --> 00:00:22.833
+Imagine a second pair of snapshots, both equal to twenty.
+
+8
+00:00:23.100 --> 00:00:25.367
+The two messages would look identical.
+
+9
+00:00:25.633 --> 00:00:29.167
+Predict whether they must also give the same average hopping rate.
+
+10
+00:00:29.433 --> 00:00:33.733
+Keep the temperature, driving force and reorganization energy fixed.
+
+11
+00:00:39.267 --> 00:00:47.200
+Under the localized, nonadiabatic Marcus model in this example, the rate is proportional to the squared magnitude of the coupling.
+
+12
+00:00:47.467 --> 00:00:49.533
+Follow the two samples separately.
+
+13
+00:00:49.800 --> 00:00:51.467
+Ten squared is one hundred.
+
+14
+00:00:51.733 --> 00:00:53.500
+Thirty squared is nine hundred.
+
+15
+00:00:53.767 --> 00:00:57.567
+Their average is five hundred, in squared millielectronvolts.
+
+16
+00:00:58.100 --> 00:01:00.300
+Squaring the message gives four hundred.
+
+17
+00:01:00.567 --> 00:01:05.000
+The missing hundred is the variance of these equally weighted real couplings.
+
+18
+00:01:05.267 --> 00:01:09.700
+The shortcut underestimates the specified mean rate by twenty percent.
+
+19
+00:01:09.967 --> 00:01:14.800
+A bulk mobility also depends on the transport network and the physical regime.
+
+20
+00:01:15.067 --> 00:01:18.133
+This calculation alone cannot predict its error.
+
+21
+00:01:20.000 --> 00:01:22.867
+Keep the model and the transport procedure fixed.
+
+22
+00:01:23.133 --> 00:01:24.867
+Replay the same case twice.
+
+23
+00:01:25.133 --> 00:01:26.800
+First supply only the mean.
+
+24
+00:01:27.067 --> 00:01:29.900
+Then supply the samples, their units and weights.
+
+25
+00:01:30.167 --> 00:01:33.600
+Predict what it would tell you if the second replay succeeded.
+
+26
+00:01:34.133 --> 00:01:40.200
+Would you first revise the specialist’s arithmetic, change the message, or recruit another scientist?
+
+27
+00:01:40.467 --> 00:01:43.733
+Decide which comparison isolates the lost information.
+
+28
+00:01:49.267 --> 00:01:55.167
+If the unchanged specialist succeeds with the samples, the handoff is the first candidate for repair.
+
+29
+00:01:55.433 --> 00:01:58.400
+If it still squares the mean, examine its procedure.
+
+30
+00:01:58.667 --> 00:02:06.967
+If the arithmetic passes but the physical model fails across a regime, test whether recruiting a model assessor earns its cost.
+
+31
+00:02:07.500 --> 00:02:12.733
+EvoTeam studies reusable teams, specialist experience and interaction rules.
+
+32
+00:02:13.000 --> 00:02:20.433
+EvoMoSkill gives a frozen executor a shared procedure and at most one routed expert procedure per invocation.
+
+33
+00:02:20.700 --> 00:02:26.133
+Combining those two mechanisms for a materials investigation is a proposed experiment.
+
+34
+00:02:26.400 --> 00:02:28.700
+Each paper evaluated its own system.
+
+35
+00:02:30.567 --> 00:02:34.700
+Separate the clock of one investigation from the clock of a release.
+
+36
+00:02:34.967 --> 00:02:39.800
+Within a case, the team can ask for the missing unit or rerun a calculation.
+
+37
+00:02:40.067 --> 00:02:44.467
+Between cases, a candidate edit must earn a place in the next snapshot.
+
+38
+00:02:45.000 --> 00:02:50.500
+Compare parent and candidate on the same validation compounds with the same tool budget.
+
+39
+00:02:50.767 --> 00:02:54.833
+Suppose their average errors improve, but two compounds get worse.
+
+40
+00:02:55.100 --> 00:03:00.033
+Should the coordinator immediately inspect the locked test set to choose the best draft?
+
+41
+00:03:05.567 --> 00:03:07.900
+Use validation to select the draft.
+
+42
+00:03:08.167 --> 00:03:16.100
+Reserve fresh compounds for the final test, group related snapshots, and start every test case from the same accepted state.
+
+43
+00:03:16.367 --> 00:03:20.367
+A score on that test estimates transfer under the declared conditions.
+
+44
+00:03:20.900 --> 00:03:27.800
+The four illustrative paired errors in the notes improve on average by zero point one zero five log units.
+
+45
+00:03:28.067 --> 00:03:30.433
+Two cases improve and two regress.
+
+46
+00:03:30.700 --> 00:03:34.167
+Record those differences alongside cost and coverage.
+
+47
+00:03:34.433 --> 00:03:37.967
+In the lab, change the coupling spread while keeping its mean fixed.
+
+48
+00:03:38.233 --> 00:03:42.033
+Then design a paired replay that could disprove your explanation.
+

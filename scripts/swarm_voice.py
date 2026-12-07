@@ -12,14 +12,17 @@ import soundfile as sf
 
 parser = argparse.ArgumentParser()
 parser.add_argument("toolkit", type=Path)
+parser.add_argument("--lesson", choices=["10", "11"], default="10")
 args = parser.parse_args()
 sys.path.insert(0, str(args.toolkit.resolve()))
 from scripts.neural_narration import Engine
 
 root = Path(__file__).resolve().parents[1]
-out = root / ".local/swarm"
+slug = "swarm" if args.lesson == "10" else "frozen"
+content = root / "content" / (slug + "-lecture")
+out = root / ".local" / slug
 out.mkdir(parents=True, exist_ok=True)
-script = json.loads((root / "content/swarm-lecture/script.json").read_text(encoding="utf8"))
+script = json.loads((content / "script.json").read_text(encoding="utf8"))
 voice = Engine("kokoro_heart")
 rate = voice.sr
 samples_per_frame = rate // 30
@@ -59,7 +62,7 @@ voice.close()
 assert cursor < 720 * 30
 sf.write(out / "narration.wav", np.concatenate(blocks), rate, subtype="PCM_24")
 timing = dict(fps=30, frames=cursor, scenes=scenes, cues=cues)
-(root / "content/swarm-lecture/timing.json").write_text(json.dumps(timing, indent=2)+"\n", encoding="utf8")
+(content / "timing.json").write_text(json.dumps(timing, indent=2)+"\n", encoding="utf8")
 def stamp(frame, separator):
     ms = round(frame*1000/30)
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}{separator}{ms%1000:03}"
@@ -67,5 +70,5 @@ for ext, sep in [("srt", ","), ("vtt", ".")]:
     output = "WEBVTT\n\n" if ext=="vtt" else ""
     for i, cue in enumerate(cues, 1):
         output += f"{i}\n{stamp(cue['start'], sep)} --> {stamp(cue['end'], sep)}\n{cue['text']}\n\n"
-    (root / f"web/lesson-10/swarm.{ext}").write_text(output, encoding="utf8")
+    (root / f"web/lesson-{args.lesson}/{slug}.{ext}").write_text(output, encoding="utf8")
 

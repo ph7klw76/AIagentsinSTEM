@@ -1,0 +1,100 @@
+{
+  "title": "What can a frozen scientific agent learn?",
+  "scenes": [
+    {
+      "title": "The missing measurement",
+      "lines": [
+        "Two molecular snapshots give different electronic couplings. One gives ten millielectronvolts. The other gives thirty. The chemistry agent sends their average, twenty, to a transport specialist. The message has the correct units. But has the specialist received enough information?",
+        "Imagine a second pair of snapshots, both equal to twenty. The two messages would look identical. Predict whether they must also give the same average hopping rate. Keep the temperature, driving force and reorganization energy fixed."
+      ]
+    },
+    {
+      "title": "What averaging erases",
+      "lines": [
+        "Under the localized, nonadiabatic Marcus model in this example, the rate is proportional to the squared magnitude of the coupling. Follow the two samples separately. Ten squared is one hundred. Thirty squared is nine hundred. Their average is five hundred, in squared millielectronvolts.",
+        "Squaring the message gives four hundred. The missing hundred is the variance of these equally weighted real couplings. The shortcut underestimates the specified mean rate by twenty percent. A bulk mobility also depends on the transport network and the physical regime. This calculation alone cannot predict its error."
+      ]
+    },
+    {
+      "title": "Replay the handoff",
+      "lines": [
+        "Keep the model and the transport procedure fixed. Replay the same case twice. First supply only the mean. Then supply the samples, their units and weights. Predict what it would tell you if the second replay succeeded.",
+        "Would you first revise the specialist’s arithmetic, change the message, or recruit another scientist? Decide which comparison isolates the lost information."
+      ]
+    },
+    {
+      "title": "Three places a team can learn",
+      "lines": [
+        "If the unchanged specialist succeeds with the samples, the handoff is the first candidate for repair. If it still squares the mean, examine its procedure. If the arithmetic passes but the physical model fails across a regime, test whether recruiting a model assessor earns its cost.",
+        "EvoTeam studies reusable teams, specialist experience and interaction rules. EvoMoSkill gives a frozen executor a shared procedure and at most one routed expert procedure per invocation. Combining those two mechanisms for a materials investigation is a proposed experiment. Each paper evaluated its own system."
+      ]
+    },
+    {
+      "title": "Decide what survives",
+      "lines": [
+        "Separate the clock of one investigation from the clock of a release. Within a case, the team can ask for the missing unit or rerun a calculation. Between cases, a candidate edit must earn a place in the next snapshot.",
+        "Compare parent and candidate on the same validation compounds with the same tool budget. Suppose their average errors improve, but two compounds get worse. Should the coordinator immediately inspect the locked test set to choose the best draft?"
+      ]
+    },
+    {
+      "title": "Design the final exam",
+      "lines": [
+        "Use validation to select the draft. Reserve fresh compounds for the final test, group related snapshots, and start every test case from the same accepted state. A score on that test estimates transfer under the declared conditions.",
+        "The four illustrative paired errors in the notes improve on average by zero point one zero five log units. Two cases improve and two regress. Record those differences alongside cost and coverage. In the lab, change the coupling spread while keeping its mean fixed. Then design a paired replay that could disprove your explanation."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "scene": 0,
+      "id": "S11-Q1",
+      "prompt": "With the same mean coupling, must the two snapshot pairs give the same mean rate?",
+      "answers": [
+        {
+          "text": "No. The two pairs can have different second moments.",
+          "correct": true,
+          "feedback": "The rate weights each coupling by its squared magnitude."
+        },
+        {
+          "text": "Yes. A shared mean fixes the average rate.",
+          "correct": false,
+          "feedback": "Try squaring each of the two values before averaging, and compare with two identical snapshots."
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "id": "S11-Q2",
+      "prompt": "The unchanged specialist succeeds when it receives both samples. Which change should be tested first?",
+      "answers": [
+        {
+          "text": "Send a sufficient statistic or the weighted samples in the handoff.",
+          "correct": true,
+          "feedback": "The replay isolated the evidence available to the recipient."
+        },
+        {
+          "text": "Retrain the model and add a specialist at the same time.",
+          "correct": false,
+          "feedback": "Changing two mechanisms together obscures which one repaired the error."
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "id": "S11-Q3",
+      "prompt": "Which data should select a candidate release?",
+      "answers": [
+        {
+          "text": "Matched validation compounds under the declared budget.",
+          "correct": true,
+          "feedback": "The locked test remains available to estimate transfer after selection."
+        },
+        {
+          "text": "The locked final compounds, after checking each draft.",
+          "correct": false,
+          "feedback": "Repeated inspection turns the final compounds into selection data."
+        }
+      ]
+    }
+  ]
+}

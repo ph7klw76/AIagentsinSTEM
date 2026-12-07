@@ -1,0 +1,284 @@
+{
+  "fps": 30,
+  "frames": 6702,
+  "scenes": [
+    {
+      "start": 0,
+      "hold": 1028,
+      "end": 1163,
+      "title": "The missing measurement"
+    },
+    {
+      "start": 1163,
+      "hold": 2360,
+      "end": 2385,
+      "title": "What averaging erases"
+    },
+    {
+      "start": 2385,
+      "hold": 3128,
+      "end": 3263,
+      "title": "Replay the handoff"
+    },
+    {
+      "start": 3263,
+      "hold": 4477,
+      "end": 4502,
+      "title": "Three places a team can learn"
+    },
+    {
+      "start": 4502,
+      "hold": 5417,
+      "end": 5552,
+      "title": "Decide what survives"
+    },
+    {
+      "start": 5552,
+      "hold": 6677,
+      "end": 6702,
+      "title": "Design the final exam"
+    }
+  ],
+  "cues": [
+    {
+      "start": 15,
+      "end": 129,
+      "text": "Two molecular snapshots give different electronic couplings."
+    },
+    {
+      "start": 137,
+      "end": 199,
+      "text": "One gives ten millielectronvolts."
+    },
+    {
+      "start": 207,
+      "end": 248,
+      "text": "The other gives thirty."
+    },
+    {
+      "start": 256,
+      "end": 394,
+      "text": "The chemistry agent sends their average, twenty, to a transport specialist."
+    },
+    {
+      "start": 402,
+      "end": 464,
+      "text": "The message has the correct units."
+    },
+    {
+      "start": 472,
+      "end": 556,
+      "text": "But has the specialist received enough information?"
+    },
+    {
+      "start": 572,
+      "end": 685,
+      "text": "Imagine a second pair of snapshots, both equal to twenty."
+    },
+    {
+      "start": 693,
+      "end": 761,
+      "text": "The two messages would look identical."
+    },
+    {
+      "start": 769,
+      "end": 875,
+      "text": "Predict whether they must also give the same average hopping rate."
+    },
+    {
+      "start": 883,
+      "end": 1012,
+      "text": "Keep the temperature, driving force and reorganization energy fixed."
+    },
+    {
+      "start": 1178,
+      "end": 1416,
+      "text": "Under the localized, nonadiabatic Marcus model in this example, the rate is proportional to the squared magnitude of the coupling."
+    },
+    {
+      "start": 1424,
+      "end": 1486,
+      "text": "Follow the two samples separately."
+    },
+    {
+      "start": 1494,
+      "end": 1544,
+      "text": "Ten squared is one hundred."
+    },
+    {
+      "start": 1552,
+      "end": 1605,
+      "text": "Thirty squared is nine hundred."
+    },
+    {
+      "start": 1613,
+      "end": 1727,
+      "text": "Their average is five hundred, in squared millielectronvolts."
+    },
+    {
+      "start": 1743,
+      "end": 1809,
+      "text": "Squaring the message gives four hundred."
+    },
+    {
+      "start": 1817,
+      "end": 1950,
+      "text": "The missing hundred is the variance of these equally weighted real couplings."
+    },
+    {
+      "start": 1958,
+      "end": 2091,
+      "text": "The shortcut underestimates the specified mean rate by twenty percent."
+    },
+    {
+      "start": 2099,
+      "end": 2244,
+      "text": "A bulk mobility also depends on the transport network and the physical regime."
+    },
+    {
+      "start": 2252,
+      "end": 2344,
+      "text": "This calculation alone cannot predict its error."
+    },
+    {
+      "start": 2400,
+      "end": 2486,
+      "text": "Keep the model and the transport procedure fixed."
+    },
+    {
+      "start": 2494,
+      "end": 2546,
+      "text": "Replay the same case twice."
+    },
+    {
+      "start": 2554,
+      "end": 2604,
+      "text": "First supply only the mean."
+    },
+    {
+      "start": 2612,
+      "end": 2697,
+      "text": "Then supply the samples, their units and weights."
+    },
+    {
+      "start": 2705,
+      "end": 2808,
+      "text": "Predict what it would tell you if the second replay succeeded."
+    },
+    {
+      "start": 2824,
+      "end": 3006,
+      "text": "Would you first revise the specialist\u2019s arithmetic, change the message, or recruit another scientist?"
+    },
+    {
+      "start": 3014,
+      "end": 3112,
+      "text": "Decide which comparison isolates the lost information."
+    },
+    {
+      "start": 3278,
+      "end": 3455,
+      "text": "If the unchanged specialist succeeds with the samples, the handoff is the first candidate for repair."
+    },
+    {
+      "start": 3463,
+      "end": 3552,
+      "text": "If it still squares the mean, examine its procedure."
+    },
+    {
+      "start": 3560,
+      "end": 3809,
+      "text": "If the arithmetic passes but the physical model fails across a regime, test whether recruiting a model assessor earns its cost."
+    },
+    {
+      "start": 3825,
+      "end": 3982,
+      "text": "EvoTeam studies reusable teams, specialist experience and interaction rules."
+    },
+    {
+      "start": 3990,
+      "end": 4213,
+      "text": "EvoMoSkill gives a frozen executor a shared procedure and at most one routed expert procedure per invocation."
+    },
+    {
+      "start": 4221,
+      "end": 4384,
+      "text": "Combining those two mechanisms for a materials investigation is a proposed experiment."
+    },
+    {
+      "start": 4392,
+      "end": 4461,
+      "text": "Each paper evaluated its own system."
+    },
+    {
+      "start": 4517,
+      "end": 4641,
+      "text": "Separate the clock of one investigation from the clock of a release."
+    },
+    {
+      "start": 4649,
+      "end": 4794,
+      "text": "Within a case, the team can ask for the missing unit or rerun a calculation."
+    },
+    {
+      "start": 4802,
+      "end": 4934,
+      "text": "Between cases, a candidate edit must earn a place in the next snapshot."
+    },
+    {
+      "start": 4950,
+      "end": 5115,
+      "text": "Compare parent and candidate on the same validation compounds with the same tool budget."
+    },
+    {
+      "start": 5123,
+      "end": 5245,
+      "text": "Suppose their average errors improve, but two compounds get worse."
+    },
+    {
+      "start": 5253,
+      "end": 5401,
+      "text": "Should the coordinator immediately inspect the locked test set to choose the best draft?"
+    },
+    {
+      "start": 5567,
+      "end": 5637,
+      "text": "Use validation to select the draft."
+    },
+    {
+      "start": 5645,
+      "end": 5883,
+      "text": "Reserve fresh compounds for the final test, group related snapshots, and start every test case from the same accepted state."
+    },
+    {
+      "start": 5891,
+      "end": 6011,
+      "text": "A score on that test estimates transfer under the declared conditions."
+    },
+    {
+      "start": 6027,
+      "end": 6234,
+      "text": "The four illustrative paired errors in the notes improve on average by zero point one zero five log units."
+    },
+    {
+      "start": 6242,
+      "end": 6313,
+      "text": "Two cases improve and two regress."
+    },
+    {
+      "start": 6321,
+      "end": 6425,
+      "text": "Record those differences alongside cost and coverage."
+    },
+    {
+      "start": 6433,
+      "end": 6539,
+      "text": "In the lab, change the coupling spread while keeping its mean fixed."
+    },
+    {
+      "start": 6547,
+      "end": 6661,
+      "text": "Then design a paired replay that could disprove your explanation."
+    }
+  ]
+}
