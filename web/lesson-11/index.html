@@ -1,6 +1,24 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nitrogen and scientific discovery · Section 11</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="lesson.css"></head>
 <body><main class="chapter"><header class="opening"><a href="../">← AI Agents in STEM</a><h1>How a scientific team improves from one round to the next</h1><p>Follow the autonomous discovery loop through nitrogen ionization. Trace a failed ground-state check into a revised agent skill, compare rival solver updates, and decide when to abandon an orbital-ranking hypothesis.</p></header>
 <section><h2>Watch &amp; Question</h2><iframe title="Nitrogen case study with chapters and an orbital prediction" style="width:100%;height:clamp(480px,65vw,820px);border:0" src="../exports/lesson-11.html" allowfullscreen></iframe><p><a href="nitrogen/nitrogen.mp4">Play or download the narrated film</a> · <a href="nitrogen/nitrogen.srt">English captions</a> · <a href="../downloads/lesson-11.h5p">Download the interactive activity</a></p></section>
+<section id="workflow" aria-labelledby="workflow-title">
+  <h2 id="workflow-title">How the discovery team works</h2>
+  <figure class="discovery-workflow">
+    <picture>
+      <source media="(max-width: 650px)" srcset="discovery-workflow-mobile.svg">
+      <img src="discovery-workflow.svg" alt="The coordinator assigns a bottleneck to specialists. Independent tests decide which changes earn a release. The reflection agent sends a proposed revision back for a paired test in the next round.">
+    </picture>
+    <figcaption>In the nitrogen case, a small residual hid an excited ionic state. The critic asked for a ground-state overlap check on a small reference problem. The orange arrow shows how that request becomes a candidate skill edit for the next round.</figcaption>
+  </figure>
+  <details><summary>Read the workflow step by step</summary><ol>
+    <li>The coordinator starts with a public failure and the accepted release. All ten roles share one frozen model. Physical laws, the evaluator, the data split and resource limits stay fixed.</li>
+    <li>Quantum mechanics and molecular symmetry identify the state and legal orbital spaces. Electron correlation and creative discovery propose rival explanations. Mathematical physics derives their predictions.</li>
+    <li>Computational physics implements candidates and controls at equal work. Scientific criticism specifies a falsifier. Literature investigation checks mathematical equivalence and prior art.</li>
+    <li>An independent evaluator compares both charge states, gap errors and costs. A custodian scores frozen finalists on fresh held-out cases. The team versions a qualifying change or keeps the parent and records the failure.</li>
+    <li>Reflection proposes an edit to a skill, handoff, team assignment or method. With budget left, the coordinator tests it against the parent in the next round. At the limit, the team reports its evidence and stops.</li>
+  </ol></details>
+  <p><a href="discovery-workflow.svg">Open the full-size diagram</a></p>
+</section>
 <section><h2>Run a discovery round</h2><p>Begin with the <a href="quantum-master-prompt.md">quantum many-body master prompt</a>. Use the <a href="discovery-prompts.md">specialist assignments and discovery prompts</a> to test competing explanations, revise a skill, and hand the next team a falsifiable prediction.</p></section>
 <section><h2>Design the handoff for round two</h2><p>A solver returns an ionic state with the requested spin and a tiny residual. Its energy is too high. What should the critic send to the computational physicist before two more candidates run?</p><details><summary>Compare your handoff</summary><p>Request an independent ground-subspace overlap on a small reference case. Give both candidates the same physically available start and Hamiltonian budget. Save the diagnostic, baseline and rejection condition in the revised skill.</p></details></section>
 <section><h2>Explain the discrepancy</h2><p>Suppose the neutral and cation total energies are both too high by 0.065 hartree. Predict the error in their ionization gap. What happens if only the cation error doubles?</p><details><summary>Check your reasoning</summary><p>The signed gap error is the cation error minus the neutral error. Equal errors cancel. If the cation error doubles, the gap is too high by 0.065 hartree, about 1.77 eV. Include both state errors when judging an orbital selector.</p></details></section>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1409" width="960" height="1409" role="img" aria-labelledby="title desc">
+<title id="title">One discovery round in a frozen-model scientific team</title>
+<desc id="desc">A coordinator routes a bottleneck to specialists. Independent numerical evaluation leads to acceptance or rejection. Reflection proposes a testable change to skills, handoffs, staffing or methods. The orange arrow returns the evidence to coordination while the budget permits.</desc>
+<defs><marker id="flow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#326b69"/></marker><marker id="again" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#ad531f"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7faf8"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="74" y="8" width="854" height="161" rx="12" fill="#103944" stroke="none"/>
+<text x="98" y="34" font-size="14" font-weight="700" fill="#a9e8d7">RESEARCH ORGANIZATION</text>
+<text x="98" y="66" font-size="33" font-weight="700" fill="#ffffff">One discovery round</text>
+<text x="98" y="115" font-size="19" font-weight="400" fill="#e2f2ee">Ten scientific roles share one frozen model. The physical laws, evaluator,</text>
+<text x="98" y="141" font-size="19" font-weight="400" fill="#e2f2ee">data split and resource limits stay fixed.</text>
+<path d="M501.0 169v26" fill="none" stroke="#326b69" stroke-width="2.5" marker-end="url(#flow)"/>
+<rect x="74" y="200" width="854" height="144" rx="12" fill="#ffffff" stroke="#abc9c6"/>
+<text x="98" y="225" font-size="14" font-weight="700" fill="#07675f">COORDINATION</text>
+<text x="98" y="253" font-size="25" font-weight="700" fill="#102f39">Choose a bottleneck</text>
+<text x="98" y="290" font-size="19" font-weight="400" fill="#264955">The coordinator reads the accepted release and public failure record, assigns</text>
+<text x="98" y="316" font-size="19" font-weight="400" fill="#264955">specialists and fixes the budget and decision rule.</text>
+<path d="M501.0 344v26" fill="none" stroke="#326b69" stroke-width="2.5" marker-end="url(#flow)"/>
+<rect x="74" y="375" width="854" height="413" rx="12" fill="#f0f8f4" stroke="#9bc4ba"/>
+<text x="98" y="401" font-size="14" font-weight="700" fill="#07675f">SPECIALIST WORK</text>
+<text x="98.0" y="431" font-size="25" font-weight="700" fill="#103944">Derive rival methods</text>
+<text x="98.0" y="470" font-size="19" font-weight="700" fill="#10594e">Quantum mechanics + molecular</text>
+<text x="98.0" y="496" font-size="19" font-weight="700" fill="#10594e">symmetry</text>
+<text x="98.0" y="522" font-size="19" font-weight="400" fill="#264955">Identify the state and enumerate</text>
+<text x="98.0" y="548" font-size="19" font-weight="400" fill="#264955">allowed orbital spaces.</text>
+<text x="98.0" y="586" font-size="19" font-weight="700" fill="#10594e">Electron correlation + creative</text>
+<text x="98.0" y="612" font-size="19" font-weight="700" fill="#10594e">discovery</text>
+<text x="98.0" y="638" font-size="19" font-weight="400" fill="#264955">Propose two mechanisms with different</text>
+<text x="98.0" y="664" font-size="19" font-weight="400" fill="#264955">failure signatures.</text>
+<text x="98.0" y="702" font-size="19" font-weight="700" fill="#10594e">Mathematical physics</text>
+<text x="98.0" y="728" font-size="19" font-weight="400" fill="#264955">Derive the update and the limit where</text>
+<text x="98.0" y="754" font-size="19" font-weight="400" fill="#264955">it recovers a known method.</text>
+<text x="521.0" y="431" font-size="25" font-weight="700" fill="#103944">Implement and challenge</text>
+<text x="521.0" y="470" font-size="19" font-weight="700" fill="#10594e">Computational physics</text>
+<text x="521.0" y="496" font-size="19" font-weight="400" fill="#264955">Implement both candidates and a</text>
+<text x="521.0" y="522" font-size="19" font-weight="400" fill="#264955">conventional control at equal work.</text>
+<text x="521.0" y="560" font-size="19" font-weight="700" fill="#10594e">Scientific criticism</text>
+<text x="521.0" y="586" font-size="19" font-weight="400" fill="#264955">Specify a wrong-root check and a</text>
+<text x="521.0" y="612" font-size="19" font-weight="400" fill="#264955">result that would reject each</text>
+<text x="521.0" y="638" font-size="19" font-weight="400" fill="#264955">proposal.</text>
+<text x="521.0" y="676" font-size="19" font-weight="700" fill="#10594e">Literature investigation</text>
+<text x="521.0" y="702" font-size="19" font-weight="400" fill="#264955">Compare equations and update</text>
+<text x="521.0" y="728" font-size="19" font-weight="400" fill="#264955">directions with published methods.</text>
+<path d="M501.0 423V769" stroke="#bad5cc"/>
+<path d="M501.0 788v26" fill="none" stroke="#326b69" stroke-width="2.5" marker-end="url(#flow)"/>
+<rect x="74" y="819" width="854" height="144" rx="12" fill="#ffffff" stroke="#abc9c6"/>
+<text x="98" y="844" font-size="14" font-weight="700" fill="#07675f">INDEPENDENT EVALUATION</text>
+<text x="98" y="872" font-size="25" font-weight="700" fill="#102f39">Score parent and candidate</text>
+<text x="98" y="909" font-size="19" font-weight="400" fill="#264955">A separate evaluator checks state identity, both charge energies, gap error</text>
+<text x="98" y="935" font-size="19" font-weight="400" fill="#264955">and cost. A custodian scores frozen finalists once on fresh held-out cases.</text>
+<path d="M501.0 963v26" fill="none" stroke="#326b69" stroke-width="2.5" marker-end="url(#flow)"/>
+<rect x="74" y="994" width="854" height="171" rx="12" fill="#ffffff" stroke="#abc9c6"/>
+<text x="98" y="1019" font-size="14" font-weight="700" fill="#07675f">RELEASE DECISION</text>
+<text x="98.0" y="1048" font-size="25" font-weight="700" fill="#11624d">Pass the gate</text>
+<text x="98.0" y="1084" font-size="19" font-weight="400" fill="#264955">Version the accepted method or team</text>
+<text x="98.0" y="1110" font-size="19" font-weight="400" fill="#264955">change with its evidence.</text>
+<text x="521.0" y="1048" font-size="25" font-weight="700" fill="#8a411b">Miss the gate</text>
+<text x="521.0" y="1084" font-size="19" font-weight="400" fill="#264955">Keep the parent. Save the rejected</text>
+<text x="521.0" y="1110" font-size="19" font-weight="400" fill="#264955">proposal and the case that defeated</text>
+<text x="521.0" y="1136" font-size="19" font-weight="400" fill="#264955">it.</text>
+<path d="M501.0 1165v26" fill="none" stroke="#326b69" stroke-width="2.5" marker-end="url(#flow)"/>
+<rect x="74" y="1196" width="854" height="203" rx="12" fill="#fdf3e8" stroke="#d8a67b"/>
+<text x="98" y="1221" font-size="14" font-weight="700" fill="#90451e">REFLECTION</text>
+<text x="98" y="1250" font-size="25" font-weight="700" fill="#693b23">Propose one change for the next test</text>
+<text x="98" y="1286" font-size="19" font-weight="400" fill="#264955">Revise a skill, a handoff, the team roster or a mathematical method. Record</text>
+<text x="98" y="1312" font-size="19" font-weight="400" fill="#264955">the trigger, expected gain and revert condition.</text>
+<text x="98" y="1345" font-size="19" font-weight="700" fill="#783a1a">Budget left? Replay the change against its parent next round. At the limit,</text>
+<text x="98" y="1371" font-size="19" font-weight="700" fill="#783a1a">stop and report.</text>
+<path d="M74 1238H24V240H69" fill="none" stroke="#ad531f" stroke-width="2.5" marker-end="url(#again)"/>
+</g>
+</svg>

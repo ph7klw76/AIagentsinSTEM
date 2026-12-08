@@ -77,3 +77,7 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 1. Start the campaign with the [original quantum many-body master prompt](docs/section-11/quantum-master-prompt.md).
 2. Run the [ten specialist assignments, eight discovery stages and round-to-round reflection prompt](docs/section-11/discovery-prompts.md).
 3. Compare your decisions with the [worked nitrogen case](web/lesson-11/nitrogen/notes.md) and [editable lecture sources](content/quantum-lecture/).
+
+![Discovery workflow from specialist assignments through independent evaluation, release decisions and round-to-round skill revision](web/lesson-11/discovery-workflow.svg)
+
+[Open the workflow with its nitrogen example and text description](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/#workflow).
