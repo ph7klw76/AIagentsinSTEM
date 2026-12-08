@@ -44,3 +44,5 @@ Use disjoint development, validation and locked final sets. Test numerical gener
 
 Open [the standalone master prompt](codex-master-prompt.md) and copy the complete file into Codex. It retains the objective, architecture, roles, three learning mechanisms, independent benchmarks, evolution loop, operating modes, comparisons, extensions and deliverables from section 24 of the supplied notes.
 
+
+[Apply the team protocol to nitrogen ionization](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/). The case study includes a narrated experiment, a symmetry prediction and a transfer exercise.

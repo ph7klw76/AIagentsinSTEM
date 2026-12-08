@@ -48,6 +48,10 @@
     "web/lesson-11/build-scientific-intelligence-720p.mp4": {
       "maxFileBytes": 15000000,
       "reason": "Course-hosted delivery of the section 11 build walkthrough for native H5P playback."
+    },
+    "web/lesson-11/nitrogen/nitrogen.mp4": {
+      "reason": "Finished course-hosted section 11 nitrogen lecture.",
+      "maxFileBytes": 15000000
     }
   }
 }

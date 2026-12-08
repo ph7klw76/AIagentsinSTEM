@@ -1,0 +1,62 @@
+[
+  {
+    "title": "The research question",
+    "start": 0,
+    "frames": 464,
+    "speechSeconds": 14.733333333333333
+  },
+  {
+    "title": "Define the observable",
+    "start": 464,
+    "frames": 558,
+    "speechSeconds": 17.866666666666667
+  },
+  {
+    "title": "Diagnose the bottleneck",
+    "start": 1022,
+    "frames": 602,
+    "speechSeconds": 19.333333333333332
+  },
+  {
+    "title": "Test the proposed mechanism",
+    "start": 1624,
+    "frames": 626,
+    "speechSeconds": 20.133333333333333
+  },
+  {
+    "title": "Make a prediction",
+    "start": 2250,
+    "frames": 830,
+    "speechSeconds": 19.666666666666668
+  },
+  {
+    "title": "Count the choices",
+    "start": 3080,
+    "frames": 664,
+    "speechSeconds": 21.4
+  },
+  {
+    "title": "Change the hypothesis",
+    "start": 3744,
+    "frames": 664,
+    "speechSeconds": 21.4
+  },
+  {
+    "title": "Check scientific novelty",
+    "start": 4408,
+    "frames": 510,
+    "speechSeconds": 16.266666666666666
+  },
+  {
+    "title": "Match the measurement",
+    "start": 4918,
+    "frames": 778,
+    "speechSeconds": 25.2
+  },
+  {
+    "title": "Transfer the lesson",
+    "start": 5696,
+    "frames": 550,
+    "speechSeconds": 17.6
+  }
+]

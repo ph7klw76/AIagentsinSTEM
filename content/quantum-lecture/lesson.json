@@ -1,0 +1,104 @@
+{
+  "scenes": [
+    {
+      "title": "The research question",
+      "display": "Can a frozen AI team learn to do better physics?",
+      "utterances": [
+        {
+          "id": "u01",
+          "spoken": "A frozen model can still change how its team works. Let's ask it to predict how much energy molecular nitrogen needs to lose an electron. Our test is whether changing a scientific instruction produces a better prediction on fresh cases."
+        }
+      ]
+    },
+    {
+      "title": "Define the observable",
+      "display": "Vertical ionization • fixed neutral geometry",
+      "utterances": [
+        {
+          "id": "u02",
+          "spoken": "Nitrogen has fourteen electrons. Its cation has thirteen. For vertical ionization, hold the nuclei at the neutral equilibrium distance and subtract the neutral energy from the ionic energy. For an adiabatic electronic gap, let each state reach its own minimum."
+        }
+      ]
+    },
+    {
+      "title": "Diagnose the bottleneck",
+      "display": "A small residual can belong to an excited state",
+      "utterances": [
+        {
+          "id": "u03",
+          "spoken": "Start with the coordinator's prompt. Show the worst case and the cheapest test that identifies its cause. In the pilot, the nitrogen ion had the right spin but almost no overlap with the reference ground state. Even an exact excited state has zero residual. The critic therefore added a ground state check."
+        }
+      ]
+    },
+    {
+      "title": "Test the proposed mechanism",
+      "display": "6 Hamiltonian applications per case",
+      "utterances": [
+        {
+          "id": "u04",
+          "spoken": "The correlation specialist used previous Hamiltonian products to fit a diagonal correction. The control started from the same Hartree Fock state. Across seven cases, mean energy error fell by about fifty percent at six Hamiltonian applications per case. The extra arithmetic made the small matrix tests slower."
+        }
+      ]
+    },
+    {
+      "title": "Make a prediction",
+      "display": "How many rank-two spaces preserve symmetry?",
+      "utterances": [
+        {
+          "id": "u05",
+          "spoken": "Now predict which virtual orbitals the team can retain. In this specific parent space there is one even pi pair, one odd pi pair, and one odd sigma singlet. The team must retain exactly two orbitals. A pi pair must stay together. How many different spaces are possible?"
+        }
+      ]
+    },
+    {
+      "title": "Count the choices",
+      "display": "πg pair    or    πu pair",
+      "utterances": [
+        {
+          "id": "u06",
+          "spoken": "There are two. Keep the even pair or the odd pair. A rotation within one pair changes the orbital labels but preserves its projector. The independent evaluator tried both choices at four nitrogen geometries. At three geometries even the better choice missed the target of zero point zero four three electron volts."
+        }
+      ]
+    },
+    {
+      "title": "Change the hypothesis",
+      "display": "An external correction can recover missing correlation",
+      "utterances": [
+        {
+          "id": "u07",
+          "spoken": "The reflection agent changed the next instruction. Count the legal spaces before ranking them. If all fail, test a larger space or a correction for discarded configurations. On three fresh geometries the ordinary correction beat the proposed charge weighted version at equal work. Keep the ordinary correction and archive the losing idea."
+        }
+      ]
+    },
+    {
+      "title": "Check scientific novelty",
+      "display": "Compare the direction added to the trial space",
+      "utterances": [
+        {
+          "id": "u08",
+          "spoken": "The literature investigator found a further limit. A full inner eigensolve gave a direction about five degrees away. A published single Davidson step with the same coefficients agreed to numerical precision. Priority for the way of fitting those coefficients is still open."
+        }
+      ]
+    },
+    {
+      "title": "Match the measurement",
+      "display": "Rotationless nitrogen threshold • electron volts",
+      "utterances": [
+        {
+          "id": "u09",
+          "spoken": "Finally, compare like with like. A separate conventional coupled cluster calculation, including basis extrapolation and vibrational and scalar relativistic corrections, estimated the rotationless threshold at fifteen point six one nine electron volts. That is about zero point zero three nine electron volts above experiment. This retrospective agreement does not establish a transferable error bound."
+        }
+      ]
+    },
+    {
+      "title": "Transfer the lesson",
+      "display": "What evidence would change your next prompt?",
+      "utterances": [
+        {
+          "id": "u10",
+          "spoken": "Imagine another molecule gives a better ionization gap while both individual energies get worse. Ask for signed errors in both charge states before promoting the method. Freeze the control and the rejection rule. Change the team's instruction only when a fresh test shows which failure it can prevent."
+        }
+      ]
+    }
+  ]
+}
