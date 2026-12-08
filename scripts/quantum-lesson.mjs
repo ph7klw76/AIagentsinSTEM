@@ -17,7 +17,7 @@ export async function buildQuantum(context, output) {
     ]
   };
   const base = 'https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/';
-  await writeActivity({id:'11-nitrogen',order:'11',title:'When should a quantum research team change its hypothesis?',
+  await writeActivity({embeddedChapters:true,id:'11-nitrogen',order:'11',title:'When should a quantum research team change its hypothesis?',
     frames:timeline.at(-1).start + timeline.at(-1).frames,
     chapters:timeline.map(s=>({time:s.start/30,label:s.title})),question,questions:[question],
     mediaUrl:base+'nitrogen.mp4',captionUrl:base+'nitrogen.vtt',
