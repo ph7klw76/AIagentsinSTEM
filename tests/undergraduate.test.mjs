@@ -4,6 +4,19 @@ import fs from 'node:fs/promises';
 import AdmZip from 'adm-zip';
 import {frozenLesson} from '../scripts/frozen-lesson.mjs';
 
+test('Section 11 serves the nitrogen activity and both complete research prompts', async () => {
+ const lesson = await fs.readFile('dist/lesson-11/index.html', 'utf8');
+ assert.ok(lesson.includes('src="../exports/lesson-11.html"'));
+ for (const name of ['quantum-master-prompt.md', 'discovery-prompts.md']) {
+  assert.ok(lesson.includes('href="' + name + '"'));
+  assert.equal(await fs.readFile('dist/lesson-11/' + name, 'utf8'),
+   await fs.readFile('docs/section-11/' + name, 'utf8'));
+ }
+ const activity = JSON.parse(new AdmZip('dist/downloads/lesson-11.h5p').readAsText('content/content.json')).interactiveVideo;
+ assert.ok(activity.video.files[0].path.endsWith('/lesson-11/nitrogen/nitrogen.mp4'));
+ assert.equal(activity.assets.bookmarks.length, 22);
+});
+
 test('undergraduate force cases and three prediction holds match the delivered edition',async()=>{
  const data=JSON.parse(await fs.readFile('web/lesson-11/mechanics.json','utf8'));
  for(const row of data.ramp){
@@ -17,7 +30,7 @@ test('undergraduate force cases and three prediction holds match the delivered e
  }
  assert.ok(Math.abs(data.angles[1].a-7.515)<.001);
  const lesson=await frozenLesson();
- const iv=JSON.parse(new AdmZip('dist/downloads/lesson-11.h5p').readAsText('content/content.json')).interactiveVideo;
+ const iv=JSON.parse(new AdmZip('dist/downloads/lesson-11-archive.h5p').readAsText('content/content.json')).interactiveVideo;
  assert.equal(iv.video.files[0].path,lesson.mediaUrl||'https://www.youtube.com/watch?v='+lesson.youtubeId);
  assert.equal(iv.assets.bookmarks.length,lesson.chapters.length);
  const timing=JSON.parse(await fs.readFile('content/frozen-lecture/timing.json','utf8'));

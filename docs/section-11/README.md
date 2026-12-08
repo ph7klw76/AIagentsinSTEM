@@ -1,6 +1,10 @@
-# Build self-evolving scientific intelligence
+# Section 11 · Quantum many-body method discovery
 
-Start with the [interactive lecture](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/#watch), [Astra closing demonstration](https://youtu.be/03h5ia_dFg0?t=266), or [complete Codex master prompt](codex-master-prompt.md). The [full undergraduate reading](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/notes.html) contains all 27 topics and the original diagrams.
+[Watch the current lecture](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/). Use the [quantum many-body master prompt](quantum-master-prompt.md) to set up the team. Then use the [discovery prompts](discovery-prompts.md) to run the ten specialists, test hypotheses, revise instructions and start the next round. Compare your decisions with the [worked nitrogen case](../../web/lesson-11/nitrogen/notes.md).
+
+## Earlier undergraduate materials
+
+Start with the [interactive lecture](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/archive.html#watch), [Astra closing demonstration](https://youtu.be/03h5ia_dFg0?t=266), or [complete Codex master prompt](codex-master-prompt.md). The [full undergraduate reading](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/notes.html) contains all 27 topics and the original diagrams.
 
 ## Conceptual foundations
 
@@ -44,3 +48,5 @@ Use disjoint development, validation and locked final sets. Test numerical gener
 
 Open [the standalone master prompt](codex-master-prompt.md) and copy the complete file into Codex. It retains the objective, architecture, roles, three learning mechanisms, independent benchmarks, evolution loop, operating modes, comparisons, extensions and deliverables from section 24 of the supplied notes.
 
+
+[Apply the team protocol to nitrogen ionization](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/). The case study includes a narrated experiment, a symmetry prediction and a transfer exercise.

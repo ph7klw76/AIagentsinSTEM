@@ -1,0 +1,178 @@
+[
+  {
+    "key": "original0",
+    "title": "The research question",
+    "start": 0,
+    "frames": 464,
+    "speechSeconds": 14.733333333333333,
+    "revealFrame": 271
+  },
+  {
+    "key": "loop",
+    "title": "The autonomous discovery loop",
+    "start": 464,
+    "frames": 946,
+    "speechSeconds": 30.8,
+    "revealFrame": 894
+  },
+  {
+    "key": "original1",
+    "title": "Define the observable",
+    "start": 1410,
+    "frames": 558,
+    "speechSeconds": 17.866666666666667,
+    "revealFrame": 1550
+  },
+  {
+    "key": "contract",
+    "title": "Set the contract before scoring",
+    "start": 1968,
+    "frames": 960,
+    "speechSeconds": 31.266666666666666,
+    "revealFrame": 2486
+  },
+  {
+    "key": "branches",
+    "title": "Give two explanations different tests",
+    "start": 2928,
+    "frames": 854,
+    "speechSeconds": 27.733333333333334,
+    "revealFrame": 3284
+  },
+  {
+    "key": "original2",
+    "title": "Diagnose the bottleneck",
+    "start": 3782,
+    "frames": 602,
+    "speechSeconds": 19.333333333333332,
+    "revealFrame": 3990
+  },
+  {
+    "key": "memory",
+    "title": "Write the first skill revision",
+    "start": 4384,
+    "frames": 922,
+    "speechSeconds": 30.0,
+    "revealFrame": 4845
+  },
+  {
+    "key": "derive",
+    "title": "Derive a candidate that can fail",
+    "start": 5306,
+    "frames": 906,
+    "speechSeconds": 29.466666666666665,
+    "revealFrame": 5679
+  },
+  {
+    "key": "original3",
+    "title": "Test the proposed mechanism",
+    "start": 6212,
+    "frames": 626,
+    "speechSeconds": 20.133333333333333,
+    "revealFrame": 6486
+  },
+  {
+    "key": "gate",
+    "title": "A better average can still lose",
+    "start": 6838,
+    "frames": 896,
+    "speechSeconds": 29.133333333333333,
+    "revealFrame": 7319
+  },
+  {
+    "key": "original7",
+    "title": "Check scientific novelty",
+    "start": 7734,
+    "frames": 510,
+    "speechSeconds": 16.266666666666666,
+    "revealFrame": 7954
+  },
+  {
+    "key": "bottleneck",
+    "title": "Locate the larger error",
+    "start": 8244,
+    "frames": 850,
+    "speechSeconds": 27.6,
+    "revealFrame": 8671
+  },
+  {
+    "key": "selectors",
+    "title": "Generate competing orbital rules",
+    "start": 9094,
+    "frames": 876,
+    "speechSeconds": 28.466666666666665,
+    "revealFrame": 9507
+  },
+  {
+    "key": "diagnosis",
+    "title": "A mixed result changes the handoff",
+    "start": 9970,
+    "frames": 926,
+    "speechSeconds": 30.133333333333333,
+    "revealFrame": 10470
+  },
+  {
+    "key": "original4",
+    "title": "Make a prediction",
+    "start": 10896,
+    "frames": 830,
+    "speechSeconds": 19.666666666666668,
+    "revealFrame": 11252
+  },
+  {
+    "key": "original5",
+    "title": "Count the choices",
+    "start": 11726,
+    "frames": 664,
+    "speechSeconds": 21.4,
+    "revealFrame": 12003
+  },
+  {
+    "key": "four",
+    "title": "Four ways a team changes",
+    "start": 12390,
+    "frames": 922,
+    "speechSeconds": 30.0,
+    "revealFrame": 12917
+  },
+  {
+    "key": "cost",
+    "title": "Test the fork at equal work",
+    "start": 13312,
+    "frames": 950,
+    "speechSeconds": 30.933333333333334,
+    "revealFrame": 13838
+  },
+  {
+    "key": "original6",
+    "title": "Change the hypothesis",
+    "start": 14262,
+    "frames": 664,
+    "speechSeconds": 21.4,
+    "revealFrame": 14593
+  },
+  {
+    "key": "release",
+    "title": "Freeze, falsify and repeat",
+    "start": 14926,
+    "frames": 980,
+    "speechSeconds": 31.933333333333334,
+    "revealFrame": 15402
+  },
+  {
+    "key": "original8",
+    "title": "Match the measurement",
+    "start": 15906,
+    "frames": 778,
+    "speechSeconds": 25.2,
+    "revealFrame": 16388
+  },
+  {
+    "key": "original9",
+    "title": "Transfer the lesson",
+    "start": 16684,
+    "frames": 550,
+    "speechSeconds": 17.6,
+    "revealFrame": 16997
+  }
+]
