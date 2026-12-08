@@ -72,6 +72,8 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 
 ## Section 11 · Self-improving agents for quantum many-body discovery
 
+[Research page](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) · [Paper (PDF)](web/lesson-11/research/paper.pdf) · [Reproduction guide](web/lesson-11/research/REPRODUCIBILITY.md) · [Complete supplement (ZIP)](web/lesson-11/research/davidson-reproduction.zip)
+
 [Watch the 9:34 nitrogen lecture](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) or [open the video on GitHub](web/lesson-11/nitrogen/nitrogen.mp4). Follow a frozen-model team as it diagnoses a wrong electronic state, tests competing solver updates, and changes course when orbital selection reaches a symmetry limit.
 
 1. Start the campaign with the [original quantum many-body master prompt](docs/section-11/quantum-master-prompt.md).

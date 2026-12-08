@@ -7,6 +7,12 @@ import {frozenLesson} from '../scripts/frozen-lesson.mjs';
 test('Section 11 serves the nitrogen activity and both complete research prompts', async () => {
  const lesson = await fs.readFile('dist/lesson-11/index.html', 'utf8');
  assert.ok(lesson.includes('src="../exports/lesson-11.html"'));
+ for (const file of ['paper.pdf', 'paper.html', 'davidson-reproduction.zip', 'reproduce.html',
+  'REPRODUCIBILITY.md', 'cases.csv', 'convergence.csv', 'summary.json', 'convergence.svg']) {
+  const asset = 'lesson-11/research/' + file;
+  assert.ok(lesson.includes('="research/' + file + '"'), file);
+  assert.deepEqual(await fs.readFile('dist/' + asset), await fs.readFile('web/' + asset));
+ }
  for (const diagram of ['discovery-workflow.svg', 'discovery-workflow-mobile.svg']) {
   assert.ok(lesson.includes('="' + diagram + '"'));
   assert.equal(await fs.readFile('dist/lesson-11/' + diagram, 'utf8'),
