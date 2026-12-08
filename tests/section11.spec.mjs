@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 test('section 11 prediction, parameter limits, reading, retry and lab links',async({page})=>{
- await page.goto('/AIagentsinSTEM/lesson-11/',{waitUntil:'domcontentloaded'});
+ await page.goto('/AIagentsinSTEM/lesson-11/archive.html',{waitUntil:'domcontentloaded'});
  await page.getByRole('button',{name:'Compare matched replays'}).click();
  await expect(page.locator('#proposal-outcome')).toContainText('PROMOTE. Correct cases: 1 → 3');
  await page.locator('#field').selectOption('extra_review');

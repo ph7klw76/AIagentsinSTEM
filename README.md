@@ -70,10 +70,10 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 
 [Breaking symmetry](https://ph7klw76.github.io/AIagentsinSTEM/lesson-10/) pairs the original film and six research animations with two recorded trajectories. Regenerate the graph data using python scripts/extract-swarm-data.py.
 
-## Section 11 · Build self-evolving scientific intelligence
+## Section 11 · Self-improving agents for quantum many-body discovery
 
-The [course materials index](docs/section-11/README.md) covers EvoTeam, EvoMoSkill, SkillOpt and AutoResearch, the three levels of intelligence, analytical mechanics and RC circuits, evolving skills and specialist recruitment, Python pseudocode, ablations and generalization tests.
+[Watch the 9:34 nitrogen lecture](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) or [open the video on GitHub](web/lesson-11/nitrogen/nitrogen.mp4). Follow a frozen-model team as it diagnoses a wrong electronic state, tests competing solver updates, and changes course when orbital selection reaches a symmetry limit.
 
-[Watch the verified Astra lecture](https://youtu.be/03h5ia_dFg0) · [Open the interactive lesson](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) · [Copy the complete Codex master prompt](docs/section-11/codex-master-prompt.md)
-
-[Watch the section 11 nitrogen case study](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/). Follow the 9:34 autonomous discovery loop from a failed ground-state check to a revised agent skill, then predict the allowed nitrogen orbital spaces and test a change of hypothesis. [Lecture sources](content/quantum-lecture/).
+1. Start the campaign with the [original quantum many-body master prompt](docs/section-11/quantum-master-prompt.md).
+2. Run the [ten specialist assignments, eight discovery stages and round-to-round reflection prompt](docs/section-11/discovery-prompts.md).
+3. Compare your decisions with the [worked nitrogen case](web/lesson-11/nitrogen/notes.md) and [editable lecture sources](content/quantum-lecture/).
