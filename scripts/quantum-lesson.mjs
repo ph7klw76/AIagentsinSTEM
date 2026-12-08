@@ -3,7 +3,7 @@ import {writeActivity} from './h5p.mjs';
 
 export async function buildQuantum(context, output) {
   const timeline = JSON.parse(await fs.readFile('content/quantum-lecture/timeline.json', 'utf8'));
-  const predict = timeline[4];
+  const predict = timeline.find(scene => scene.key === 'original4');
   const question = {
     id: 'nitrogen-rank-two',
     time: predict.start / 30 + predict.speechSeconds + 0.5,
@@ -17,10 +17,10 @@ export async function buildQuantum(context, output) {
     ]
   };
   const base = 'https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/';
-  await writeActivity({embeddedChapters:true,id:'11-nitrogen',order:'11',title:'When should a quantum research team change its hypothesis?',
+  await writeActivity({embeddedChapters:true,id:'11-nitrogen',order:'11',title:'How a scientific team improves from one round to the next',
     frames:timeline.at(-1).start + timeline.at(-1).frames,
     chapters:timeline.map(s=>({time:s.start/30,label:s.title})),question,questions:[question],
     mediaUrl:base+'nitrogen.mp4',captionUrl:base+'nitrogen.vtt',
-    outcome:'Predict the symmetry-allowed orbital spaces and test whether a new ranking can improve the nitrogen gap.'
+    outcome:'Follow an autonomous discovery round, trace a revised agent instruction into the next experiment, and test the limits of nitrogen orbital selection.'
   },context,{prefix:output});
 }

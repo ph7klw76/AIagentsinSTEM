@@ -21,249 +21,753 @@ Our test is whether changing a scientific instruction produces a
 better prediction on fresh cases.
 
 6
-00:00:15.467 --> 00:00:18.187
-Nitrogen has fourteen electrons.
+00:00:15.467 --> 00:00:19.067
+A round starts with an observation that another scientist can
 
 7
-00:00:18.187 --> 00:00:20.127
-Its cation has thirteen.
+00:00:19.067 --> 00:00:20.287
+reproduce.
 
 8
-00:00:20.127 --> 00:00:23.787
-For vertical ionization, hold the nuclei at the neutral
+00:00:20.287 --> 00:00:22.927
+The coordinator turns it into a question.
 
 9
-00:00:23.787 --> 00:00:27.427
-equilibrium distance and subtract the neutral energy from the
+00:00:22.927 --> 00:00:27.587
+Two leads propose rival explanations, derive algorithms, and
 
 10
-00:00:27.427 --> 00:00:29.007
-ionic energy.
+00:00:27.587 --> 00:00:29.787
+predict where their answers will differ.
 
 11
-00:00:29.007 --> 00:00:32.687
-For an adiabatic electronic gap, let each state reach its own
+00:00:29.787 --> 00:00:32.927
+An independent evaluator runs the comparison.
 
 12
-00:00:32.687 --> 00:00:33.333
-minimum.
+00:00:32.927 --> 00:00:35.867
+A literature investigator checks for equivalence.
 
 13
-00:00:34.067 --> 00:00:36.607
-Start with the coordinator's prompt.
+00:00:35.867 --> 00:00:39.927
+The team diagnoses the result, records a release decision, and
 
 14
-00:00:36.607 --> 00:00:40.007
-Show the worst case and the cheapest test that identifies its
+00:00:39.927 --> 00:00:42.487
+supplies the next round with a changed instruction.
 
 15
-00:00:40.007 --> 00:00:41.007
-cause.
+00:00:42.487 --> 00:00:46.267
+Let's follow one observation all the way around that loop.
 
 16
-00:00:41.007 --> 00:00:44.967
-In the pilot, the nitrogen ion had the right spin but almost no
+00:00:47.000 --> 00:00:49.720
+Nitrogen has fourteen electrons.
 
 17
-00:00:44.967 --> 00:00:47.507
-overlap with the reference ground state.
+00:00:49.720 --> 00:00:51.660
+Its cation has thirteen.
 
 18
-00:00:47.507 --> 00:00:50.807
-Even an exact excited state has zero residual.
+00:00:51.660 --> 00:00:55.320
+For vertical ionization, hold the nuclei at the neutral
 
 19
-00:00:50.807 --> 00:00:53.400
-The critic therefore added a ground state check.
+00:00:55.320 --> 00:00:58.960
+equilibrium distance and subtract the neutral energy from the
 
 20
-00:00:54.133 --> 00:00:58.033
-The correlation specialist used previous Hamiltonian products to
+00:00:58.960 --> 00:01:00.540
+ionic energy.
 
 21
-00:00:58.033 --> 00:01:00.093
-fit a diagonal correction.
+00:01:00.540 --> 00:01:04.220
+For an adiabatic electronic gap, let each state reach its own
 
 22
-00:01:00.093 --> 00:01:03.273
-The control started from the same Hartree Fock state.
+00:01:04.220 --> 00:01:04.867
+minimum.
 
 23
-00:01:03.273 --> 00:01:07.653
-Across seven cases, mean energy error fell by about fifty percent
+00:01:05.600 --> 00:01:09.960
+The coordinator gives the teams the same geometry, initial state,
 
 24
-00:01:07.653 --> 00:01:10.373
-at six Hamiltonian applications per case.
+00:01:09.960 --> 00:01:11.320
+and budget.
 
 25
-00:01:10.373 --> 00:01:14.267
-The extra arithmetic made the small matrix tests slower.
+00:01:11.320 --> 00:01:15.040
+The quantum mechanics specialist specifies fourteen electrons for
 
 26
-00:01:15.000 --> 00:01:19.100
-Now predict which virtual orbitals the team can retain.
+00:01:15.040 --> 00:01:18.800
+the neutral singlet and thirteen for the ionic doublet.
 
 27
-00:01:19.100 --> 00:01:23.600
-In this specific parent space there is one even pi pair, one odd
+00:01:18.800 --> 00:01:22.880
+Both trial states must be normalized and antisymmetric.
 
 28
-00:01:23.600 --> 00:01:26.880
-pi pair, and one odd sigma singlet.
+00:01:22.880 --> 00:01:24.940
+Development cases are visible.
 
 29
-00:01:26.880 --> 00:01:30.320
-The team must retain exactly two orbitals.
+00:01:24.940 --> 00:01:27.720
+Validation follows a declared selection rule.
 
 30
-00:01:30.320 --> 00:01:32.700
-A pi pair must stay together.
+00:01:27.720 --> 00:01:31.240
+A custodian keeps fresh cases for a single test after the
 
 31
-00:01:32.700 --> 00:01:34.667
-How many different spaces are possible?
+00:01:31.240 --> 00:01:32.900
+candidates freeze.
 
 32
-00:01:42.667 --> 00:01:44.107
-There are two.
+00:01:32.900 --> 00:01:36.060
+The ionization measurement is reserved for the final physical
 
 33
-00:01:44.107 --> 00:01:46.527
-Keep the even pair or the odd pair.
+00:01:36.060 --> 00:01:36.867
+comparison.
 
 34
-00:01:46.527 --> 00:01:50.067
-A rotation within one pair changes the orbital labels but
+00:01:37.600 --> 00:01:41.560
+Imagine seeing a small residual and a disappointing energy.
 
 35
-00:01:50.067 --> 00:01:51.907
-preserves its projector.
+00:01:41.560 --> 00:01:44.700
+One lead thinks the right state needs more iterations.
 
 36
-00:01:51.907 --> 00:01:55.907
-The independent evaluator tried both choices at four nitrogen
+00:01:44.700 --> 00:01:47.860
+Another suspects the calculation started in a subspace that
 
 37
-00:01:55.907 --> 00:01:57.127
-geometries.
+00:01:47.860 --> 00:01:49.460
+misses the ground state.
 
 38
-00:01:57.127 --> 00:02:01.167
-At three geometries even the better choice missed the target of
+00:01:49.460 --> 00:01:52.900
+More iterations can distinguish the two only if the solver can
 
 39
-00:02:01.167 --> 00:02:04.067
-zero point zero four three electron volts.
+00:01:52.900 --> 00:01:54.760
+actually reach that state.
 
 40
-00:02:04.800 --> 00:02:08.220
-The reflection agent changed the next instruction.
+00:01:54.760 --> 00:01:58.460
+The symmetry specialist asks for the ground subspace overlap on a
 
 41
-00:02:08.220 --> 00:02:10.580
-Count the legal spaces before ranking them.
+00:01:58.460 --> 00:02:00.040
+small reference problem.
 
 42
-00:02:10.580 --> 00:02:14.300
-If all fail, test a larger space or a correction for discarded
+00:02:00.040 --> 00:02:03.520
+The critic asks for an ordinary solver starting from the
 
 43
-00:02:14.300 --> 00:02:15.820
-configurations.
+00:02:03.520 --> 00:02:05.333
+available physical reference.
 
 44
-00:02:15.820 --> 00:02:19.700
-On three fresh geometries the ordinary correction beat the
+00:02:06.067 --> 00:02:08.607
+Start with the coordinator's prompt.
 
 45
-00:02:19.700 --> 00:02:22.720
-proposed charge weighted version at equal work.
+00:02:08.607 --> 00:02:12.007
+Show the worst case and the cheapest test that identifies its
 
 46
-00:02:22.720 --> 00:02:26.200
-Keep the ordinary correction and archive the losing idea.
+00:02:12.007 --> 00:02:13.007
+cause.
 
 47
-00:02:26.933 --> 00:02:29.993
-The literature investigator found a further limit.
+00:02:13.007 --> 00:02:16.967
+In the pilot, the nitrogen ion had the right spin but almost no
 
 48
-00:02:29.993 --> 00:02:34.273
-A full inner eigensolve gave a direction about five degrees away.
+00:02:16.967 --> 00:02:19.507
+overlap with the reference ground state.
 
 49
-00:02:34.273 --> 00:02:37.393
-A published single Davidson step with the same coefficients
+00:02:19.507 --> 00:02:22.807
+Even an exact excited state has zero residual.
 
 50
-00:02:37.393 --> 00:02:40.073
-agreed to numerical precision.
+00:02:22.807 --> 00:02:25.400
+The critic therefore added a ground state check.
 
 51
-00:02:40.073 --> 00:02:43.200
-Priority for the way of fitting those coefficients is still open.
+00:02:26.133 --> 00:02:28.733
+Here is what changes between rounds.
 
 52
-00:02:43.933 --> 00:02:46.613
-Finally, compare like with like.
+00:02:28.733 --> 00:02:32.033
+The critic's original checklist asked for convergence.
 
 53
-00:02:46.613 --> 00:02:50.133
-A separate conventional coupled cluster calculation, including
+00:02:32.033 --> 00:02:35.553
+The revised checklist asks which state converged, what
 
 54
-00:02:50.133 --> 00:02:53.853
-basis extrapolation and vibrational and scalar relativistic
+00:02:35.553 --> 00:02:38.813
+independent reference identifies it, and whether ordinary
 
 55
-00:02:53.853 --> 00:02:57.413
-corrections, estimated the rotationless threshold at fifteen
+00:02:38.813 --> 00:02:41.493
+Davidson received the same starting state.
 
 56
-00:02:57.413 --> 00:03:00.013
-point six one nine electron volts.
+00:02:41.493 --> 00:02:44.633
+The coordinator routes this record to the computational physicist
 
 57
-00:03:00.013 --> 00:03:03.573
-That is about zero point zero three nine electron volts above
+00:02:44.633 --> 00:02:47.153
+before the next proposal is scored.
 
 58
-00:03:03.573 --> 00:03:04.113
-experiment.
+00:02:47.153 --> 00:02:49.173
+The model weights stay fixed.
 
 59
-00:03:04.113 --> 00:03:08.293
-This retrospective agreement does not establish a transferable
+00:02:49.173 --> 00:02:52.553
+The next solver comparison becomes more demanding because a
 
 60
-00:03:08.293 --> 00:03:09.133
-error bound.
+00:02:52.553 --> 00:02:55.413
+previous failure changed the instructions and the required
 
 61
-00:03:09.867 --> 00:03:13.727
-Imagine another molecule gives a better ionization gap while both
+00:02:55.413 --> 00:02:56.133
+handoff.
 
 62
-00:03:13.727 --> 00:03:16.007
-individual energies get worse.
+00:02:56.867 --> 00:03:00.827
+Now the correlation specialist asks whether work already paid for
 
 63
-00:03:16.007 --> 00:03:19.427
-Ask for signed errors in both charge states before promoting the
+00:03:00.827 --> 00:03:03.767
+contains information about missing correlations.
 
 64
-00:03:19.427 --> 00:03:20.307
-method.
+00:03:03.767 --> 00:03:07.107
+Each previous matrix application tells us how the Hamiltonian
 
 65
-00:03:20.307 --> 00:03:22.807
-Freeze the control and the rejection rule.
+00:03:07.107 --> 00:03:09.307
+acts on one trial vector.
 
 66
-00:03:22.807 --> 00:03:26.107
-Change the team's instruction only when a fresh test shows which
+00:03:09.307 --> 00:03:12.307
+The mathematical physicist uses those products and the known
 
 67
-00:03:26.107 --> 00:03:27.467
+00:03:12.307 --> 00:03:16.387
+diagonal to fit coefficients outside the current trial space.
+
+68
+00:03:16.387 --> 00:03:19.327
+The code divides each residual component by its fitted
+
+69
+00:03:19.327 --> 00:03:21.607
+coefficient minus the current energy.
+
+70
+00:03:21.607 --> 00:03:25.687
+A decisive control sets the fitted correction to zero and repeats
+
+71
+00:03:25.687 --> 00:03:26.333
+the run.
+
+72
+00:03:27.067 --> 00:03:30.967
+The correlation specialist used previous Hamiltonian products to
+
+73
+00:03:30.967 --> 00:03:33.027
+fit a diagonal correction.
+
+74
+00:03:33.027 --> 00:03:36.207
+The control started from the same Hartree Fock state.
+
+75
+00:03:36.207 --> 00:03:40.587
+Across seven cases, mean energy error fell by about fifty percent
+
+76
+00:03:40.587 --> 00:03:43.307
+at six Hamiltonian applications per case.
+
+77
+00:03:43.307 --> 00:03:47.200
+The extra arithmetic made the small matrix tests slower.
+
+78
+00:03:47.933 --> 00:03:51.953
+A competing proposal instead spends extra matrix information on a
+
+79
+00:03:51.953 --> 00:03:53.553
+small principal block.
+
+80
+00:03:53.553 --> 00:03:57.273
+Its average error improves on development and validation, but its
+
+81
+00:03:57.273 --> 00:03:59.753
+worst validation error rises.
+
+82
+00:03:59.753 --> 00:04:02.993
+The declared gate protects that case, so the alternative is
+
+83
+00:04:02.993 --> 00:04:03.973
+archived.
+
+84
+00:04:03.973 --> 00:04:08.433
+Each decision keeps the candidate, comparator, cost, and reason.
+
+85
+00:04:08.433 --> 00:04:11.673
+A later researcher can see what failed and under what conditions.
+
+86
+00:04:11.673 --> 00:04:15.313
+This is also why the extra time spent fitting the successful
+
+87
+00:04:15.313 --> 00:04:17.067
+correction must be reported.
+
+88
+00:04:17.800 --> 00:04:20.860
+The literature investigator found a further limit.
+
+89
+00:04:20.860 --> 00:04:25.140
+A full inner eigensolve gave a direction about five degrees away.
+
+90
+00:04:25.140 --> 00:04:28.260
+A published single Davidson step with the same coefficients
+
+91
+00:04:28.260 --> 00:04:30.940
+agreed to numerical precision.
+
+92
+00:04:30.940 --> 00:04:34.067
+Priority for the way of fitting those coefficients is still open.
+
+93
+00:04:34.800 --> 00:04:38.740
+The evaluator can now solve the chosen finite model accurately.
+
+94
+00:04:38.740 --> 00:04:42.580
+But when all orbitals in that same small basis are restored, the
+
+95
+00:04:42.580 --> 00:04:45.820
+reference gaps shift by roughly six tenths to one point six
+
+96
+00:04:45.820 --> 00:04:49.020
+electron volts at three nitrogen distances.
+
+97
+00:04:49.020 --> 00:04:52.020
+The coordinator therefore changes the research question.
+
+98
+00:04:52.020 --> 00:04:55.260
+Which virtual orbitals allow both charge states to recover their
+
+99
+00:04:55.260 --> 00:04:56.700
+missing correlation?
+
+100
+00:04:56.700 --> 00:05:00.620
+This moves the next experiment from convergence inside a space to
+
+101
+00:05:00.620 --> 00:05:02.400
+the choice of space itself.
+
+102
+00:05:03.133 --> 00:05:07.073
+Both charge states use the same retained virtual space.
+
+103
+00:05:07.073 --> 00:05:10.633
+One rule ranks orbitals by their average estimated correlation
+
+104
+00:05:10.633 --> 00:05:11.793
+contribution.
+
+105
+00:05:11.793 --> 00:05:15.293
+A second gives extra weight to contributions that change when the
+
+106
+00:05:15.293 --> 00:05:16.893
+electron is removed.
+
+107
+00:05:16.893 --> 00:05:20.553
+The symmetry specialist returns the actual projector selected by
+
+108
+00:05:20.553 --> 00:05:21.833
+each rule.
+
+109
+00:05:21.833 --> 00:05:25.773
+The critic asks for signed errors in both charge states and a
+
+110
+00:05:25.773 --> 00:05:27.373
+breakdown by molecule.
+
+111
+00:05:27.373 --> 00:05:30.713
+A smaller gap can hide two larger errors that cancel upon
+
+112
+00:05:30.713 --> 00:05:31.600
+subtraction.
+
+113
+00:05:32.333 --> 00:05:35.993
+On the mixed nitrogen and carbon monoxide panel, the balanced
+
+114
+00:05:35.993 --> 00:05:40.333
+rule improves the mean gap error by nearly eight percent.
+
+115
+00:05:40.333 --> 00:05:43.113
+Every gain comes from carbon monoxide.
+
+116
+00:05:43.113 --> 00:05:47.273
+At all three nitrogen distances the selected space is identical
+
+117
+00:05:47.273 --> 00:05:49.013
+to the control.
+
+118
+00:05:49.013 --> 00:05:52.393
+Averaging the species would obscure exactly what the team needs
+
+119
+00:05:52.393 --> 00:05:53.513
+to learn.
+
+120
+00:05:53.513 --> 00:05:56.613
+The new handoff asks the symmetry specialist to count the
+
+121
+00:05:56.613 --> 00:06:00.093
+possible projectors before the correlation specialist spends
+
+122
+00:06:00.093 --> 00:06:02.467
+another round inventing ranking scores.
+
+123
+00:06:03.200 --> 00:06:07.300
+Now predict which virtual orbitals the team can retain.
+
+124
+00:06:07.300 --> 00:06:11.800
+In this specific parent space there is one even pi pair, one odd
+
+125
+00:06:11.800 --> 00:06:15.080
+pi pair, and one odd sigma singlet.
+
+126
+00:06:15.080 --> 00:06:18.520
+The team must retain exactly two orbitals.
+
+127
+00:06:18.520 --> 00:06:20.900
+A pi pair must stay together.
+
+128
+00:06:20.900 --> 00:06:22.867
+How many different spaces are possible?
+
+129
+00:06:30.867 --> 00:06:32.307
+There are two.
+
+130
+00:06:32.307 --> 00:06:34.727
+Keep the even pair or the odd pair.
+
+131
+00:06:34.727 --> 00:06:38.267
+A rotation within one pair changes the orbital labels but
+
+132
+00:06:38.267 --> 00:06:40.107
+preserves its projector.
+
+133
+00:06:40.107 --> 00:06:44.107
+The independent evaluator tried both choices at four nitrogen
+
+134
+00:06:44.107 --> 00:06:45.327
+geometries.
+
+135
+00:06:45.327 --> 00:06:49.367
+At three geometries even the better choice missed the target of
+
+136
+00:06:49.367 --> 00:06:52.267
+zero point zero four three electron volts.
+
+137
+00:06:53.000 --> 00:06:55.700
+Four kinds of evolution are visible here.
+
+138
+00:06:55.700 --> 00:06:58.720
+An individual critic learns a better root check.
+
+139
+00:06:58.720 --> 00:07:01.860
+Collaboration changes when the correlation lead must send the
+
+140
+00:07:01.860 --> 00:07:03.800
+symmetry lead a projector.
+
+141
+00:07:03.800 --> 00:07:07.140
+The organization recruits a specialist to track which pairs of
+
+142
+00:07:07.140 --> 00:07:10.580
+virtual orbitals a double excitation needs.
+
+143
+00:07:10.580 --> 00:07:14.160
+Method evolution changes the algorithm itself, for example by
+
+144
+00:07:14.160 --> 00:07:16.520
+adding a direction outside the retained space.
+
+145
+00:07:16.520 --> 00:07:20.800
+To test the value of a team change, give old and revised teams
+
+146
+00:07:20.800 --> 00:07:23.000
+equal opportunities on fresh cases.
+
+147
+00:07:23.733 --> 00:07:28.273
+One parent application exposes a residual that points outside the
+
+148
+00:07:28.273 --> 00:07:29.573
+compressed space.
+
+149
+00:07:29.573 --> 00:07:32.333
+A second evaluates an added direction.
+
+150
+00:07:32.333 --> 00:07:35.673
+The ordinary and charge weighted corrections receive exactly
+
+151
+00:07:35.673 --> 00:07:39.313
+those two applications per state, while the bare baseline
+
+152
+00:07:39.313 --> 00:07:41.253
+receives none.
+
+153
+00:07:41.253 --> 00:07:44.473
+Comparing either correction to bare truncation measures the value
+
+154
+00:07:44.473 --> 00:07:45.913
+of extra work.
+
+155
+00:07:45.913 --> 00:07:48.853
+Comparing the two corrections to each other tests the proposed
+
+156
+00:07:48.853 --> 00:07:49.633
+weighting.
+
+157
+00:07:49.633 --> 00:07:50.953
+Those are different experiments.
+
+158
+00:07:50.953 --> 00:07:54.667
+Only the second comparison can earn a release for the new weight.
+
+159
+00:07:55.400 --> 00:07:58.820
+The reflection agent changed the next instruction.
+
+160
+00:07:58.820 --> 00:08:01.180
+Count the legal spaces before ranking them.
+
+161
+00:08:01.180 --> 00:08:04.900
+If all fail, test a larger space or a correction for discarded
+
+162
+00:08:04.900 --> 00:08:06.420
+configurations.
+
+163
+00:08:06.420 --> 00:08:10.300
+On three fresh geometries the ordinary correction beat the
+
+164
+00:08:10.300 --> 00:08:13.320
+proposed charge weighted version at equal work.
+
+165
+00:08:13.320 --> 00:08:16.800
+Keep the ordinary correction and archive the losing idea.
+
+166
+00:08:17.533 --> 00:08:21.233
+At release, freeze the code, the instructions and the data
+
+167
+00:08:21.233 --> 00:08:22.333
+identities.
+
+168
+00:08:22.333 --> 00:08:25.253
+Keep the rejected branch with its score and its rejection
+
+169
+00:08:25.253 --> 00:08:26.313
+condition.
+
+170
+00:08:26.313 --> 00:08:29.733
+A plausible next hypothesis is that separate directions for
+
+171
+00:08:29.733 --> 00:08:33.393
+single and pair excitations will help at stretched bonds.
+
+172
+00:08:33.393 --> 00:08:35.113
+It remains untested.
+
+173
+00:08:35.113 --> 00:08:39.213
+Its comparison needs ordinary Davidson at the same total work and
+
+174
+00:08:39.213 --> 00:08:40.833
+fresh geometries.
+
+175
+00:08:40.833 --> 00:08:43.913
+When the resource cap is reached, stop.
+
+176
+00:08:43.913 --> 00:08:47.413
+Earlier paired trials even favored the static organization, so
+
+177
+00:08:47.413 --> 00:08:49.467
+improvement must be measured each time.
+
+178
+00:08:50.200 --> 00:08:52.880
+Finally, compare like with like.
+
+179
+00:08:52.880 --> 00:08:56.400
+A separate conventional coupled cluster calculation, including
+
+180
+00:08:56.400 --> 00:09:00.120
+basis extrapolation and vibrational and scalar relativistic
+
+181
+00:09:00.120 --> 00:09:03.680
+corrections, estimated the rotationless threshold at fifteen
+
+182
+00:09:03.680 --> 00:09:06.280
+point six one nine electron volts.
+
+183
+00:09:06.280 --> 00:09:09.840
+That is about zero point zero three nine electron volts above
+
+184
+00:09:09.840 --> 00:09:10.380
+experiment.
+
+185
+00:09:10.380 --> 00:09:14.560
+This retrospective agreement does not establish a transferable
+
+186
+00:09:14.560 --> 00:09:15.400
+error bound.
+
+187
+00:09:16.133 --> 00:09:19.993
+Imagine another molecule gives a better ionization gap while both
+
+188
+00:09:19.993 --> 00:09:22.273
+individual energies get worse.
+
+189
+00:09:22.273 --> 00:09:25.693
+Ask for signed errors in both charge states before promoting the
+
+190
+00:09:25.693 --> 00:09:26.573
+method.
+
+191
+00:09:26.573 --> 00:09:29.073
+Freeze the control and the rejection rule.
+
+192
+00:09:29.073 --> 00:09:32.373
+Change the team's instruction only when a fresh test shows which
+
+193
+00:09:32.373 --> 00:09:33.733
 failure it can prevent.

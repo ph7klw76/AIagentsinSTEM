@@ -6,7 +6,7 @@ from array import array
 
 ffmpeg, takes, output = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]).resolve()
 output.mkdir(exist_ok=True, parents=True)
-scenes = json.loads(Path("lesson.json").read_text())["scenes"]
+scenes = json.loads(Path("lesson.json").read_text(encoding="utf8"))["scenes"]
 alignment = json.loads(Path("alignment.json").read_text())
 pcm = bytearray()
 timeline, cues, clips = [], [], []
@@ -23,8 +23,8 @@ for i, s in enumerate(scenes):
         audio=w.readframes(w.getnframes())
     start=len(pcm)//(2*1470)
     speech=len(audio)/2/rate
-    count=math.ceil(speech*fps)+(240 if i==4 else 22)
-    timeline.append(dict(title=s["title"],start=start,frames=count,speechSeconds=speech))
+    count=math.ceil(speech*fps)+(240 if s["key"]=="original4" else 22)
+    timeline.append(dict(key=s["key"],title=s["title"],start=start,frames=count,speechSeconds=speech))
     pcm.extend(audio+bytes(2*1470*count-len(audio)))
     words=u["spoken"].split()
     recog=alignment[u["id"]]
@@ -46,16 +46,22 @@ for i, s in enumerate(scenes):
             end+=1
         cues.append((start/fps+onset(pos),start/fps+onset(end)," ".join(words[pos:end])))
         pos=end
-    clip=output/f"part-{i}.mp4"
-    run("-loop",1,"-framerate",30,"-i",f"frame-{i}.png","-frames:v",count,"-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-color_range","tv","-c:v","libx264","-preset","veryfast","-tune","stillimage","-threads",4,clip)
-    clips.append("file '"+clip.name+"'")
+    # Schedule the visual change on the nearest sentence boundary to mid-speech.
+    boundaries=[k for k in range(1,len(words)) if words[k-1].endswith((".","?"))]
+    beat=round(fps*min((onset(k) for k in boundaries),key=lambda t:abs(t-speech/2),default=speech/2))
+    beat=max(1,min(count-1,beat))
+    timeline[-1]["revealFrame"]=start+beat
+    for picture, length in enumerate((beat,count-beat),start=2*i):
+        clip=output/f"part-{picture}.mp4"
+        run("-loop",1,"-framerate",30,"-i",f"frame-{picture}.png","-frames:v",length,"-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-color_range","tv","-c:v","libx264","-preset","veryfast","-tune","stillimage","-threads",4,clip)
+        clips.append("file '"+clip.name+"'")
 with wave.open(str(output/"narration.wav"),"wb") as w:
     w.setparams((1,2,rate,0,"NONE","not compressed"))
     w.writeframes(pcm)
 (output/"clips.txt").write_text("\n".join(clips))
 meta=";FFMETADATA1\n"+"".join(f"[CHAPTER]\nTIMEBASE=1/30\nSTART={s['start']}\nEND={s['start']+s['frames']}\ntitle={s['title']}\n" for s in timeline)
 (output/"chapters.txt").write_text(meta,encoding="utf8")
-run("-f","concat","-safe",0,"-i",output/"clips.txt","-i",output/"narration.wav","-i",output/"chapters.txt","-map","0:v","-map","1:a","-map_metadata",2,"-map_chapters",2,"-c:v","copy","-af","loudnorm=I=-17:TP=-1.5:LRA=10","-ar",48000,"-c:a","aac","-b:a","128k","-movflags","+faststart",output/"nitrogen.mp4")
+run("-f","concat","-safe",0,"-i",output/"clips.txt","-i",output/"narration.wav","-i",output/"chapters.txt","-map","0:v","-map","1:a","-map_metadata",2,"-map_chapters",2,"-c:v","copy","-af","loudnorm=I=-17:TP=-1.5:LRA=10","-ar",48000,"-c:a","aac","-b:a","96k","-movflags","+faststart",output/"nitrogen.mp4")
 for ext in ["vtt","srt"]:
     arrow=lambda t:stamp(t).replace(".",",") if ext=="srt" else stamp(t)
     blocks=[f"{i+1}\n{arrow(a)} --> {arrow(b)}\n{text}\n" for i,(a,b,text) in enumerate(cues)]

@@ -8,7 +8,29 @@
           "id": "u01",
           "spoken": "A frozen model can still change how its team works. Let's ask it to predict how much energy molecular nitrogen needs to lose an electron. Our test is whether changing a scientific instruction produces a better prediction on fresh cases."
         }
-      ]
+      ],
+      "key": "original0",
+      "cards": [
+        "Frozen model",
+        "Change the research procedures between rounds"
+      ],
+      "stage": "Question"
+    },
+    {
+      "key": "loop",
+      "title": "The autonomous discovery loop",
+      "display": "What survives at the end of a round?",
+      "cards": [
+        "Observe → Hypothesize → Derive → Evaluate",
+        "Check prior art → Diagnose → Release → Repeat"
+      ],
+      "utterances": [
+        {
+          "id": "n01",
+          "spoken": "A round starts with an observation that another scientist can reproduce. The coordinator turns it into a question. Two leads propose rival explanations, derive algorithms, and predict where their answers will differ. An independent evaluator runs the comparison. A literature investigator checks for equivalence. The team diagnoses the result, records a release decision, and supplies the next round with a changed instruction. Let's follow one observation all the way around that loop."
+        }
+      ],
+      "stage": "Loop overview"
     },
     {
       "title": "Define the observable",
@@ -18,7 +40,45 @@
           "id": "u02",
           "spoken": "Nitrogen has fourteen electrons. Its cation has thirteen. For vertical ionization, hold the nuclei at the neutral equilibrium distance and subtract the neutral energy from the ionic energy. For an adiabatic electronic gap, let each state reach its own minimum."
         }
-      ]
+      ],
+      "key": "original1",
+      "cards": [
+        "Vertical IE · U₊(R₀) − U₀(R₀)",
+        "Adiabatic IE · U₊(R₊) − U₀(R₀)"
+      ],
+      "stage": "Observable"
+    },
+    {
+      "key": "contract",
+      "title": "Set the contract before scoring",
+      "display": "Coordinator → independent custodian",
+      "cards": [
+        "Editable: hypotheses, skills, handoffs, methods",
+        "Fixed: physics, reference scorer, splits, budget"
+      ],
+      "utterances": [
+        {
+          "id": "n02",
+          "spoken": "The coordinator gives the teams the same geometry, initial state, and budget. The quantum mechanics specialist specifies fourteen electrons for the neutral singlet and thirteen for the ionic doublet. Both trial states must be normalized and antisymmetric. Development cases are visible. Validation follows a declared selection rule. A custodian keeps fresh cases for a single test after the candidates freeze. The ionization measurement is reserved for the final physical comparison."
+        }
+      ],
+      "stage": "Protocol"
+    },
+    {
+      "key": "branches",
+      "title": "Give two explanations different tests",
+      "display": "Wrong state or slow convergence?",
+      "cards": [
+        "Root hypothesis → inspect overlap and symmetry",
+        "Solver hypothesis → fix the start, vary the update"
+      ],
+      "utterances": [
+        {
+          "id": "n03",
+          "spoken": "Imagine seeing a small residual and a disappointing energy. One lead thinks the right state needs more iterations. Another suspects the calculation started in a subspace that misses the ground state. More iterations can distinguish the two only if the solver can actually reach that state. The symmetry specialist asks for the ground subspace overlap on a small reference problem. The critic asks for an ordinary solver starting from the available physical reference."
+        }
+      ],
+      "stage": "Hypotheses"
     },
     {
       "title": "Diagnose the bottleneck",
@@ -28,7 +88,45 @@
           "id": "u03",
           "spoken": "Start with the coordinator's prompt. Show the worst case and the cheapest test that identifies its cause. In the pilot, the nitrogen ion had the right spin but almost no overlap with the reference ground state. Even an exact excited state has zero residual. The critic therefore added a ground state check."
         }
-      ]
+      ],
+      "key": "original2",
+      "cards": [
+        "Correct total spin",
+        "Ground-state fidelity ≈ 7 × 10⁻⁹"
+      ],
+      "stage": "Diagnosis"
+    },
+    {
+      "key": "memory",
+      "title": "Write the first skill revision",
+      "display": "Round 1 evidence → Round 2 input",
+      "cards": [
+        "Old instruction · Report convergence",
+        "Revised · Identify the root and compare from the same start"
+      ],
+      "utterances": [
+        {
+          "id": "n04",
+          "spoken": "Here is what changes between rounds. The critic's original checklist asked for convergence. The revised checklist asks which state converged, what independent reference identifies it, and whether ordinary Davidson received the same starting state. The coordinator routes this record to the computational physicist before the next proposal is scored. The model weights stay fixed. The next solver comparison becomes more demanding because a previous failure changed the instructions and the required handoff."
+        }
+      ],
+      "stage": "Skill revision"
+    },
+    {
+      "key": "derive",
+      "title": "Derive a candidate that can fail",
+      "display": "Correlation → mathematics → computation",
+      "cards": [
+        "Available inputs · diagonal d, basis Q, products HQ",
+        "Ablation · set the fitted correction to zero"
+      ],
+      "utterances": [
+        {
+          "id": "n05",
+          "spoken": "Now the correlation specialist asks whether work already paid for contains information about missing correlations. Each previous matrix application tells us how the Hamiltonian acts on one trial vector. The mathematical physicist uses those products and the known diagonal to fit coefficients outside the current trial space. The code divides each residual component by its fitted coefficient minus the current energy. A decisive control sets the fitted correction to zero and repeats the run."
+        }
+      ],
+      "stage": "Derivation"
     },
     {
       "title": "Test the proposed mechanism",
@@ -38,37 +136,29 @@
           "id": "u04",
           "spoken": "The correlation specialist used previous Hamiltonian products to fit a diagonal correction. The control started from the same Hartree Fock state. Across seven cases, mean energy error fell by about fifty percent at six Hamiltonian applications per case. The extra arithmetic made the small matrix tests slower."
         }
-      ]
+      ],
+      "key": "original3",
+      "cards": [
+        "Mean solver error · 64.39 → 32.40 μEh",
+        "49.68% lower · 42 Hamiltonian applications per solver"
+      ],
+      "stage": "Equal-work test"
     },
     {
-      "title": "Make a prediction",
-      "display": "How many rank-two spaces preserve symmetry?",
+      "key": "gate",
+      "title": "A better average can still lose",
+      "display": "Evaluation → release decision",
+      "cards": [
+        "Fitted correction · passes the declared error gate",
+        "Principal-block alternative · worse worst validation error"
+      ],
       "utterances": [
         {
-          "id": "u05",
-          "spoken": "Now predict which virtual orbitals the team can retain. In this specific parent space there is one even pi pair, one odd pi pair, and one odd sigma singlet. The team must retain exactly two orbitals. A pi pair must stay together. How many different spaces are possible?"
+          "id": "n06",
+          "spoken": "A competing proposal instead spends extra matrix information on a small principal block. Its average error improves on development and validation, but its worst validation error rises. The declared gate protects that case, so the alternative is archived. Each decision keeps the candidate, comparator, cost, and reason. A later researcher can see what failed and under what conditions. This is also why the extra time spent fitting the successful correction must be reported."
         }
-      ]
-    },
-    {
-      "title": "Count the choices",
-      "display": "πg pair    or    πu pair",
-      "utterances": [
-        {
-          "id": "u06",
-          "spoken": "There are two. Keep the even pair or the odd pair. A rotation within one pair changes the orbital labels but preserves its projector. The independent evaluator tried both choices at four nitrogen geometries. At three geometries even the better choice missed the target of zero point zero four three electron volts."
-        }
-      ]
-    },
-    {
-      "title": "Change the hypothesis",
-      "display": "An external correction can recover missing correlation",
-      "utterances": [
-        {
-          "id": "u07",
-          "spoken": "The reflection agent changed the next instruction. Count the legal spaces before ranking them. If all fail, test a larger space or a correction for discarded configurations. On three fresh geometries the ordinary correction beat the proposed charge weighted version at equal work. Keep the ordinary correction and archive the losing idea."
-        }
-      ]
+      ],
+      "stage": "Decision"
     },
     {
       "title": "Check scientific novelty",
@@ -78,7 +168,154 @@
           "id": "u08",
           "spoken": "The literature investigator found a further limit. A full inner eigensolve gave a direction about five degrees away. A published single Davidson step with the same coefficients agreed to numerical precision. Priority for the way of fitting those coefficients is still open."
         }
-      ]
+      ],
+      "key": "original7",
+      "cards": [
+        "Full SPAM · 5.4138°",
+        "One inner Davidson step · agreement to roundoff"
+      ],
+      "stage": "Prior art"
+    },
+    {
+      "key": "bottleneck",
+      "title": "Locate the larger error",
+      "display": "Release 3 → orbital-space investigation",
+      "cards": [
+        "Small solver error inside a chosen space",
+        "0.61–1.60 eV gap shifts when omitted orbitals return"
+      ],
+      "utterances": [
+        {
+          "id": "n07",
+          "spoken": "The evaluator can now solve the chosen finite model accurately. But when all orbitals in that same small basis are restored, the reference gaps shift by roughly six tenths to one point six electron volts at three nitrogen distances. The coordinator therefore changes the research question. Which virtual orbitals allow both charge states to recover their missing correlation? This moves the next experiment from convergence inside a space to the choice of space itself."
+        }
+      ],
+      "stage": "Next bottleneck"
+    },
+    {
+      "key": "selectors",
+      "title": "Generate competing orbital rules",
+      "display": "Correlation → symmetry → critic",
+      "cards": [
+        "Average rule · credit correlation in both charges",
+        "Balanced rule · also credit changes upon ionization"
+      ],
+      "utterances": [
+        {
+          "id": "n08",
+          "spoken": "Both charge states use the same retained virtual space. One rule ranks orbitals by their average estimated correlation contribution. A second gives extra weight to contributions that change when the electron is removed. The symmetry specialist returns the actual projector selected by each rule. The critic asks for signed errors in both charge states and a breakdown by molecule. A smaller gap can hide two larger errors that cancel upon subtraction."
+        }
+      ],
+      "stage": "Hypotheses"
+    },
+    {
+      "key": "diagnosis",
+      "title": "A mixed result changes the handoff",
+      "display": "Prospective transfer · six N₂/CO geometry pairs",
+      "cards": [
+        "Combined gap error · 0.40691 → 0.37458 eV",
+        "All gains came from CO · identical N₂ projectors"
+      ],
+      "utterances": [
+        {
+          "id": "n09",
+          "spoken": "On the mixed nitrogen and carbon monoxide panel, the balanced rule improves the mean gap error by nearly eight percent. Every gain comes from carbon monoxide. At all three nitrogen distances the selected space is identical to the control. Averaging the species would obscure exactly what the team needs to learn. The new handoff asks the symmetry specialist to count the possible projectors before the correlation specialist spends another round inventing ranking scores."
+        }
+      ],
+      "stage": "Transfer test"
+    },
+    {
+      "title": "Make a prediction",
+      "display": "How many rank-two spaces preserve symmetry?",
+      "utterances": [
+        {
+          "id": "u05",
+          "spoken": "Now predict which virtual orbitals the team can retain. In this specific parent space there is one even pi pair, one odd pi pair, and one odd sigma singlet. The team must retain exactly two orbitals. A pi pair must stay together. How many different spaces are possible?"
+        }
+      ],
+      "key": "original4",
+      "cards": [
+        "Even π pair     ● ●         Odd π pair     ● ●",
+        "Odd σ singlet     ●"
+      ],
+      "stage": "Prediction"
+    },
+    {
+      "title": "Count the choices",
+      "display": "πg pair    or    πu pair",
+      "utterances": [
+        {
+          "id": "u06",
+          "spoken": "There are two. Keep the even pair or the odd pair. A rotation within one pair changes the orbital labels but preserves its projector. The independent evaluator tried both choices at four nitrogen geometries. At three geometries even the better choice missed the target of zero point zero four three electron volts."
+        }
+      ],
+      "key": "original5",
+      "cards": [],
+      "stage": "Capacity test"
+    },
+    {
+      "key": "four",
+      "title": "Four ways a team changes",
+      "display": "Reflection assigns an owner to each change",
+      "cards": [
+        "Individual skill · verify the root     |     Collaboration · share projectors",
+        "Organization · recruit for missing expertise     |     Method · change the update"
+      ],
+      "utterances": [
+        {
+          "id": "n10",
+          "spoken": "Four kinds of evolution are visible here. An individual critic learns a better root check. Collaboration changes when the correlation lead must send the symmetry lead a projector. The organization recruits a specialist to track which pairs of virtual orbitals a double excitation needs. Method evolution changes the algorithm itself, for example by adding a direction outside the retained space. To test the value of a team change, give old and revised teams equal opportunities on fresh cases."
+        }
+      ],
+      "stage": "Team revision"
+    },
+    {
+      "key": "cost",
+      "title": "Test the fork at equal work",
+      "display": "Three fresh N₂ geometries · finite-parent FCI",
+      "cards": [
+        "2 parent Hamiltonian applications per charge",
+        "Signed correction wins · archive the weighted variant"
+      ],
+      "utterances": [
+        {
+          "id": "n11",
+          "spoken": "One parent application exposes a residual that points outside the compressed space. A second evaluates an added direction. The ordinary and charge weighted corrections receive exactly those two applications per state, while the bare baseline receives none. Comparing either correction to bare truncation measures the value of extra work. Comparing the two corrections to each other tests the proposed weighting. Those are different experiments. Only the second comparison can earn a release for the new weight."
+        }
+      ],
+      "stage": "Control"
+    },
+    {
+      "title": "Change the hypothesis",
+      "display": "An external correction can recover missing correlation",
+      "utterances": [
+        {
+          "id": "u07",
+          "spoken": "The reflection agent changed the next instruction. Count the legal spaces before ranking them. If all fail, test a larger space or a correction for discarded configurations. On three fresh geometries the ordinary correction beat the proposed charge weighted version at equal work. Keep the ordinary correction and archive the losing idea."
+        }
+      ],
+      "key": "original6",
+      "cards": [
+        "Bare · 0.50301 eV",
+        "Ordinary · 0.07607 eV       Weighted · 0.08486 eV"
+      ],
+      "stage": "Rejection"
+    },
+    {
+      "key": "release",
+      "title": "Freeze, falsify and repeat",
+      "display": "Versioned method + team + decision record",
+      "cards": [
+        "Keep the ordinary external correction",
+        "Next question · do separate excitation classes help?"
+      ],
+      "utterances": [
+        {
+          "id": "n12",
+          "spoken": "At release, freeze the code, the instructions and the data identities. Keep the rejected branch with its score and its rejection condition. A plausible next hypothesis is that separate directions for single and pair excitations will help at stretched bonds. It remains untested. Its comparison needs ordinary Davidson at the same total work and fresh geometries. When the resource cap is reached, stop. Earlier paired trials even favored the static organization, so improvement must be measured each time."
+        }
+      ],
+      "stage": "Release"
     },
     {
       "title": "Match the measurement",
@@ -88,7 +325,13 @@
           "id": "u09",
           "spoken": "Finally, compare like with like. A separate conventional coupled cluster calculation, including basis extrapolation and vibrational and scalar relativistic corrections, estimated the rotationless threshold at fifteen point six one nine electron volts. That is about zero point zero three nine electron volts above experiment. This retrospective agreement does not establish a transferable error bound."
         }
-      ]
+      ],
+      "key": "original8",
+      "cards": [
+        "Predicted · 15.61928 eV",
+        "Measured · 15.58072 eV       Difference · +0.03856 eV"
+      ],
+      "stage": "Physical check"
     },
     {
       "title": "Transfer the lesson",
@@ -98,7 +341,13 @@
           "id": "u10",
           "spoken": "Imagine another molecule gives a better ionization gap while both individual energies get worse. Ask for signed errors in both charge states before promoting the method. Freeze the control and the rejection rule. Change the team's instruction only when a fresh test shows which failure it can prevent."
         }
-      ]
+      ],
+      "key": "original9",
+      "cards": [
+        "Inspect both charge-state errors",
+        "Predeclare the comparator and rejection rule"
+      ],
+      "stage": "Transfer"
     }
   ]
 }

@@ -76,4 +76,4 @@ The [course materials index](docs/section-11/README.md) covers EvoTeam, EvoMoSki
 
 [Watch the verified Astra lecture](https://youtu.be/03h5ia_dFg0) · [Open the interactive lesson](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/) · [Copy the complete Codex master prompt](docs/section-11/codex-master-prompt.md)
 
-[Watch the section 11 nitrogen case study](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/). Predict the symmetry-allowed orbital spaces and decide when an AI research team should change its hypothesis. [Lecture sources](content/quantum-lecture/).
+[Watch the section 11 nitrogen case study](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/nitrogen/). Follow the 9:34 autonomous discovery loop from a failed ground-state check to a revised agent skill, then predict the allowed nitrogen orbital spaces and test a change of hypothesis. [Lecture sources](content/quantum-lecture/).
