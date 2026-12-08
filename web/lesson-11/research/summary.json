@@ -1,0 +1,99 @@
+{
+  "cases": 7,
+  "baseline_mae": 6.438941597813092e-05,
+  "fit_mae": 3.240163982403439e-05,
+  "reduction_pct": 49.678624457412056,
+  "improved": 7,
+  "max_gain_case": "v3_n2_c",
+  "gain_share_pct": 90.72213116202471,
+  "python": "3.13.13",
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "synthetic": {
+    "directions": {
+      "outer_ritz_energy": -0.951807698501921,
+      "fitted_coefficients": [
+        0.0,
+        5.590767814754846,
+        2.6867261133547435,
+        4.297138683573795,
+        3.961292472515443
+      ],
+      "auxiliary_fit_products": 4,
+      "angles_degrees_from_frozen_update": {
+        "Davidson with the Hamiltonian diagonal": 6.280057712600907,
+        "CI diagonal correction, eq. (13) with beta = theta": 5.1547100721570835,
+        "Full SPAM with the Hamiltonian diagonal": 4.69617492773346,
+        "Full SPAM with fitted coefficients": 5.4138381861293885,
+        "SPAM(1), one JD correction with the fitted surrogate": 5.662261259938823,
+        "Generalized Davidson with fitted coefficients": 1.56017473209836e-14,
+        "One inner Davidson step on SPAM with fitted coefficients": 5.4864568255245674e-14
+      }
+    },
+    "pair": {
+      "original": {
+        "coefficients": [
+          0.0,
+          5.590767814754848,
+          2.6867261133547444,
+          4.297138683573795,
+          3.9612924725154426
+        ],
+        "line_angles_deg": {
+          "lifted_ritz": 8.230152816510047,
+          "row_action_fit": 51.695411161935525,
+          "frame_fit": 5.406942958487979e-14
+        }
+      },
+      "perturbed": {
+        "coefficients": [
+          0.0,
+          5.502116115428894,
+          2.7035920548668306,
+          4.038922749846769,
+          4.26176822485942
+        ],
+        "line_angles_deg": {
+          "lifted_ritz": 10.361305410541485,
+          "row_action_fit": 16.738978174934385,
+          "frame_fit": 6.947460145546226e-14
+        }
+      },
+      "max_coefficient_change": 0.3004757523439774
+    },
+    "singular": {
+      "minimum_norm": [
+        4.0,
+        3.999999999999999,
+        5.0
+      ],
+      "closest_to_diagonal": [
+        5.0,
+        2.999999999999999,
+        5.0
+      ],
+      "line_angle_degrees": 5.768181186188224
+    }
+  },
+  "selected_on_replay": "correlation",
+  "fixed_geometry": [
+    {
+      "bohr": 2.08,
+      "fit_gap_eV": 14.87368649693248,
+      "solver_discrepancy_eV": -1.4625346622665347e-07,
+      "orbital_truncation_eV": 1.6034419699770908
+    },
+    {
+      "bohr": 2.72,
+      "fit_gap_eV": 12.548299510226071,
+      "solver_discrepancy_eV": -6.0199283534956294e-05,
+      "orbital_truncation_eV": 0.9997381699733285
+    },
+    {
+      "bohr": 3.12,
+      "fit_gap_eV": 11.372768325027119,
+      "solver_discrepancy_eV": -0.0054462055640165374,
+      "orbital_truncation_eV": 0.6074506387844032
+    }
+  ]
+}
