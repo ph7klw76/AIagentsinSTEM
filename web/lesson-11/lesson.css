@@ -5,3 +5,6 @@
 .chapter fieldset{min-inline-size:0}.chapter #field{width:100%}
 
 #master-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:26rem}
+.discovery-workflow{margin:1.5rem 0 0}
+.discovery-workflow img{display:block;width:100%;height:auto}
+.discovery-workflow figcaption{max-width:75ch;margin-top:1rem;line-height:1.6}

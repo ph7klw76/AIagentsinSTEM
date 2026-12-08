@@ -7,6 +7,11 @@ import {frozenLesson} from '../scripts/frozen-lesson.mjs';
 test('Section 11 serves the nitrogen activity and both complete research prompts', async () => {
  const lesson = await fs.readFile('dist/lesson-11/index.html', 'utf8');
  assert.ok(lesson.includes('src="../exports/lesson-11.html"'));
+ for (const diagram of ['discovery-workflow.svg', 'discovery-workflow-mobile.svg']) {
+  assert.ok(lesson.includes('="' + diagram + '"'));
+  assert.equal(await fs.readFile('dist/lesson-11/' + diagram, 'utf8'),
+   await fs.readFile('web/lesson-11/' + diagram, 'utf8'));
+ }
  for (const name of ['quantum-master-prompt.md', 'discovery-prompts.md']) {
   assert.ok(lesson.includes('href="' + name + '"'));
   assert.equal(await fs.readFile('dist/lesson-11/' + name, 'utf8'),
