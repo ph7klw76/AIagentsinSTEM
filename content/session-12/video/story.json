@@ -1,0 +1,46 @@
+[
+  {"id":"puzzle","title":"How many patterns does a molecule need?","cues":[
+    "Imagine four hydrogen molecules in a row. Each contains two nuclei and two electrons. The nuclei in each pair can sit close together or farther apart.",
+    "Count the bond patterns. The first molecule has two choices, the next has two more. Four molecules give sixteen ordered possibilities.",
+    "If the molecules are extremely far apart, could we organize those possibilities more economically? Watch what happens when we group the short bonds together.",
+    "Two short and two long bonds now share one label. We are sorting the labels in our calculation. The actual nuclei stay where they are."
+  ]},
+  {"id":"state","title":"Read an energy from a quantum state","cues":[
+    "A quantum state gives probabilities for the outcomes of a measurement. Here is a deliberately simple example with just two possible energies.",
+    "Assign three quarters of the probability to zero and one quarter to four units. Repeating the measurement gives an average of one unit.",
+    "The general equation is the same weighted average. Multiply each possible energy by its probability, then add. The probabilities sum to one.",
+    "For a molecule, the Hamiltonian is the operator that represents energy. The lowest possible energy is called the ground energy. A normalized trial state gives an average at least that high."
+  ]},
+  {"id":"gap","title":"The energy price of missing a state","cues":[
+    "A trial space is a set of electronic patterns we allow ourselves to mix. Imagine its best pattern as an arrow pointing near the true ground state.",
+    "The squared projection is the fraction of ground-state weight the space can capture. Call the missing fraction d. Perfect alignment gives zero missing weight.",
+    "The gap is the energy from the ground state to the first excitation. If one percent of the weight must sit above a gap of two units, the excess energy is at least two hundredths of a unit.",
+    "That is our bridge from physics to geometry. A sufficiently accurate trial space has to capture most of every relevant ground state. Weak interactions enter the full bound through a separate, explicit allowance."
+  ]},
+  {"id":"sorting","title":"One space for every geometry","cues":[
+    "Now give every fragment two possible bond lengths. In a fixed order, one shared space has to fit every independent choice. A local overlap tells us how distinguishable the two electronic patterns are.",
+    "For these hydrogen bonds the overlap is about zero point eight two six. The entropy of the optimal mixture gives about zero point four two seven bits per fragment in the leading logarithm of the required dimension.",
+    "In the sorted order, count how many bonds are long. With thirty-two molecules that count runs from zero to thirty-two. There are thirty-three possible counts.",
+    "The proof gives at least thirty-eight million directions in the fixed chart, and exactly thirty-three after sorting, at one microhartree total error. A microhartree is one millionth of a hartree, a unit of energy.",
+    "Here is the catch. The proven sufficient spacing at this size exceeds ten to the twenty-fourth bohr. These molecules are extraordinarily isolated. The number measures a reusable space. Summing isolated fragment energies is already cheap."
+  ]},
+  {"id":"methane","title":"Methane uses a different symmetry","cues":[
+    "Methane has one carbon and four hydrogens. Keep one bond and all angles fixed. Stretch three bonds while keeping their mean length unchanged.",
+    "One pattern lengthens a single bond and shortens two. Reverse all three changes. Their mean squared change, called u, stays the same.",
+    "Multiply the three signed changes to get v. Its sign flips. Both quantities stay unchanged when we exchange labels of identical hydrogens. Together they preserve information a radius alone loses.",
+    "Symmetry leaves five polynomial terms through fifth order. Five reference energies determine their coefficients. On twenty other geometries the largest error was zero point zero one six five microhartree.",
+    "Using the radius alone with those same five energies missed by about two hundred and twenty microhartree. A conventional fit using both invariants gives exactly the same result. The methane test covers these points on one distortion plane."
+  ]},
+  {"id":"field","title":"How expensive is a guarantee?","cues":[
+    "Apply an electric field along a fixed direction. In the chosen finite basis the Hamiltonian is a base matrix plus the field strength times a response matrix.",
+    "A few exact electronic solves anchor the curve. A spectral bound checks the error between anchors as well. That is a stronger task than testing a few points.",
+    "For one thousand and twenty-four predictions, the audited cost on the hydrogen radical fell from about seventy-seven to fifty-nine milliseconds. On stretched four-atom hydrogen it fell from thirty-seven to fourteen.",
+    "On the other three systems timing ranges overlapped. On all five, conventional point predictors were faster when only point accuracy was required. Specify the job before comparing the clocks."
+  ]},
+  {"id":"transfer","title":"A discovery other teams can test","cues":[
+    "The proposing group chooses a representation and states a falsifiable claim. A different evaluator seals the test molecules, tolerance and baseline before seeing scores.",
+    "Run both routes at the same total-energy error and count setup, training and checking. Keep the misses. A failed charge-transfer check can invalidate a fragment picture even at large separation.",
+    "To transfer the idea, ask what could be exchanged without changing the energy. For symmetric bonds, test the allowed invariants. For fragment libraries, check charge stability, the gap and the total interaction.",
+    "You can rerun the rank calculation, refit methane and inspect the field timings in this lesson. The scientific result is knowing which restrictions buy a smaller calculation, and having a test that can tell when they fail."
+  ]}
+]

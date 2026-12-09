@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 328" role="img" aria-labelledby="title desc">
+  <title id="title">Reordering four hydrogen-pair labels</title>
+  <desc id="desc">Site order is short, stretched, stretched, short. Reading the same orbital blocks in the order 1, 4, 2, 3 groups the short and stretched pairs. The nuclei remain in place.</desc>
+  <defs>
+    <g id="short" fill="#a1e3c5" stroke="#a1e3c5"><path d="M-10 0H10" stroke-width="2"/><circle cx="-11" cy="0" r="8"/><circle cx="11" cy="0" r="8"/></g>
+    <g id="long" fill="#f4c493" stroke="#f4c493"><path d="M-21 0H21" stroke-width="2"/><circle cx="-22" cy="0" r="8"/><circle cx="22" cy="0" r="8"/></g>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#87b4ad" stroke-opacity=".11" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="560" height="328" rx="14" fill="#123b3b"/>
+  <rect x="0" y="0" width="560" height="328" rx="14" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="26" y="33" fill="#f8faf1" font-size="18" font-weight="650">Original orbital order</text>
+    <text x="26" y="299" fill="#f8faf1" font-size="18" font-weight="650">Sorted orbital order</text>
+    <g stroke-width="2.1" fill="none" stroke-linecap="round">
+      <path d="M82 106V215" stroke="#a1e3c5"/>
+      <path d="M468 106C468 148 211 170 211 215" stroke="#a1e3c5"/>
+      <path d="M211 106C211 146 339 172 339 215" stroke="#f4c493" stroke-dasharray="5 5"/>
+      <path d="M339 106C339 146 468 172 468 215" stroke="#f4c493" stroke-dasharray="5 5"/>
+    </g>
+    <g text-anchor="middle" fill="#f8faf1" font-size="18">
+      <use href="#short" x="82" y="85"/><use href="#long" x="211" y="85"/><use href="#long" x="339" y="85"/><use href="#short" x="468" y="85"/>
+      <text x="82" y="62">1 · short</text><text x="211" y="62">2 · stretched</text><text x="339" y="62">3 · stretched</text><text x="468" y="62">4 · short</text>
+      <use href="#short" x="82" y="232"/><use href="#short" x="211" y="232"/><use href="#long" x="339" y="232"/><use href="#long" x="468" y="232"/>
+      <text x="82" y="264">1 · short</text><text x="211" y="264">4 · short</text><text x="339" y="264">2 · stretched</text><text x="468" y="264">3 · stretched</text>
+    </g>
+  </g>
+</svg>

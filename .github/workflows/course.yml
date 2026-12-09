@@ -29,6 +29,10 @@ jobs:
       - run: python -m pip install -r requirements-course.lock.txt
       - name: Publication exclusions
         run: node scripts/publication-check.mjs
+      - name: Reproduce the Session 12 rank, methane and field examples
+        run: |
+          python web/lesson-12/lab.py
+          python web/lesson-12/lab.py --archive web/lesson-12/evidence/Source_and_Data.zip
       - name: Canonical scientific model and actual desktop notebook
         run: python scripts/execute-notebook.py
       - name: Render the section 10 course-hosted edition while YouTube publication is pending
@@ -54,6 +58,8 @@ jobs:
           npx playwright install --with-deps chromium
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+      - name: Exercise the Session 12 film, captions and interactive controls
+        run: node scripts/check-session12.mjs
       - name: Exercise the rendered section 10 film and all three native H5P checkpoints
         run: |
           if [ -f dist/lesson-10/swarm.mp4 ]; then

@@ -1,0 +1,17 @@
+{
+  "durationSeconds": 379.35,
+  "fullDecode": "passed",
+  "videoFrames": 7587,
+  "width": 1280,
+  "height": 720,
+  "fps": "20/1",
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "subtitleCodec": "mov_text",
+  "chapters": 7,
+  "integratedLUFS": -16.31,
+  "truePeakDBTP": -1.03,
+  "framesAndAudioDurationToleranceSeconds": 0.051,
+  "bytes": 5687169,
+  "sha256": "de800a2e296350d4289298a48d8633276637c14675756527db721c0b21245ac9"
+}
