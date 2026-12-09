@@ -1,56 +1,84 @@
 {
-  "mp4SHA256": "de800a2e296350d4289298a48d8633276637c14675756527db721c0b21245ac9",
-  "captionCues": 87,
-  "canonicalWords": 859,
+  "mp4SHA256": "ef03c6434c2d32c8fbb166f46e183e60022d6d3528a99de99f4fb1e83b0372d0",
+  "captionCues": 168,
+  "canonicalWords": 1657,
   "checks": [
     {
       "chapter": "puzzle",
       "timeSeconds": 13.9,
-      "meanAbsoluteRGBError": 1.477,
+      "meanAbsoluteRGBError": 1.479,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9409
+      "audioCorrelation": 0.9411
     },
     {
       "chapter": "state",
       "timeSeconds": 54.1,
-      "meanAbsoluteRGBError": 1.586,
+      "meanAbsoluteRGBError": 1.588,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9803
+      "audioCorrelation": 0.9812
     },
     {
       "chapter": "gap",
       "timeSeconds": 98.3,
-      "meanAbsoluteRGBError": 1.577,
+      "meanAbsoluteRGBError": 1.58,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9848
+      "audioCorrelation": 0.9851
+    },
+    {
+      "chapter": "information",
+      "timeSeconds": 146.95,
+      "meanAbsoluteRGBError": 1.736,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9882
     },
     {
       "chapter": "sorting",
-      "timeSeconds": 150.4,
-      "meanAbsoluteRGBError": 1.593,
+      "timeSeconds": 211.65,
+      "meanAbsoluteRGBError": 1.595,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9875
+      "audioCorrelation": 0.9881
+    },
+    {
+      "chapter": "exact-rank",
+      "timeSeconds": 282.6,
+      "meanAbsoluteRGBError": 1.781,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9552
+    },
+    {
+      "chapter": "guards",
+      "timeSeconds": 386.75,
+      "meanAbsoluteRGBError": 2.004,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9932
     },
     {
       "chapter": "methane",
-      "timeSeconds": 217.8,
-      "meanAbsoluteRGBError": 1.543,
+      "timeSeconds": 470.35,
+      "meanAbsoluteRGBError": 1.546,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.995
+      "audioCorrelation": 0.9953
     },
     {
       "chapter": "field",
-      "timeSeconds": 286.2,
-      "meanAbsoluteRGBError": 1.629,
+      "timeSeconds": 538.75,
+      "meanAbsoluteRGBError": 1.598,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9964
+      "audioCorrelation": 0.9961
+    },
+    {
+      "chapter": "prompts",
+      "timeSeconds": 597.2,
+      "meanAbsoluteRGBError": 1.881,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9823
     },
     {
       "chapter": "transfer",
-      "timeSeconds": 338.15,
-      "meanAbsoluteRGBError": 1.722,
+      "timeSeconds": 689.5,
+      "meanAbsoluteRGBError": 1.788,
       "audioLagMilliseconds": 0.0,
-      "audioCorrelation": 0.9943
+      "audioCorrelation": 0.995
     }
   ]
 }

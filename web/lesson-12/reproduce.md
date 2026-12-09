@@ -81,3 +81,5 @@ The relevant precedents include the binary Gram matrix in quantum change-point d
 ## Rebuild the narrated lesson
 
 The video production folder contains the scientific model, narration text, voice configuration, Manim scene, Remotion composition and assembly commands. Chapter boundaries and caption cues follow the measured narration. The course build serves the finished MP4. Re-rendering the lecture is a separate operation. [Editable production sources and instructions](https://github.com/ph7klw76/AIagentsinSTEM/tree/main/content/session-12/video) · [Published chapter and cue timings](media/chapters.json) · [English transcript](media/transcript.txt)
+
+The revised film adds the finite lower-bound proof, the transfer tests and the prompt history. To reproduce the earlier cut, check out revision `75249583c2a049f75ff1757276555a702294dadb` and follow its production instructions. [Earlier film and source at the archived revision](https://github.com/ph7klw76/AIagentsinSTEM/tree/75249583c2a049f75ff1757276555a702294dadb/content/session-12/video)

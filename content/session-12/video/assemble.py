@@ -36,7 +36,7 @@ def main():
     stills=sorted((cache/"frames").glob("*.png"),key=lambda f:int(re.search(r"(\d+)$",f.stem)[1]))
     assert len(stills)==13*len(beats), (len(stills),len(beats))
     lines=["ffconcat version 1.0"]; metadata=[";FFMETADATA1",
-        "title=Session 12 – Geometry and molecular ground states","comment=AI agents in STEM"]
+        "title=Session 12 – Why exactly 33? Geometry and molecular ground states","comment=AI agents in STEM"]
     for i,c in enumerate(beats):
         n=round((c["end"]-c["start"])*FPS)
         assert n>=25
@@ -55,7 +55,7 @@ def main():
     loud=meter(run([ff,"-hide_banner","-i",wav,"-af","loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json","-f","null","-"]))
     af=("loudnorm=I=-16:TP=-1.5:LRA=9:linear=true:"
         f"measured_I={loud['input_i']}:measured_TP={loud['input_tp']}:measured_LRA={loud['input_lra']}:"
-        f"measured_thresh={loud['input_thresh']}:offset={loud['target_offset']},aresample=48000")
+        f"measured_thresh={loud['input_thresh']}:offset={loud['target_offset']},aresample=48000,volume=-0.6dB")
     mp4=out/"session12.mp4"
     run([ff,"-y","-hide_banner","-f","concat","-safe","0","-i",cache/"frames.ffconcat","-i",wav,
          "-f","ffmetadata","-i",cache/"chapters.ffmeta","-i",out/"session12.vtt",
@@ -86,15 +86,17 @@ def main():
     for actual,expected in zip(probe["chapters"],chapters):
         assert abs(float(actual["start_time"])-expected["start"])<.001
     assert any(s["codec_name"]=="mov_text" for s in stream)
-    run([ff,"-y","-ss","2","-i",mp4,"-frames:v","1","-q:v","2",out/"poster.jpg"])
+    proof=next(c for c in chapters if c["id"]=="exact-rank")
+    poster_seconds=proof["cues"][2]["start"]+2
+    run([ff,"-y","-ss",str(poster_seconds),"-i",mp4,"-frames:v","1","-q:v","2",out/"poster.jpg"])
     out_loud=meter(run([ff,"-hide_banner","-i",mp4,"-map","0:a:0","-af",
                         "loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json","-f","null","-"]))
-    assert -17.2<float(out_loud["input_i"])<-14.8 and float(out_loud["input_tp"])<0
+    assert -17.2<float(out_loud["input_i"])<-14.8 and float(out_loud["input_tp"])<=-1.0
     record={"durationSeconds":seconds,"fullDecode":"passed","videoFrames":int(stream[0]["nb_frames"]),
             "width":stream[0]["width"],"height":stream[0]["height"],"fps":stream[0]["r_frame_rate"],
             "videoCodec":"h264","audioCodec":"aac","subtitleCodec":"mov_text","chapters":len(chapters),
             "integratedLUFS":float(out_loud["input_i"]),"truePeakDBTP":float(out_loud["input_tp"]),
-            "framesAndAudioDurationToleranceSeconds":.051,"bytes":mp4.stat().st_size,
+            "framesAndAudioDurationToleranceSeconds":.051,"posterFrameSeconds":poster_seconds,"bytes":mp4.stat().st_size,
             "sha256":hashlib.sha256(mp4.read_bytes()).hexdigest()}
     (Path(__file__).parent/"media-check.json").write_text(json.dumps(record,indent=2)+"\n",encoding="utf8")
     print(json.dumps(record,indent=2))

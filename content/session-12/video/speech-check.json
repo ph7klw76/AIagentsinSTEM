@@ -1,0 +1,44 @@
+{
+  "mp4SHA256": "ef03c6434c2d32c8fbb166f46e183e60022d6d3528a99de99f4fb1e83b0372d0",
+  "engine": "faster-whisper 1.2.1 CPU int8",
+  "model": "Systran/faster-whisper-base",
+  "snapshot": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "checks": [
+    {
+      "chapter": "information",
+      "start": 160.15,
+      "expected": "For the two hydrogen geometries, the weights are about ninety-one and nine percent. Put them into the entropy formula on screen. It gives about zero point four two seven bits per site. This describes distinguishability in a mathematical mixture. No molecule is being heated.",
+      "recognizer": "For the two hydrogen geometries, the weights are about 91 and 9 percent. Put them into the entropy formula on screen. It gives about 0.42 7 bits per site. This describes distinguishability in a mathematical mixture. No molecule is being heated."
+    },
+    {
+      "chapter": "exact-rank",
+      "start": 280.6,
+      "expected": "Take two sorted rows. The boundary between short and long bonds is a change point. If it moves two places, exactly two sites differ. Their overlap factors multiply, giving the single-site overlap squared.",
+      "recognizer": "Take two sorted rows. The boundary between short and long bonds is a change point. If it moves two places, exactly two sites differ. Their overlap factors multiply, giving the single-site overlap squared."
+    },
+    {
+      "chapter": "exact-rank",
+      "start": 346.75,
+      "expected": "Now apply the energy test. The allowed missing fraction is at most the tolerance plus twice the interaction allowance, divided by the gap. It is below zero point zero four one six percent. The unavoidable loss is nearly seven times larger. Thirty-two fails; thirty-three succeeds.",
+      "recognizer": "Now apply the energy test. The allowed missing fraction is. At most the tolerance plus twice the interaction allowance divided by the gap. It is below 0.0416%. The unavoidable loss is nearly seven times larger. 32 fails, 33 succeeds."
+    },
+    {
+      "chapter": "guards",
+      "start": 404.15,
+      "expected": "A real counterexample shows why this matters. Combine stretched hydrogen at five bohr with helium hydride ion at four bohr. Moving one electron from hydrogen to the ion lowers the separated energy by about eleven point five two five millihartree.",
+      "recognizer": "A real counter-example shows why this matters. Combine stretched hydrogen at 5 Bohr with helium-hydride ion at 4 Bohr. Moving one electron from hydrogen to the ion lowers the separated energy by about 11.525 milli-heartory."
+    },
+    {
+      "chapter": "guards",
+      "start": 438.2,
+      "expected": "A nearby choice does pass. Fix an equal number of hydrogen and helium hydride sites, each with two possible bond lengths. Shorten the longest helium hydride bond from four to three bohr. The checked dilute family has a fixed-order rate of about zero point three three seven bits per site.",
+      "recognizer": "A nearby choice does pass. Fix an equal number of hydrogen and helium hydride sites, each with two possible bond lengths. Shorten the longest helium hydride bond from 4 to 3 bore. The checked dilute family has a fixed order rate of about 0.337 bits per site."
+    },
+    {
+      "chapter": "prompts",
+      "start": 649.25,
+      "expected": "Follow the branches. A charge transfer rejects the array model. A lost comparison narrows a speed claim. A passed bound goes to a referee, who checks earlier work and attacks the proof. This is the observable creative process: reframing, combining known tools, and trying to falsify the result. The records show what was done; private thoughts are unavailable.",
+      "recognizer": "Follow the branches. A charge transfer rejects the array model. A lost comparison narrows a speed claim. A past bound goes to a referee who checks earlier work and attacks the proof. This is the observable creative process, reframing, combining known tools, and trying to falsify the result. The records show what was done, private thoughts are unavailable."
+    }
+  ]
+}

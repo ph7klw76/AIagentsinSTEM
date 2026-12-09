@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill,Composition,Img,registerRoot,staticFile,useCurrentFrame} from 'remotion';
 import story from './story.json';
 import values from './figures-model.json';
+import {diagrams as discoveryDiagrams,headings as discoveryHeadings,notes as discoveryNotes} from './DiscoveryDiagrams.jsx';
 
 const paper='#F7F4EB',ink='#183B41',teal='#176F74',rust='#AB522F',muted='#53696A',line='#B9C9BF',cream='#E9E5D8';
 const font='DejaVu Sans, Arial, sans-serif';
@@ -74,20 +75,24 @@ function Transfer({j,t}){let labels=['Propose a mathematical rule','Seal the cas
  {i===j?<circle cx="45" cy={87+i*73} r={3+4*t} fill="white"/>:null}{txt(81,96+i*73,s,{size:25,fill:i===j?teal:ink,weight:i===j?700:400})}</g>)}</g>;}
 const diagrams=[Puzzle,State,Gap,Sorting,Methane,Field,Transfer];
 export function Lecture(){
- const frame=useCurrentFrame(),beat=Math.floor(frame/13),step=frame%13,[i,j]=beats[beat],Diagram=diagrams[i],sm=step/12;
- const t=sm*sm*(3-2*sm),[equation,note]=formula[i][j];
+ const frame=useCurrentFrame(),beat=Math.floor(frame/13),step=frame%13,[chapter,j]=beats[beat],sm=step/12;
+ const id=story[chapter].id;
+ const i=['puzzle','state','gap','sorting','methane','field','transfer'].indexOf(id);
+ const Diagram=discoveryDiagrams[id]||diagrams[i];
+ const [heading,subject]=discoveryHeadings[id]||[names[i],idLabel[i]];
+ const t=sm*sm*(3-2*sm),[equation,note]=(discoveryNotes[id]||formula[i])[j];
  return <AbsoluteFill style={{background:paper,fontFamily:font,color:ink,padding:'49px 62px',boxSizing:'border-box'}}>
  <div style={{display:'flex',alignItems:'center',gap:22,fontSize:18,letterSpacing:2,fontWeight:700,color:teal}}>
  <span>AI AGENTS IN STEM</span><span style={{width:42,height:2,background:teal}}/><span>SESSION 12</span>
- <span style={{marginLeft:'auto',color:muted,letterSpacing:1}}>{idLabel[i]}</span></div>
- <h1 style={{fontFamily:serif,fontSize:59,fontWeight:500,letterSpacing:-2.4,lineHeight:1.09,margin:'30px 0 25px'}}>{names[i]}</h1>
+ <span style={{marginLeft:'auto',color:muted,letterSpacing:1}}>{subject}</span></div>
+ <h1 style={{fontFamily:serif,fontSize:59,fontWeight:500,letterSpacing:-2.4,lineHeight:1.09,margin:'30px 0 25px'}}>{heading}</h1>
  <div style={{height:2,background:line}}/>
  <div style={{display:'grid',gridTemplateColumns:'650px 1fr',gap:35,alignItems:'center',flex:'1 1 0',minHeight:0}}>
  <svg viewBox="0 0 660 368" width="650" height="368"><Diagram j={j} step={step} t={t}/></svg>
  <div style={{borderLeft:'3px solid '+line,padding:'4px 0 5px 29px',minHeight:216,display:'flex',flexDirection:'column',justifyContent:'center'}}>
  <div style={{fontSize:i===4&&j===1?31:equation.length>27?33:39,lineHeight:1.18,fontFamily:serif,fontWeight:600,letterSpacing:-.7,color:teal}}>{i===1&&j===3?<span>E<sub>trial</sub> ≥ E<sub>ground</sub></span>:equation}</div>
  <div style={{fontSize:23,lineHeight:1.48,marginTop:22,color:ink}}>{note}</div></div></div>
- <div style={{display:'flex',gap:9,alignItems:'center',height:27}}>{story.map((s,k)=><div key={s.id} style={{height:4,background:k===i?teal:line,width:k===i?60:30}}/>)}
- <span style={{marginLeft:'auto',fontSize:17,letterSpacing:.8,color:muted}}>Chapter {i+1} of {story.length}</span></div></AbsoluteFill>;
+ <div style={{display:'flex',gap:9,alignItems:'center',height:27}}>{story.map((s,k)=><div key={s.id} style={{height:4,background:k===chapter?teal:line,width:k===chapter?60:30}}/>)}
+ <span style={{marginLeft:'auto',fontSize:17,letterSpacing:.8,color:muted}}>Chapter {chapter+1} of {story.length}</span></div></AbsoluteFill>;
 }
 registerRoot(()=> <Composition id="Session12" component={Lecture} durationInFrames={beats.length*13} fps={20} width={1280} height={720}/>);

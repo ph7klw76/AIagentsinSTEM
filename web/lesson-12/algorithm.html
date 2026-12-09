@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A programmer’s guide to the shared-basis algorithm · Session 12</title><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="guides.css"></head>
+<body><a class="skip" href="#reading">Skip to reading</a>
+<header><nav aria-label="Course"><a href="../">AI Agents in STEM</a><a href="./">Session 12</a></nav></header>
+<main id="reading"><p class="series">Session 12 · Research materials</p><h1>A programmer’s guide to the shared-basis algorithm</h1>
+<p>The input is a <strong>family</strong> of molecular geometries. The output is a bound on the dimension of one electronic trial space that reaches the energy target on <strong>every</strong> member of that family. The same code reports two answers because it compares two ways of identifying electronic coordinates across geometries. Here each of the <code>n</code> sites can independently contain a short or stretched H₂ molecule.</p>
+<h2>Follow the decisions</h2>
+<p><img src="algorithm.svg" alt="Flowchart of the physical checks, the fixed-order bound and the exact-rank decision in sorted coordinates." /></p>
+<p><a href="algorithm.svg">Open the full-size accessible diagram</a> · <a href="algorithm.mmd">Download the editable Mermaid source</a></p>
+<p>Read the diagram from top to bottom. First establish the physical premises for the specified family. Only then do the fixed-order and sorted-order rank calculations. The last decision tests whether a particular finite-size lower bound meets a constructive upper bound.</p>
+<h2>Contract for the physical input</h2>
+<table>
+<thead>
+<tr>
+  <th>Input</th>
+  <th>What the implementation needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Geometry catalogue and chart</td>
+  <td>Two distinct normalized local ground states, expressed in the same orbital coefficient coordinates. Each site offers both choices independently. Charge, spin sector, finite basis and units are fixed for each declared problem.</td>
+</tr>
+<tr>
+  <td>Decoupled reference</td>
+  <td>For every word of choices, the product of its fragment states is the unique ground state of <code>H₀</code> in the full target electron sector. Include possible electron transfers when checking this assertion.</td>
+</tr>
+<tr>
+  <td>Excitations and width</td>
+  <td>A uniform lower bound γ on the energy to excite the decoupled system. The entropy-rate assertion also assumes a spectral width growing at most linearly with <code>n</code> and fixed margins as <code>n</code> grows.</td>
+</tr>
+<tr>
+  <td>Coupling and target</td>
+  <td>A uniform upper bound η on the operator norm of <code>H − H₀</code>, in hartree. The requested absolute total error ε obeys <code>2η &lt; ε</code> and <code>ε + 2η &lt; γ</code>.</td>
+</tr>
+<tr>
+  <td>State overlap</td>
+  <td>For local short/long rays, <code>s = abs(inner(short, long))</code>. Use a certified upper endpoint below 1 and appropriate conservative rounding.</td>
+</tr>
+</tbody>
+</table>
+<p>The lab uses the archived molecular certificate for the specific dilute H₂ family. Entering <code>--sites 32</code> changes the arithmetic size parameter; it does not compute a new gap or validate a new molecular geometry. For a different molecule, build and check new bounds. If charge stability, a gap, or the small-coupling margin is unknown, return an abstention identifying that premise. For example, H₂ at 5 bohr with HeH⁺ at 4 bohr favors a different charge distribution even in the separated-fragment limit. <a href="evidence/Supporting_Information.pdf">Supporting information, S1–S2</a></p>
+<h2>Pseudocode</h2>
+<p>The first part works with molecular data prepared and checked outside the small classroom lab. The section after <code>delta</code> mirrors the binary rank calculation in <a href="lab.py">lab.py</a>. Use exact fractions or outward-rounded arithmetic for the ceiling, floor, and strict comparison.</p>
+<pre><code class="language-text">certify_binary_ranks(family, n, eps):
+    check n is a positive integer and eps is a positive energy
+    proof = verify_family_certificate(family, n)    # includes the charge test
+    if proof.missing_or_failed:
+        return ABSTAIN(proof.reason)
+    gamma, eta, s_hi = proof.gap_lower, proof.coupling_upper, proof.overlap_upper
+    if not (0 &lt;= s_hi &lt; 1 and 2*eta &lt; eps and eps + 2*eta &lt; gamma):
+        return ABSTAIN(&quot;overlap, coupling or gap margin failed&quot;)
+
+    delta = (eps + 2*eta) / gamma
+    b = conservative_lower_bound_of((1 - s_hi) / 2)
+    a = 1 - b
+    remaining, fixed_lower = 1 - delta, 0
+    for j in 0..n:
+        copies = binomial(n, j)
+        weight = a**(n-j) * b**j
+        if weight == 0: continue
+        take = min(copies, ceil(remaining / weight))
+        fixed_lower += take
+        remaining -= take * weight
+        if remaining &lt;= 0: break
+
+    N = n + 1
+    kappa = (1 - s_hi) / (1 + s_hi)
+    sorted_lower = max(1, N - floor(N * delta / kappa))
+    if N * delta &lt; kappa:
+        return fixed_lower, EXACT_SORTED_RANK(N)
+    return fixed_lower, SORTED_RANK_INTERVAL(sorted_lower, N)
+</code></pre>
+<p><strong>Why sum shell weights?</strong> In an electronic basis made from the normalized sum and difference of the two local states, the equal mixture of short and long has eigenvalues <code>a = (1+s)/2</code> and <code>b = (1−s)/2</code>. In the equal mixture over every word, a basis direction with <code>j</code> difference factors has weight <code>aⁿ⁻ʲ bʲ</code>. There are <code>binomial(n,j)</code> such directions. A space successful on every input must capture at least <code>1−δ</code> of the mixture on average, where <code>δ = (ε+2η)/γ</code>. Taking the largest weights first gives a necessary fixed-order rank. Rounding <code>b</code> downward makes the weights more concentrated, which preserves a conservative lower bound. This fixed-order count is a lower bound on the energy-constrained rank even though the projection-mass calculation for exact inputs is sharp.</p>
+<p><strong>Where does the exponent come from?</strong> For exact local overlap, the binary entropy <code>C = −a log₂(a) − b log₂(b)</code> is the limiting number of bits per site in the logarithm of the optimal fixed-order dimension. For the H₂ example, <code>C ≈ 0.426886</code>. Under the uniform assumptions, <code>log₂(r_fixed)/n → C</code>. The finite result at 32 sites uses the shell calculation above. Simply rounding <code>2^(32C)</code> would ignore the specified error threshold and finite-size correction.</p>
+<p><strong>Why the sorted rank test works.</strong> There are <code>N = n + 1</code> possible counts of long bonds. The product vectors for the counts span a space that suffices for every input in sorted coordinates. The overlap of the sorted products for counts <code>i</code> and <code>j</code> is <code>s^abs(i−j)</code> after choosing local phases. These overlaps form a Gram matrix. Its smallest eigenvalue is at least <code>κ = (1−s)/(1+s)</code>. Dropping even one direction therefore costs at least <code>κ/N</code> in mean missing weight. If <code>κ/N &gt; δ</code>, every direction is needed. If the test is inconclusive, the interval in the pseudocode is the justified result. The Gram matrix itself has a prior application to quantum change-point discrimination. <a href="evidence/Supporting_Information.pdf">Derivation in S1</a> · <a href="https://doi.org/10.1103/PhysRevLett.117.150502">Sentís et al.</a></p>
+<h2>Trace one geometry through the coordinate transformation</h2>
+<p>Take <code>x = [short, long, long, short]</code>. Stable sorting produces <code>π = [1, 4, 2, 3]</code> in one-based site indices. The sorted reference state is <code>short ⊗ short ⊗ long ⊗ long</code>. The two long sites give histogram index 2. This index identifies a reference product. A different geometry with index 2 can have different interaction integrals.</p>
+<pre><code class="language-text">perm = stable_argsort(geometry.bond_labels)
+orb = expand_to_all_orbitals_in_each_site_block(perm)
+one_new[i,j]     = one_old[orb[i], orb[j]]
+two_new[i,j,k,l] = two_old[orb[i], orb[j], orb[k], orb[l]]
+H_new = assemble_in_the_new_fermion_occupation_order(one_new, two_new, E_nuc)
+</code></pre>
+<p>If reindexing determinant coefficients directly, include the sign from restoring canonical fermion creation-operator order. Equivalently the entire matrix in the sorted chart is <code>U H U†</code> for the induced coordinate unitary <code>U</code>. The nuclear scalar energy travels with its geometry. Ritz minimization in the chosen span uses this geometry-specific Hamiltonian. Sorting only the printed bond labels would leave the old electronic matrix attached to the wrong coordinates.</p>
+<h2>Trace the certificate at 32 sites</h2>
+<p>The published short and stretched H₂ bond lengths are 1.40 and 5.00 bohr. The sufficient <strong>intermolecular spacing</strong> used in this construction is <code>10¹⁵ × 32⁶ ≈ 1.074 × 10²⁴</code> bohr. The following numbers concern the complete fixed-nuclei energy in STO-3G.</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Inputs or intermediate values</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Check margins</td>
+  <td>ε = 0.000001 Eh, η ≤ 0.00000004 Eh, γ ≥ 0.00260 Eh</td>
+  <td>δ ≤ 0.000415384616. The necessary captured mass is at least 0.99958461538.</td>
+</tr>
+<tr>
+  <td>Sum fixed shells</td>
+  <td>Conservative <code>b = 0.08715037</code>. Shells 0–8 contain 15,033,173 directions and mass 0.998731708448.</td>
+  <td>Add 23,949,471 of the 28,048,800 directions in shell 9. <strong>Fixed rank ≥ 38,982,644.</strong></td>
+</tr>
+<tr>
+  <td>Test the sorted space</td>
+  <td><code>s ≤ 0.825699245</code> gives <code>κ ≥ 0.0954706836</code> and <code>κ/33 ≥ 0.0028930510</code>.</td>
+  <td>Losing one direction exceeds the allowed loss. <strong>Sorted rank = 33.</strong></td>
+</tr>
+<tr>
+  <td>Exercise the other branch</td>
+  <td>At <code>n = 229</code> with the corresponding sufficient spacing, the conservative value of <code>Nδ/κ</code> is about 1.00071.</td>
+  <td>The check gives <strong>229 ≤ sorted rank ≤ 230</strong>. Both are consistent with this bound.</td>
+</tr>
+</tbody>
+</table>
+<p>Run <code>python lab.py --sites 32</code> and <code>python lab.py --sites 229</code> to exercise both outcomes. The classroom script needs the accompanying <code>evidence/lab-data.json</code>; the reproduction guide includes the stronger archive-backed replay. <a href="reproduce.html">Reproduction instructions</a> · <a href="evidence/plot_data.json">Plotted measurements</a> · <a href="evidence/Source_and_Data.zip">Research archive</a></p>
+<h2>Computational interpretation</h2>
+<p>For a fixed alphabet of <code>k</code> letters, count vectors number <code>binomial(n+k−1,k−1)</code>. The full theorem gives the sorted shared dimension this order of growth under its premises. The binary Gram test above is a separate finite refinement. Processing the geometry labels can use a linear scan for fixed <code>k</code>. The binary shell loop visits at most <code>n+1</code> shells and uses exact numbers whose bit lengths grow; even a linear loop count does not measure bit cost. Materializing the Hamiltonian or building and solving a projected electronic problem has its own cost. In the proof’s dilute regime a sum of isolated fragment energies already meets the scalar energy tolerance, and one input-specific product vector gives a valid variational trial. A dimension separation alone cannot establish an end-to-end solver speedup.</p>
+<p>The methane invariant fit and the electric-field interval certificate solve different problems. Neither uses this binary sorting program. The <a href="evidence/Manuscript.pdf">article</a> gives their separate assumptions, baselines, and outcomes.</p>
+</main>
+<footer><a href="./">Return to the lesson</a><a href="algorithm.md" download>Download Markdown source</a></footer>
+</body></html>

@@ -84,125 +84,257 @@
     "end": 134.0
   },
   {
-    "id": "sorting",
-    "title": "One space for every geometry",
+    "id": "information",
+    "title": "Why an information measure appears",
     "start": 134.0,
     "cues": [
       {
         "start": 134.0,
-        "end": 148.4,
+        "end": 144.95,
+        "text": "Where did the idea for measuring the size of a state library come from? Quantum source coding asks how many directions carry most of the weight of a collection of states."
+      },
+      {
+        "start": 144.95,
+        "end": 160.15,
+        "text": "Mix the two allowed fragment states equally. When the states are identical, one direction carries all the weight. When they are orthogonal, two directions each carry half. Those cases give zero and one bit of entropy."
+      },
+      {
+        "start": 160.15,
+        "end": 179.6,
+        "text": "For the two hydrogen geometries, the weights are about ninety-one and nine percent. Put them into the entropy formula on screen. It gives about zero point four two seven bits per site. This describes distinguishability in a mathematical mixture. No molecule is being heated."
+      },
+      {
+        "start": 179.6,
+        "end": 195.25,
+        "text": "There is a second connection to information theory. A type, or histogram, records how often each letter occurs. Short, long, short has the same counts as long, short, short. Sorting exploits this familiar counting idea."
+      }
+    ],
+    "end": 195.25
+  },
+  {
+    "id": "sorting",
+    "title": "One space for every geometry",
+    "start": 195.25,
+    "cues": [
+      {
+        "start": 195.25,
+        "end": 209.65,
         "text": "Now give every fragment two possible bond lengths. In a fixed order, one shared space has to fit every independent choice. A local overlap tells us how distinguishable the two electronic patterns are."
       },
       {
-        "start": 148.4,
-        "end": 162.65,
+        "start": 209.65,
+        "end": 223.9,
         "text": "For these hydrogen bonds the overlap is about zero point eight two six. The entropy of the optimal mixture gives about zero point four two seven bits per fragment in the leading logarithm of the required dimension."
       },
       {
-        "start": 162.65,
-        "end": 173.5,
+        "start": 223.9,
+        "end": 234.75,
         "text": "In the sorted order, count how many bonds are long. With thirty-two molecules that count runs from zero to thirty-two. There are thirty-three possible counts."
       },
       {
-        "start": 173.5,
-        "end": 187.95,
+        "start": 234.75,
+        "end": 249.2,
         "text": "The proof gives at least thirty-eight million directions in the fixed chart, and exactly thirty-three after sorting, at one microhartree total error. A microhartree is one millionth of a hartree, a unit of energy."
       },
       {
-        "start": 187.95,
-        "end": 205.75,
+        "start": 249.2,
+        "end": 267.0,
         "text": "Here is the catch. The proven sufficient spacing at this size exceeds ten to the twenty-fourth bohr. These molecules are extraordinarily isolated. The number measures a reusable space. Summing isolated fragment energies is already cheap."
       }
     ],
-    "end": 205.75
+    "end": 267.0
+  },
+  {
+    "id": "exact-rank",
+    "title": "Why all 33 directions are necessary",
+    "start": 267.0,
+    "cues": [
+      {
+        "start": 267.0,
+        "end": 280.6,
+        "text": "Counting gives an upper bound. Store one sorted product for each possible count, and thirty-three directions suffice. Could a clever mixture of only thirty-two directions still meet the energy target?"
+      },
+      {
+        "start": 280.6,
+        "end": 295.75,
+        "text": "Take two sorted rows. The boundary between short and long bonds is a change point. If it moves two places, exactly two sites differ. Their overlap factors multiply, giving the single-site overlap squared."
+      },
+      {
+        "start": 295.75,
+        "end": 311.8,
+        "text": "Write all those overlaps into a table, called the Gram matrix. Its diagonal is one. Moving away from the diagonal gives successively higher powers of the overlap. This same table is known from quantum change-point detection."
+      },
+      {
+        "start": 311.8,
+        "end": 327.8,
+        "text": "The smallest eigenvalue measures the weakest independent direction in these rows. For this table it is at least one minus the overlap, divided by one plus the overlap. The proof in the supplement obtains this bound from a Fourier series."
+      },
+      {
+        "start": 327.8,
+        "end": 346.75,
+        "text": "The verified overlap makes that floor larger than zero point zero nine five four seven. If a dimension is missing, divide the floor by thirty-three. On average at least zero point two eight nine percent of the ground-state weight is lost. At least one geometry loses that much."
+      },
+      {
+        "start": 346.75,
+        "end": 367.8,
+        "text": "Now apply the energy test. The allowed missing fraction is at most the tolerance plus twice the interaction allowance, divided by the gap. It is below zero point zero four one six percent. The unavoidable loss is nearly seven times larger. Thirty-two fails; thirty-three succeeds."
+      }
+    ],
+    "end": 367.8
+  },
+  {
+    "id": "guards",
+    "title": "Which molecular families qualify?",
+    "start": 367.8,
+    "cues": [
+      {
+        "start": 367.8,
+        "end": 384.75,
+        "text": "Can we try three fragment types instead? With a fixed catalogue of distinct local states, sorting creates one representative per histogram. For three letters and four sites there are fifteen histograms, compared with eighty-one ordered words."
+      },
+      {
+        "start": 384.75,
+        "end": 404.15,
+        "text": "For the polynomial order to transfer, the number of letters stays fixed and their states point in distinct directions. The choices must be independent, their product a unique gapped ground state, and the total coupling uniformly small at the energy target. Check the full electron sector."
+      },
+      {
+        "start": 404.15,
+        "end": 421.75,
+        "text": "A real counterexample shows why this matters. Combine stretched hydrogen at five bohr with helium hydride ion at four bohr. Moving one electron from hydrogen to the ion lowers the separated energy by about eleven point five two five millihartree."
+      },
+      {
+        "start": 421.75,
+        "end": 438.2,
+        "text": "The presumed two-electron fragments are already wrong at infinite separation. That branch fails its charge check. For covalent molecules, try an actual molecular symmetry or a direct electronic solve and test it on new cases."
+      },
+      {
+        "start": 438.2,
+        "end": 458.3,
+        "text": "A nearby choice does pass. Fix an equal number of hydrogen and helium hydride sites, each with two possible bond lengths. Shorten the longest helium hydride bond from four to three bohr. The checked dilute family has a fixed-order rate of about zero point three three seven bits per site."
+      }
+    ],
+    "end": 458.3
   },
   {
     "id": "methane",
     "title": "Methane uses a different symmetry",
-    "start": 205.75,
+    "start": 458.3,
     "cues": [
       {
-        "start": 205.75,
-        "end": 215.8,
+        "start": 458.3,
+        "end": 468.35,
         "text": "Methane has one carbon and four hydrogens. Keep one bond and all angles fixed. Stretch three bonds while keeping their mean length unchanged."
       },
       {
-        "start": 215.8,
-        "end": 225.2,
+        "start": 468.35,
+        "end": 477.75,
         "text": "One pattern lengthens a single bond and shortens two. Reverse all three changes. Their mean squared change, called u, stays the same."
       },
       {
-        "start": 225.2,
-        "end": 240.05,
+        "start": 477.75,
+        "end": 492.6,
         "text": "Multiply the three signed changes to get v. Its sign flips. Both quantities stay unchanged when we exchange labels of identical hydrogens. Together they preserve information a radius alone loses."
       },
       {
-        "start": 240.05,
-        "end": 254.9,
+        "start": 492.6,
+        "end": 507.45,
         "text": "Symmetry leaves five polynomial terms through fifth order. Five reference energies determine their coefficients. On twenty other geometries the largest error was zero point zero one six five microhartree."
       },
       {
-        "start": 254.9,
-        "end": 272.4,
+        "start": 507.45,
+        "end": 524.95,
         "text": "Using the radius alone with those same five energies missed by about two hundred and twenty microhartree. A conventional fit using both invariants gives exactly the same result. The methane test covers these points on one distortion plane."
       }
     ],
-    "end": 272.4
+    "end": 524.95
   },
   {
     "id": "field",
     "title": "How expensive is a guarantee?",
-    "start": 272.4,
+    "start": 524.95,
     "cues": [
       {
-        "start": 272.4,
-        "end": 284.2,
+        "start": 524.95,
+        "end": 536.75,
         "text": "Apply an electric field along a fixed direction. In the chosen finite basis the Hamiltonian is a base matrix plus the field strength times a response matrix."
       },
       {
-        "start": 284.2,
-        "end": 295.5,
+        "start": 536.75,
+        "end": 548.05,
         "text": "A few exact electronic solves anchor the curve. A spectral bound checks the error between anchors as well. That is a stronger task than testing a few points."
       },
       {
-        "start": 295.5,
-        "end": 309.95,
+        "start": 548.05,
+        "end": 562.5,
         "text": "For one thousand and twenty-four predictions, the audited cost on the hydrogen radical fell from about seventy-seven to fifty-nine milliseconds. On stretched four-atom hydrogen it fell from thirty-seven to fourteen."
       },
       {
-        "start": 309.95,
-        "end": 323.85,
+        "start": 562.5,
+        "end": 576.4,
         "text": "On the other three systems timing ranges overlapped. On all five, conventional point predictors were faster when only point accuracy was required. Specify the job before comparing the clocks."
       }
     ],
-    "end": 323.85
+    "end": 576.4
+  },
+  {
+    "id": "prompts",
+    "title": "How the team reframed and tested the problem",
+    "start": 576.4,
+    "cues": [
+      {
+        "start": 576.4,
+        "end": 595.2,
+        "text": "The original master prompt asked the team to seek deeper mathematical structures, representations, relationships and principles that reduce computational complexity without compromising required physical accuracy. The coordinator fixed the budget and the accuracy target."
+      },
+      {
+        "start": 595.2,
+        "end": 612.65,
+        "text": "One documented follow-up asked for the strongest baseline at matched accuracy on fresh holdouts. In the five- and six-molecule arrays, the fragment solver reached one microhartree on two of six. A conventional pair expansion was faster on both."
+      },
+      {
+        "start": 612.65,
+        "end": 632.3,
+        "text": "The research record supports a change in question. How much does it cost to reuse one space for every geometry? The representation researcher combined an energy gap with source coding and histogram counts. The molecular researcher checked the actual electronic gaps, charges and coupling."
+      },
+      {
+        "start": 632.3,
+        "end": 649.25,
+        "text": "For a new team, the copy-ready prompt says: Seek both a construction that succeeds and a bound ruling out smaller spaces. The developer freezes the method. A separate evaluator locks the held cases, times strong alternatives and publishes failures."
+      },
+      {
+        "start": 649.25,
+        "end": 675.2,
+        "text": "Follow the branches. A charge transfer rejects the array model. A lost comparison narrows a speed claim. A passed bound goes to a referee, who checks earlier work and attacks the proof. This is the observable creative process: reframing, combining known tools, and trying to falsify the result. The records show what was done; private thoughts are unavailable."
+      }
+    ],
+    "end": 675.2
   },
   {
     "id": "transfer",
     "title": "A discovery other teams can test",
-    "start": 323.85,
+    "start": 675.2,
     "cues": [
       {
-        "start": 323.85,
-        "end": 336.15,
+        "start": 675.2,
+        "end": 687.5,
         "text": "The proposing group chooses a representation and states a falsifiable claim. A different evaluator seals the test molecules, tolerance and baseline before seeing scores."
       },
       {
-        "start": 336.15,
-        "end": 349.7,
+        "start": 687.5,
+        "end": 701.05,
         "text": "Run both routes at the same total-energy error and count setup, training and checking. Keep the misses. A failed charge-transfer check can invalidate a fragment picture even at large separation."
       },
       {
-        "start": 349.7,
-        "end": 363.85,
+        "start": 701.05,
+        "end": 715.2,
         "text": "To transfer the idea, ask what could be exchanged without changing the energy. For symmetric bonds, test the allowed invariants. For fragment libraries, check charge stability, the gap and the total interaction."
       },
       {
-        "start": 363.85,
-        "end": 379.35,
+        "start": 715.2,
+        "end": 730.7,
         "text": "You can rerun the rank calculation, refit methane and inspect the field timings in this lesson. The scientific result is knowing which restrictions buy a smaller calculation, and having a test that can tell when they fail."
       }
     ],
-    "end": 379.35
+    "end": 730.7
   }
 ]

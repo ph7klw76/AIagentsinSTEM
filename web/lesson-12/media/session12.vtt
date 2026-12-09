@@ -122,208 +122,514 @@ capture most of every relevant ground state.
 Weak interactions enter the full bound through a
 separate, explicit allowance.
 
-00:02:14.360 --> 00:02:17.688
+00:02:14.360 --> 00:02:18.648
+Where did the idea for measuring the size of a
+state library come from?
+
+00:02:18.940 --> 00:02:24.779
+Quantum source coding asks how many directions
+carry most of the weight of a collection of
+states.
+
+00:02:25.040 --> 00:02:28.005
+Mix the two allowed fragment states equally.
+
+00:02:28.290 --> 00:02:32.331
+When the states are identical, one direction
+carries all the weight.
+
+00:02:32.640 --> 00:02:36.245
+When they are orthogonal, two directions each
+carry half.
+
+00:02:36.540 --> 00:02:39.953
+Those cases give zero and one bit of entropy.
+
+00:02:40.240 --> 00:02:45.242
+For the two hydrogen geometries, the weights are
+about ninety-one and nine percent.
+
+00:02:45.540 --> 00:02:48.761
+Put them into the entropy formula on screen.
+
+00:02:49.040 --> 00:02:52.539
+It gives about zero point four two seven bits
+per site.
+
+00:02:52.840 --> 00:02:57.000
+This describes distinguishability in a
+mathematical mixture.
+
+00:02:57.290 --> 00:02:59.423
+No molecule is being heated.
+
+00:02:59.690 --> 00:03:02.783
+There is a second connection to information
+theory.
+
+00:03:03.090 --> 00:03:07.330
+A type, or histogram, records how often each
+letter occurs.
+
+00:03:07.590 --> 00:03:11.244
+Short, long, short has the same counts as long,
+short, short.
+
+00:03:11.540 --> 00:03:14.504
+Sorting exploits this familiar counting idea.
+
+00:03:15.610 --> 00:03:18.938
 Now give every fragment two possible bond
 lengths.
 
-00:02:17.990 --> 00:02:22.805
+00:03:19.240 --> 00:03:24.055
 In a fixed order, one shared space has to fit
 every independent choice.
 
-00:02:23.090 --> 00:02:28.222
+00:03:24.340 --> 00:03:29.472
 A local overlap tells us how distinguishable the
 two electronic patterns are.
 
-00:02:28.490 --> 00:02:33.242
+00:03:29.740 --> 00:03:34.492
 For these hydrogen bonds the overlap is about
 zero point eight two six.
 
-00:02:33.540 --> 00:02:42.455
+00:03:34.790 --> 00:03:43.705
 The entropy of the optimal mixture gives about
 zero point four two seven bits per fragment in
 the leading logarithm of the required dimension.
 
-00:02:42.740 --> 00:02:46.153
+00:03:43.990 --> 00:03:47.403
 In the sorted order, count how many bonds are
 long.
 
-00:02:46.440 --> 00:02:50.676
+00:03:47.690 --> 00:03:51.926
 With thirty-two molecules that count runs from
 zero to thirty-two.
 
-00:02:50.940 --> 00:02:53.308
+00:03:52.190 --> 00:03:54.558
 There are thirty-three possible counts.
 
-00:02:53.590 --> 00:02:57.750
+00:03:54.840 --> 00:03:59.000
 The proof gives at least thirty-eight million
 directions in the fixed chart,
 
-00:02:58.040 --> 00:03:03.053
+00:03:59.290 --> 00:04:04.303
 and exactly thirty-three after sorting, at one
 microhartree total error.
 
-00:03:03.340 --> 00:03:07.756
+00:04:04.590 --> 00:04:09.006
 A microhartree is one millionth of a hartree, a
 unit of energy.
 
-00:03:08.040 --> 00:03:09.425
+00:04:09.290 --> 00:04:10.675
 Here is the catch.
 
-00:03:09.690 --> 00:03:14.884
+00:04:10.940 --> 00:04:16.134
 The proven sufficient spacing at this size
 exceeds ten to the twenty-fourth bohr.
 
-00:03:15.190 --> 00:03:18.262
+00:04:16.440 --> 00:04:19.512
 These molecules are extraordinarily isolated.
 
-00:03:18.540 --> 00:03:21.153
+00:04:19.790 --> 00:04:22.403
 The number measures a reusable space.
 
-00:03:21.440 --> 00:03:25.003
+00:04:22.690 --> 00:04:26.253
 Summing isolated fragment energies is already
 cheap.
 
-00:03:26.110 --> 00:03:29.161
+00:04:27.360 --> 00:04:29.408
+Counting gives an upper bound.
+
+00:04:29.690 --> 00:04:35.088
+Store one sorted product for each possible
+count, and thirty-three directions suffice.
+
+00:04:35.390 --> 00:04:40.391
+Could a clever mixture of only thirty-two
+directions still meet the energy target?
+
+00:04:40.690 --> 00:04:42.439
+Take two sorted rows.
+
+00:04:42.740 --> 00:04:46.579
+The boundary between short and long bonds is a
+change point.
+
+00:04:46.840 --> 00:04:50.315
+If it moves two places, exactly two sites
+differ.
+
+00:04:50.590 --> 00:04:55.533
+Their overlap factors multiply, giving the
+single-site overlap squared.
+
+00:04:55.840 --> 00:04:59.973
+Write all those overlaps into a table, called
+the Gram matrix.
+
+00:05:00.240 --> 00:05:02.160
+Its diagonal is one.
+
+00:05:02.440 --> 00:05:07.645
+Moving away from the diagonal gives successively
+higher powers of the overlap.
+
+00:05:07.940 --> 00:05:11.608
+This same table is known from quantum change-
+point detection.
+
+00:05:11.890 --> 00:05:17.097
+The smallest eigenvalue measures the weakest
+independent direction in these rows.
+
+00:05:17.390 --> 00:05:23.065
+For this table it is at least one minus the
+overlap, divided by one plus the overlap.
+
+00:05:23.340 --> 00:05:27.601
+The proof in the supplement obtains this bound
+from a Fourier series.
+
+00:05:27.890 --> 00:05:33.666
+The verified overlap makes that floor larger
+than zero point zero nine five four seven.
+
+00:05:33.940 --> 00:05:37.887
+If a dimension is missing, divide the floor by
+thirty-three.
+
+00:05:38.190 --> 00:05:43.450
+On average at least zero point two eight nine
+percent of the ground-state weight is lost.
+
+00:05:43.740 --> 00:05:46.556
+At least one geometry loses that much.
+
+00:05:46.840 --> 00:05:48.803
+Now apply the energy test.
+
+00:05:49.090 --> 00:05:51.159
+The allowed missing fraction is
+
+00:05:51.440 --> 00:05:56.495
+at most the tolerance plus twice the interaction
+allowance, divided by the gap.
+
+00:05:56.790 --> 00:06:00.289
+It is below zero point zero four one six
+percent.
+
+00:06:00.590 --> 00:06:04.174
+The unavoidable loss is nearly seven times
+larger.
+
+00:06:04.440 --> 00:06:07.085
+Thirty-two fails; thirty-three succeeds.
+
+00:06:08.160 --> 00:06:10.933
+Can we try three fragment types instead?
+
+00:06:11.240 --> 00:06:14.291
+With a fixed catalogue of distinct local states,
+
+00:06:14.590 --> 00:06:17.769
+sorting creates one representative per
+histogram.
+
+00:06:18.040 --> 00:06:21.731
+For three letters and four sites there are
+fifteen histograms,
+
+00:06:22.040 --> 00:06:24.536
+compared with eighty-one ordered words.
+
+00:06:24.840 --> 00:06:29.405
+For the polynomial order to transfer, the number
+of letters stays fixed
+
+00:06:29.690 --> 00:06:32.314
+and their states point in distinct directions.
+
+00:06:32.590 --> 00:06:37.262
+The choices must be independent, their product a
+unique gapped ground state,
+
+00:06:37.540 --> 00:06:41.572
+and the total coupling uniformly small at the
+energy target.
+
+00:06:41.840 --> 00:06:43.952
+Check the full electron sector.
+
+00:06:44.240 --> 00:06:47.230
+A real counterexample shows why this matters.
+
+00:06:47.490 --> 00:06:52.631
+Combine stretched hydrogen at five bohr with
+helium hydride ion at four bohr.
+
+00:06:52.940 --> 00:06:55.287
+Moving one electron from hydrogen
+
+00:06:55.590 --> 00:07:01.563
+to the ion lowers the separated energy by about
+eleven point five two five millihartree.
+
+00:07:01.840 --> 00:07:06.789
+The presumed two-electron fragments are already
+wrong at infinite separation.
+
+00:07:07.090 --> 00:07:09.287
+That branch fails its charge check.
+
+00:07:09.590 --> 00:07:18.019
+For covalent molecules, try an actual molecular
+symmetry or a direct electronic solve and test
+it on new cases.
+
+00:07:18.290 --> 00:07:20.274
+A nearby choice does pass.
+
+00:07:20.540 --> 00:07:26.898
+Fix an equal number of hydrogen and helium
+hydride sites, each with two possible bond
+lengths.
+
+00:07:27.190 --> 00:07:31.341
+Shorten the longest helium hydride bond from
+four to three bohr.
+
+00:07:31.640 --> 00:07:37.595
+The checked dilute family has a fixed-order rate
+of about zero point three three seven bits per
+site.
+
+00:07:38.660 --> 00:07:41.711
 Methane has one carbon and four hydrogens.
 
-00:03:29.440 --> 00:03:31.936
+00:07:41.990 --> 00:07:44.486
 Keep one bond and all angles fixed.
 
-00:03:32.240 --> 00:03:35.593
+00:07:44.790 --> 00:07:48.143
 Stretch three bonds while keeping their mean
 length unchanged.
 
-00:03:35.890 --> 00:03:39.282
+00:07:48.440 --> 00:07:51.832
 One pattern lengthens a single bond and shortens
 two.
 
-00:03:39.590 --> 00:03:41.509
+00:07:52.140 --> 00:07:54.059
 Reverse all three changes.
 
-00:03:41.790 --> 00:03:45.005
+00:07:54.340 --> 00:07:57.555
 Their mean squared change, called u, stays the
 same.
 
-00:03:45.290 --> 00:03:48.245
+00:07:57.840 --> 00:08:00.795
 Multiply the three signed changes to get v.
 
-00:03:48.540 --> 00:03:49.915
+00:08:01.090 --> 00:08:02.465
 Its sign flips.
 
-00:03:50.190 --> 00:03:55.725
+00:08:02.740 --> 00:08:08.275
 Both quantities stay unchanged when we exchange
 labels of identical hydrogens.
 
-00:03:55.990 --> 00:03:59.872
+00:08:08.540 --> 00:08:12.422
 Together they preserve information a radius
 alone loses.
 
-00:04:00.140 --> 00:04:03.809
+00:08:12.690 --> 00:08:16.359
 Symmetry leaves five polynomial terms through
 fifth order.
 
-00:04:04.090 --> 00:04:07.653
+00:08:16.640 --> 00:08:20.203
 Five reference energies determine their
 coefficients.
 
-00:04:07.940 --> 00:04:14.713
+00:08:20.490 --> 00:08:27.263
 On twenty other geometries the largest error was
 zero point zero one six five microhartree.
 
-00:04:14.990 --> 00:04:21.729
+00:08:27.540 --> 00:08:34.279
 Using the radius alone with those same five
 energies missed by about two hundred and twenty
 microhartree.
 
-00:04:21.990 --> 00:04:27.301
+00:08:34.540 --> 00:08:39.851
 A conventional fit using both invariants gives
 exactly the same result.
 
-00:04:27.590 --> 00:04:31.652
+00:08:40.140 --> 00:08:44.202
 The methane test covers these points on one
 distortion plane.
 
-00:04:32.760 --> 00:04:35.960
+00:08:45.310 --> 00:08:48.510
 Apply an electric field along a fixed direction.
 
-00:04:36.240 --> 00:04:43.987
+00:08:48.790 --> 00:08:56.537
 In the chosen finite basis the Hamiltonian is a
 base matrix plus the field strength times a
 response matrix.
 
-00:04:44.290 --> 00:04:47.661
+00:08:56.840 --> 00:09:00.211
 A few exact electronic solves anchor the curve.
 
-00:04:47.940 --> 00:04:51.747
+00:09:00.490 --> 00:09:04.297
 A spectral bound checks the error between
 anchors as well.
 
-00:04:52.040 --> 00:04:55.325
+00:09:04.590 --> 00:09:07.875
 That is a stronger task than testing a few
 points.
 
-00:04:55.590 --> 00:04:59.409
+00:09:08.140 --> 00:09:11.959
 For one thousand and twenty-four predictions,
 the audited cost
 
-00:04:59.690 --> 00:05:04.789
+00:09:12.240 --> 00:09:17.339
 on the hydrogen radical fell from about seventy-
 seven to fifty-nine milliseconds.
 
-00:05:05.090 --> 00:05:09.762
+00:09:17.640 --> 00:09:22.312
 On stretched four-atom hydrogen it fell from
 thirty-seven to fourteen.
 
-00:05:10.040 --> 00:05:13.478
+00:09:22.590 --> 00:09:26.028
 On the other three systems timing ranges
 overlapped.
 
-00:05:13.740 --> 00:05:19.963
+00:09:26.290 --> 00:09:32.513
 On all five, conventional point predictors were
 faster when only point accuracy was required.
 
-00:05:20.240 --> 00:05:23.141
+00:09:32.790 --> 00:09:35.691
 Specify the job before comparing the clocks.
 
-00:05:24.210 --> 00:05:29.460
+00:09:36.760 --> 00:09:43.992
+The original master prompt asked the team to
+seek deeper mathematical structures,
+representations, relationships
+
+00:09:44.290 --> 00:09:51.163
+and principles that reduce computational
+complexity without compromising required
+physical accuracy.
+
+00:09:51.440 --> 00:09:54.981
+The coordinator fixed the budget and the
+accuracy target.
+
+00:09:55.290 --> 00:10:01.927
+One documented follow-up asked for the strongest
+baseline at matched accuracy on fresh holdouts.
+
+00:10:02.190 --> 00:10:08.775
+In the five- and six-molecule arrays, the
+fragment solver reached one microhartree on two
+of six.
+
+00:10:09.040 --> 00:10:12.438
+A conventional pair expansion was faster on
+both.
+
+00:10:12.740 --> 00:10:15.983
+The research record supports a change in
+question.
+
+00:10:16.290 --> 00:10:20.173
+How much does it cost to reuse one space for
+every geometry?
+
+00:10:20.440 --> 00:10:26.553
+The representation researcher combined an energy
+gap with source coding and histogram counts.
+
+00:10:26.840 --> 00:10:32.088
+The molecular researcher checked the actual
+electronic gaps, charges and coupling.
+
+00:10:32.390 --> 00:10:36.529
+For a new team, the copy-ready prompt says: Seek
+both a construction
+
+00:10:36.790 --> 00:10:40.310
+that succeeds and a bound ruling out smaller
+spaces.
+
+00:10:40.590 --> 00:10:42.638
+The developer freezes the method.
+
+00:10:42.940 --> 00:10:49.033
+A separate evaluator locks the held cases, times
+strong alternatives and publishes failures.
+
+00:10:49.340 --> 00:10:50.812
+Follow the branches.
+
+00:10:51.090 --> 00:10:53.863
+A charge transfer rejects the array model.
+
+00:10:54.140 --> 00:10:56.847
+A lost comparison narrows a speed claim.
+
+00:10:57.140 --> 00:11:02.098
+A passed bound goes to a referee, who checks
+earlier work and attacks the proof.
+
+00:11:02.390 --> 00:11:06.081
+This is the observable creative process:
+reframing,
+
+00:11:06.390 --> 00:11:10.230
+combining known tools, and trying to falsify the
+result.
+
+00:11:10.490 --> 00:11:14.458
+The records show what was done; private thoughts
+are unavailable.
+
+00:11:15.560 --> 00:11:20.810
 The proposing group chooses a representation and
 states a falsifiable claim.
 
-00:05:29.740 --> 00:05:35.950
+00:11:21.090 --> 00:11:27.300
 A different evaluator seals the test molecules,
 tolerance and baseline before seeing scores.
 
-00:05:36.240 --> 00:05:41.437
+00:11:27.590 --> 00:11:32.787
 Run both routes at the same total-energy error
 and count setup, training and checking.
 
-00:05:41.740 --> 00:05:42.997
+00:11:33.090 --> 00:11:34.347
 Keep the misses.
 
-00:05:43.290 --> 00:05:49.485
+00:11:34.640 --> 00:11:40.835
 A failed charge-transfer check can invalidate a
 fragment picture even at large separation.
 
-00:05:49.790 --> 00:05:54.675
+00:11:41.140 --> 00:11:46.025
 To transfer the idea, ask what could be
 exchanged without changing the energy.
 
-00:05:54.940 --> 00:05:58.225
+00:11:46.290 --> 00:11:49.575
 For symmetric bonds, test the allowed
 invariants.
 
-00:05:58.490 --> 00:06:03.631
+00:11:49.840 --> 00:11:54.981
 For fragment libraries, check charge stability,
 the gap and the total interaction.
 
-00:06:03.940 --> 00:06:10.276
+00:11:55.290 --> 00:12:01.626
 You can rerun the rank calculation, refit
 methane and inspect the field timings in this
 lesson.
 
-00:06:10.540 --> 00:06:15.617
+00:12:01.890 --> 00:12:06.967
 The scientific result is knowing which
 restrictions buy a smaller calculation,
 
-00:06:15.890 --> 00:06:18.642
+00:12:07.240 --> 00:12:09.992
 and having a test that can tell when they fail.

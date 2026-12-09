@@ -1,17 +1,18 @@
 {
-  "durationSeconds": 379.35,
+  "durationSeconds": 730.7,
   "fullDecode": "passed",
-  "videoFrames": 7587,
+  "videoFrames": 14614,
   "width": 1280,
   "height": 720,
   "fps": "20/1",
   "videoCodec": "h264",
   "audioCodec": "aac",
   "subtitleCodec": "mov_text",
-  "chapters": 7,
-  "integratedLUFS": -16.31,
-  "truePeakDBTP": -1.03,
+  "chapters": 11,
+  "integratedLUFS": -16.91,
+  "truePeakDBTP": -1.54,
   "framesAndAudioDurationToleranceSeconds": 0.051,
-  "bytes": 5687169,
-  "sha256": "de800a2e296350d4289298a48d8633276637c14675756527db721c0b21245ac9"
+  "posterFrameSeconds": 297.75,
+  "bytes": 11515093,
+  "sha256": "ef03c6434c2d32c8fbb166f46e183e60022d6d3528a99de99f4fb1e83b0372d0"
 }
