@@ -1,0 +1,1405 @@
+{
+  "description": "Binary64 full diagonalization in the six-electron, M_s=0 sector (400 determinants); nuclear repulsion included. Energies in hartree unless indicated.",
+  "source_revision": "38d93c2e737af3ae6abdf83a805d818527fa8153",
+  "inputs_sha256": {
+    "histogram.py": "0c83f808c2073f490e20911bcb7503f1bc000e2e42d6c20465cff1513b718a28",
+    "mixed.json": "3542f17b41deaf71f250891095e071520aa1e6c4d8bb82e102a6377f3f4f77d9",
+    "mixed_check.py": "24eceb21130b266757c63c980af88fb58b8f02f562d225b11d3ccd29c30f2195",
+    "molecular_check.py": "3c9fb53d8a9c682f72f172172cf62e79a1e2c419d0198c87d3c132e81f02c6af",
+    "catalogue_check.py": "cc123d71a62d9c124afbc29a6c680166b7477ee996304804669a830108f8ba0e",
+    "catalogue_check.json": "b643efe2bb29032478dcd6714bf5a506852e48139af9d2cac011e0296891f103"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pyscf": "2.15.1",
+    "threads": 1
+  },
+  "letter_isolated_FCI_Eh": {
+    "A": -1.1372759436170439,
+    "B": -0.9348893504672744,
+    "C": -2.8511405963365846
+  },
+  "summaries": [
+    {
+      "spacing_bohr": 32,
+      "status_counts": {
+        "abstained": 27
+      },
+      "midpoint_within_one_microEh": 10,
+      "worst_abs_midpoint_error_microEh": 78087.62638157418,
+      "worst_word": "CCC"
+    },
+    {
+      "spacing_bohr": 270,
+      "status_counts": {
+        "abstained": 27
+      },
+      "midpoint_within_one_microEh": 20,
+      "worst_abs_midpoint_error_microEh": 9259.226870588222,
+      "worst_word": "CCC"
+    },
+    {
+      "spacing_bohr": 1180591620717411303424,
+      "status_counts": {
+        "certified": 27
+      },
+      "midpoint_within_one_microEh": 27,
+      "worst_abs_midpoint_error_microEh": 0.029999304818062456,
+      "worst_word": "AAA"
+    }
+  ],
+  "records": [
+    {
+      "letters": "AAA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.4118278212028925,
+      "isolated_FCI_sum_Eh": -3.4118278308511316,
+      "isolated_interval_midpoint_Eh": -3.411827860850434,
+      "FCI_sum_minus_full_microEh": -0.009648239096549105,
+      "interval_midpoint_minus_full_microEh": -0.03964754169416551,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.2094412321914527,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -0.005509909417611425,
+      "interval_midpoint_minus_full_microEh": -0.035509108986531146,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -5.1256974350605375,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 4.951489865234748,
+      "interval_midpoint_minus_full_microEh": 4.921491143505818,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.2094412360558815,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -0.001645480640632968,
+      "interval_midpoint_minus_full_microEh": -0.03164468020955269,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.0070546436705055,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -0.0008810872031972394,
+      "interval_midpoint_minus_full_microEh": -0.030880183743420275,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.923307112497162,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 1.2220762597436874,
+      "interval_midpoint_minus_full_microEh": 1.1920776410434542,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -5.125701292061731,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 8.808491058331924,
+      "interval_midpoint_minus_full_microEh": 8.778492336602994,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.923310965634043,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 5.075213140415258,
+      "interval_midpoint_minus_full_microEh": 5.045214521715025,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.808329692535623,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -31227.443754589858,
+      "interval_midpoint_minus_full_microEh": -31227.473752730715,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.209441232191452,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -0.005509910305789845,
+      "interval_midpoint_minus_full_microEh": -0.035509109874709566,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.0070546430643046,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -0.0014872880704785985,
+      "interval_midpoint_minus_full_microEh": -0.031486384610701634,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.92331037835812,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 4.487937217412252,
+      "interval_midpoint_minus_full_microEh": 4.457938598712019,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -3.007054643670506,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -0.0008810867591080296,
+      "interval_midpoint_minus_full_microEh": -0.030880183299331065,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -2.8046680511694313,
+      "isolated_FCI_sum_Eh": -2.804668051401823,
+      "isolated_interval_midpoint_Eh": -2.8046680814008162,
+      "FCI_sum_minus_full_microEh": -0.00023239188351453777,
+      "interval_midpoint_minus_full_microEh": -0.03023138495095168,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.720920052420919,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.7551497853697242,
+      "interval_midpoint_minus_full_microEh": 0.7251512696981877,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.923310965634038,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 5.075213135974366,
+      "interval_midpoint_minus_full_microEh": 5.0452145172741325,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.720920639090645,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 1.3418195115022513,
+      "interval_midpoint_minus_full_microEh": 1.3118209958307148,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.605938898399977,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -31231.644740467247,
+      "interval_midpoint_minus_full_microEh": -31231.67473850419,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -5.125697435060534,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 4.951489861682035,
+      "interval_midpoint_minus_full_microEh": 4.921491139953105,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.923310378358116,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 4.487937213859539,
+      "interval_midpoint_minus_full_microEh": 4.457938595159305,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.823943148559186,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -15613.987731026846,
+      "interval_midpoint_minus_full_microEh": -15614.017729167706,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.9233071124971595,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 1.2220762570791521,
+      "interval_midpoint_minus_full_microEh": 1.192077638378919,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -4.720920052420919,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.7551497853697242,
+      "interval_midpoint_minus_full_microEh": 0.7251512696981877,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.621549088442346,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -15621.454698098169,
+      "interval_midpoint_minus_full_microEh": -15621.484696135112,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCA",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.80832969253562,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -31227.44375459341,
+      "interval_midpoint_minus_full_microEh": -31227.47375273427,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCB",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -6.605938898399985,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -31231.64474045925,
+      "interval_midpoint_minus_full_microEh": -31231.674738496196,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCC",
+      "spacing_bohr": 32,
+      "full_FCI_Eh": -8.47533419262574,
+      "isolated_FCI_sum_Eh": -8.553421789009754,
+      "isolated_interval_midpoint_Eh": -8.553421819007314,
+      "FCI_sum_minus_full_microEh": -78087.59638401419,
+      "interval_midpoint_minus_full_microEh": -78087.62638157418,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.4118278308508696,
+      "isolated_FCI_sum_Eh": -3.4118278308511316,
+      "isolated_interval_midpoint_Eh": -3.411827860850434,
+      "FCI_sum_minus_full_microEh": -2.6201263381153694e-07,
+      "interval_midpoint_minus_full_microEh": -0.029999564610250218,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.2094412377012107,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -1.5143442055887135e-07,
+      "interval_midpoint_minus_full_microEh": -0.02999935100334028,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -5.1256924918464675,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 0.008275795160272992,
+      "interval_midpoint_minus_full_microEh": -0.02172292656865693,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.2094412377013177,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -4.440892098500626e-08,
+      "interval_midpoint_minus_full_microEh": -0.029999243977840706,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.007054644551571,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -2.1760371282653068e-08,
+      "interval_midpoint_minus_full_microEh": -0.02999911830059432,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ABC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.923305892465992,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.0020450894311352386,
+      "interval_midpoint_minus_full_microEh": -0.027953529269098,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -5.125692498283353,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 0.014712680851403093,
+      "interval_midpoint_minus_full_microEh": -0.01528604087752683,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.923305898902776,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.008481873869925494,
+      "interval_midpoint_minus_full_microEh": -0.021516744830307744,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "ACC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.835853470220616,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -3703.6660695966007,
+      "interval_midpoint_minus_full_microEh": -3703.696067737461,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.2094412377012107,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -1.5143442055887135e-07,
+      "interval_midpoint_minus_full_microEh": -0.02999935100334028,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.007054644551552,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -4.085620730620576e-08,
+      "interval_midpoint_minus_full_microEh": -0.029999137396430342,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BAC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.923305897917928,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.007497025222846787,
+      "interval_midpoint_minus_full_microEh": -0.02250159347738645,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -3.0070546445515687,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -2.398081733190338e-08,
+      "interval_midpoint_minus_full_microEh": -0.029999120521040368,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -2.8046680514018183,
+      "isolated_FCI_sum_Eh": -2.804668051401823,
+      "isolated_interval_midpoint_Eh": -2.8046680814008162,
+      "FCI_sum_minus_full_microEh": -4.884981308350689e-09,
+      "interval_midpoint_minus_full_microEh": -0.02999899795241845,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BBC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.720919298537364,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.0012662306758670638,
+      "interval_midpoint_minus_full_microEh": -0.028732284995669488,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.923305898902777,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.008481874758103913,
+      "interval_midpoint_minus_full_microEh": -0.021516743942129324,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.720919299522198,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.0022510642239126355,
+      "interval_midpoint_minus_full_microEh": -0.027747451447623916,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "BCC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.633466870061165,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -3703.6730792792127,
+      "interval_midpoint_minus_full_microEh": -3703.703077316156,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -5.125692491846461,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 0.008275788943024054,
+      "interval_midpoint_minus_full_microEh": -0.02172293278590587,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.9233058979179285,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.007497026111025207,
+      "interval_midpoint_minus_full_microEh": -0.02250159258920803,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CAC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.837705302820897,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -1851.8334693160555,
+      "interval_midpoint_minus_full_microEh": -1851.8634674569157,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.92330589246599,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.002045087654778399,
+      "interval_midpoint_minus_full_microEh": -0.027953531045454838,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -4.720919298537368,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.0012662342285807426,
+      "interval_midpoint_minus_full_microEh": -0.02873228144295581,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CBC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.635318697209515,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -1851.8459309291302,
+      "interval_midpoint_minus_full_microEh": -1851.8759289660736,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCA",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.835853470220621,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": -3703.6660695921596,
+      "interval_midpoint_minus_full_microEh": -3703.69606773302,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCB",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -6.633466870061165,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": -3703.6730792792127,
+      "interval_midpoint_minus_full_microEh": -3703.703077316156,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "CCC",
+      "spacing_bohr": 270,
+      "full_FCI_Eh": -8.544162592136725,
+      "isolated_FCI_sum_Eh": -8.553421789009754,
+      "isolated_interval_midpoint_Eh": -8.553421819007314,
+      "FCI_sum_minus_full_microEh": -9259.19687302823,
+      "interval_midpoint_minus_full_microEh": -9259.226870588222,
+      "guard": {
+        "status": "abstained",
+        "reason": "Spacing is below the domain of the proved norm bound."
+      }
+    },
+    {
+      "letters": "AAA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.4118278308511294,
+      "isolated_FCI_sum_Eh": -3.4118278308511316,
+      "isolated_interval_midpoint_Eh": -3.411827860850434,
+      "FCI_sum_minus_full_microEh": -2.220446049250313e-09,
+      "interval_midpoint_minus_full_microEh": -0.029999304818062456,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          3,
+          0,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.411827890876",
+          "-3.411827830824"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.411827860850"
+      }
+    },
+    {
+      "letters": "AAB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.209441237701361,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -1.3322676295501878e-09,
+      "interval_midpoint_minus_full_microEh": -0.02999920090118735,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.209441297727",
+          "-3.209441237675"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.209441267701"
+      }
+    },
+    {
+      "letters": "AAC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -5.125692483570674,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 1.7763568394002505e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998719952573083,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          0,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-5.125692543596",
+          "-5.125692483543"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-5.125692513569"
+      }
+    },
+    {
+      "letters": "ABA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.2094412377013612,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.02999920045709814,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.209441297727",
+          "-3.209441237675"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.209441267701"
+      }
+    },
+    {
+      "letters": "ABB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.007054644551593,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": 4.440892098500626e-10,
+      "interval_midpoint_minus_full_microEh": -0.029999096096133826,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          2,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.007054704577",
+          "-3.007054644525"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.007054674551"
+      }
+    },
+    {
+      "letters": "ABC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420904,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 1.7763568394002505e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998616923876398,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "ACA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -5.125692483570678,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 5.329070518200751e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998716399859404,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          0,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-5.125692543596",
+          "-5.125692483543"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-5.125692513569"
+      }
+    },
+    {
+      "letters": "ACB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420904,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 1.7763568394002505e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998616923876398,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "ACC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.839557136290214,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": 8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.02999813997206502,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          0,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.839557196315",
+          "-6.839557136261"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-6.839557166288"
+      }
+    },
+    {
+      "letters": "BAA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.209441237701361,
+      "isolated_FCI_sum_Eh": -3.209441237701362,
+      "isolated_interval_midpoint_Eh": -3.2094412677005617,
+      "FCI_sum_minus_full_microEh": -1.3322676295501878e-09,
+      "interval_midpoint_minus_full_microEh": -0.02999920090118735,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          1,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.209441297727",
+          "-3.209441237675"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.209441267701"
+      }
+    },
+    {
+      "letters": "BAB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.0070546445515918,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": -8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.029999097428401456,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          2,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.007054704577",
+          "-3.007054644525"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.007054674551"
+      }
+    },
+    {
+      "letters": "BAC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420902,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.0,
+      "interval_midpoint_minus_full_microEh": -0.029998618700233237,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "BBA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -3.007054644551593,
+      "isolated_FCI_sum_Eh": -3.0070546445515927,
+      "isolated_interval_midpoint_Eh": -3.007054674550689,
+      "FCI_sum_minus_full_microEh": 4.440892098500626e-10,
+      "interval_midpoint_minus_full_microEh": -0.029999096096133826,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          2,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-3.007054704577",
+          "-3.007054644525"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-3.007054674551"
+      }
+    },
+    {
+      "letters": "BBB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -2.8046680514018227,
+      "isolated_FCI_sum_Eh": -2.804668051401823,
+      "isolated_interval_midpoint_Eh": -2.8046680814008162,
+      "FCI_sum_minus_full_microEh": -4.440892098500626e-10,
+      "interval_midpoint_minus_full_microEh": -0.02999899351152635,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          3,
+          0
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-2.804668111427",
+          "-2.804668051375"
+        ],
+        "error_upper_microEh": "0.030026",
+        "energy_Eh": "-2.804668081401"
+      }
+    },
+    {
+      "letters": "BBC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.7209192972711325,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": -8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.02999851655971497,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          2,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.720919357296",
+          "-4.720919297243"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.720919327270"
+      }
+    },
+    {
+      "letters": "BCA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420901,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": -1.7763568394002505e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998620476590077,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "BCB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.720919297271134,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.029998514783358132,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          2,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.720919357296",
+          "-4.720919297243"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.720919327270"
+      }
+    },
+    {
+      "letters": "BCC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.637170543140451,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": 7.105427357601002e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998029837940976,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          1,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.637170603166",
+          "-6.637170543111"
+        ],
+        "error_upper_microEh": "0.030028",
+        "energy_Eh": "-6.637170573138"
+      }
+    },
+    {
+      "letters": "CAA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -5.125692483570676,
+      "isolated_FCI_sum_Eh": -5.125692483570672,
+      "isolated_interval_midpoint_Eh": -5.125692513569394,
+      "FCI_sum_minus_full_microEh": 3.552713678800501e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998718176216244,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          2,
+          0,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-5.125692543596",
+          "-5.125692483543"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-5.125692513569"
+      }
+    },
+    {
+      "letters": "CAB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420904,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 1.7763568394002505e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998616923876398,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "CAC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.839557136290221,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": 7.993605777301127e-09,
+      "interval_midpoint_minus_full_microEh": -0.02999813286663766,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          0,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.839557196315",
+          "-6.839557136261"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-6.839557166288"
+      }
+    },
+    {
+      "letters": "CBA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.923305890420902,
+      "isolated_FCI_sum_Eh": -4.923305890420902,
+      "isolated_interval_midpoint_Eh": -4.923305920419521,
+      "FCI_sum_minus_full_microEh": 0.0,
+      "interval_midpoint_minus_full_microEh": -0.029998618700233237,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.923305950446",
+          "-4.923305890393"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.923305920420"
+      }
+    },
+    {
+      "letters": "CBB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -4.720919297271133,
+      "isolated_FCI_sum_Eh": -4.720919297271133,
+      "isolated_interval_midpoint_Eh": -4.720919327269649,
+      "FCI_sum_minus_full_microEh": 0.0,
+      "interval_midpoint_minus_full_microEh": -0.029998515671536552,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          2,
+          1
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-4.720919357296",
+          "-4.720919297243"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-4.720919327270"
+      }
+    },
+    {
+      "letters": "CBC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.6371705431404475,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": 3.552713678800501e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998033390654655,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          1,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.637170603166",
+          "-6.637170543111"
+        ],
+        "error_upper_microEh": "0.030028",
+        "energy_Eh": "-6.637170573138"
+      }
+    },
+    {
+      "letters": "CCA",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.839557136290214,
+      "isolated_FCI_sum_Eh": -6.839557136290213,
+      "isolated_interval_midpoint_Eh": -6.839557166288354,
+      "FCI_sum_minus_full_microEh": 8.881784197001252e-10,
+      "interval_midpoint_minus_full_microEh": -0.02999813997206502,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          1,
+          0,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.839557196315",
+          "-6.839557136261"
+        ],
+        "error_upper_microEh": "0.030027",
+        "energy_Eh": "-6.839557166288"
+      }
+    },
+    {
+      "letters": "CCB",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -6.6371705431404475,
+      "isolated_FCI_sum_Eh": -6.637170543140444,
+      "isolated_interval_midpoint_Eh": -6.637170573138481,
+      "FCI_sum_minus_full_microEh": 3.552713678800501e-09,
+      "interval_midpoint_minus_full_microEh": -0.029998033390654655,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          1,
+          2
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-6.637170603166",
+          "-6.637170543111"
+        ],
+        "error_upper_microEh": "0.030028",
+        "energy_Eh": "-6.637170573138"
+      }
+    },
+    {
+      "letters": "CCC",
+      "spacing_bohr": 1180591620717411303424,
+      "full_FCI_Eh": -8.553421789009757,
+      "isolated_FCI_sum_Eh": -8.553421789009754,
+      "isolated_interval_midpoint_Eh": -8.553421819007314,
+      "FCI_sum_minus_full_microEh": 3.552713678800501e-09,
+      "interval_midpoint_minus_full_microEh": -0.029997556438843276,
+      "guard": {
+        "status": "certified",
+        "counts": [
+          0,
+          0,
+          3
+        ],
+        "explicit_spacing_bohr": "1180591620717411303424",
+        "interval_Eh": [
+          "-8.553421849035",
+          "-8.553421788980"
+        ],
+        "error_upper_microEh": "0.030028",
+        "energy_Eh": "-8.553421819007"
+      }
+    }
+  ]
+}
