@@ -1,4 +1,4 @@
-"""Render the four Session 12 reading guides. Use the course's locked Mistune dependency."""
+"""Render the Session 12 reading guides using the course's Mistune dependency."""
 from html import escape
 from pathlib import Path
 import re
@@ -6,7 +6,7 @@ import mistune
 
 ROOT = Path(__file__).resolve().parents[1]
 LESSON = ROOT / "web/lesson-12"
-GUIDES = ("prompts", "organization", "reproduce", "project-charter")
+GUIDES = ("prompts", "organization", "reproduce", "project-charter", "novelty", "discovery-prompts")
 markdown = mistune.create_markdown(escape=True, plugins=["table", "url"])
 for slug in GUIDES:
     source = (LESSON / f"{slug}.md").read_text(encoding="utf-8")

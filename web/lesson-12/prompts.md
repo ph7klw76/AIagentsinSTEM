@@ -1,5 +1,7 @@
 # Master prompts for a reproducible discovery cycle
 
+For the prompts actually issued in this campaign, see the [original master prompt](project-charter.md) and the [chronological discovery prompts](discovery-prompts.md). The latter also contains a copy-ready assignment specifically for the shared-space theorem.
+
 Start with the [original research request, reproduced verbatim](project-charter.md). The four templates below are a reconstruction for teaching, based on the charter, protocols and release decisions. The archive contains the historical evidence. The numerical budgets below are classroom examples. A single researcher can play the roles in separate passes, or a team can assign one person or agent per role. A person who has seen the answers should use fresh cases for a prospective test. [Organization and handoffs](organization.md) · [Research archive](evidence/Source_and_Data.zip)
 
 ## 1. Give the coordinator the common brief

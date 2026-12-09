@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is novel in Session 12? · Session 12</title><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="guides.css"></head>
+<body><a class="skip" href="#reading">Skip to reading</a>
+<header><nav aria-label="Course"><a href="../">AI Agents in STEM</a><a href="./">Session 12</a></nav></header>
+<main id="reading"><p class="series">Session 12 · Research materials</p><h1>What is novel in Session 12?</h1>
+<p><strong>The main contribution is a theorem about the cost of reusing one electronic state space across many molecular geometries.</strong> For a specified family of weakly interacting fragments, we prove that changing how the calculation labels the orbitals changes the required dimension from exponential to polynomial in the number of fragments, at the same guaranteed total-energy accuracy. We give both an upper bound (a space that works) and a lower bound (the size below which some geometry must fail). <a href="evidence/Manuscript.pdf">Research article, §§2–3</a> · <a href="evidence/Supporting_Information.pdf">Proofs, SI §§S1–S2</a></p>
+<h2>Why “exactly 33” matters</h2>
+<p>Imagine 32 hydrogen molecules, each with a short or a stretched bond. There are 33 possible counts of stretched bonds, from zero to 32. Sorting the orbital blocks by bond type gives one reference product state per count. The nuclei stay in place, and the calculation must carry every interaction along with the relabeling. Counting the 33 possibilities shows how to construct a shared space. It leaves an important question open: could clever combinations of just 32 directions still achieve the same accuracy?</p>
+<table>
+<thead>
+<tr>
+  <th>How the calculation labels the orbitals</th>
+  <th>What the proof establishes for 32 H₂ molecules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Keep every site in its original position in the list</td>
+  <td><strong>At least 38,982,644</strong> shared directions are necessary.</td>
+</tr>
+<tr>
+  <td>Sort the orbital blocks according to the observed bond types</td>
+  <td><strong>Exactly 33</strong> shared directions are necessary and sufficient.</td>
+</tr>
+</tbody>
+</table>
+<p>The lower bound answers the question. The sorted states overlap, so they could in principle be compressed further at some loss of accuracy. The proof bounds the amount of the ground states that <strong>any</strong> 32-dimensional space would miss. The energy gap converts that loss into an energy error exceeding the target on at least one geometry. The error target in both rows is one microhartree (1 µEh) in <strong>total</strong> ground energy for <strong>every</strong> allowed geometry. <a href="reproduce.html">Finite calculation and replay instructions</a></p>
+<h2>What generalizes, and where the physics enters</h2>
+<p>For a fixed catalogue of distinct fragment states, the leading exponent in a fixed orbital order is determined by the maximum entropy of their local mixtures. If every site admits the same fixed number of bond types, sorting reduces the optimal dimension to the order of the number of distinct count patterns. For two types, this count is the number of fragments plus one. The finite proof above also determines the exact minimum at the stated example size.</p>
+<p>The theorem requires independent local choices, a stable allocation of electrons among fragments, a positive excitation gap, and sufficiently small <strong>total</strong> coupling at the chosen tolerance. The concrete example uses STO-3G, H₂ bonds of 1.40 or 5.00 bohr, and a sufficient interfragment spacing exceeding 10²⁴ bohr at 32 sites. In that extremely dilute regime, summing isolated fragment energies already meets the target cheaply. The dimension theorem quantifies the cost of maintaining one reusable electronic space. Faster solution of general bonded molecules remains an open problem. <a href="evidence/Supporting_Information.pdf">Physical assumptions and charge-transfer counterexample</a></p>
+<h2>What earlier work had established</h2>
+<p>Quantum source coding linked entropy to compression. Molecular eigenvector continuation reused electronic states across geometries. Quantum change-point theory used the same matrix of pairwise overlaps that appears in our sorted binary proof. The <strong>candidate novelty</strong> is connecting these ingredients to a worst-geometry variational energy guarantee, proving necessary and sufficient dimension bounds under a specified relabeling, and verifying a molecular class that meets the hypotheses. Priority for this combined result remains open to independent literature review. <a href="https://doi.org/10.1103/PhysRevA.51.2738">Schumacher, quantum coding</a> · <a href="https://doi.org/10.1038/s41467-025-57134-9">Rath and Booth, molecular wave-function interpolation</a> · <a href="https://doi.org/10.1103/PhysRevLett.117.150502">Sentís et al., quantum change points</a></p>
+<h2>The other Session 12 contributions</h2>
+<ul>
+<li><strong>Methane illustrates symmetry transfer.</strong> Five electronic energies predicted 20 additional distortions on one symmetry plane with a maximum error of 0.01648 µEh. A conventional invariant polynomial with the same terms gives the identical fit. The example shows which information the angular coordinate carries. <a href="evidence/Manuscript.pdf">Methane results</a> · <a href="https://doi.org/10.1021/ct9004917">Prior invariant-polynomial method</a></li>
+<li><strong>Electric fields give a separate certification result.</strong> At 1,024 queries, the audited endpoint method took about 59 versus 77 ms for the H₃ radical and 14 versus 37 ms for stretched H₄ against the orbital-range Weyl control, with a continuous energy guarantee for both. Three other systems had overlapping timing ranges. Conventional point predictors were faster on all five when pointwise accuracy sufficed. <a href="reproduce.html">Benchmarks and reproduction</a> · <a href="https://doi.org/10.1137/15M1017181">Prior work on certified parametric eigenproblems</a></li>
+<li><strong>The research organization makes the claims auditable.</strong> The original brief, frozen comparisons, failed tests and reviewer revisions let another group reconstruct the decisions. Whether these roles outperform other ways to organize research remains untested. <a href="discovery-prompts.html">Discovery prompts</a> · <a href="organization.html">Roles and handoffs</a> · <a href="evidence/Review_and_Revisions.pdf">Internal review</a></li>
+</ul>
+</main>
+<footer><a href="./">Return to the lesson</a><a href="novelty.md" download>Download Markdown source</a></footer>
+</body></html>

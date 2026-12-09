@@ -100,7 +100,7 @@ try {
   const ctx=await browser.newContext();
   const home=await ctx.request.get(new URL('../',url).href);assert.equal(home.status(),200);
   assert.match(await home.text(),/href=["'](?:\.\/)?lesson-12\/["']/);
-  for(const doc of ['prompts','organization','reproduce','project-charter']){
+  for(const doc of ['prompts','organization','reproduce','project-charter','novelty','discovery-prompts']){
     const resp=await ctx.request.get(new URL(doc+'.html',url).href);assert.equal(resp.status(),200);
     assert.match(await resp.text(),/<h1>/);evidence.documents.push(doc);
   }
