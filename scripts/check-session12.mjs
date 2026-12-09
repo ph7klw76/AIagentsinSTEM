@@ -12,6 +12,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const root = path.resolve('web');
 const prefix = '/AIagentsinSTEM/';
 const sha = buffer => crypto.createHash('sha256').update(buffer).digest('hex');
+const verifiedMedia = JSON.parse(fs.readFileSync('content/session-12/video/media-check.json','utf8'));
 const types = {html:'text/html',css:'text/css',js:'text/javascript',mp4:'video/mp4',
   vtt:'text/vtt',json:'application/json',jpg:'image/jpeg',svg:'image/svg+xml',png:'image/png',
   txt:'text/plain',pdf:'application/pdf',py:'text/plain',zip:'application/zip'};
@@ -69,49 +70,67 @@ try {
     await page.waitForFunction(()=>document.querySelector('video').currentTime>1,{},{timeout:30000});
     const media=await video.evaluate(v=>({duration:v.duration, width:v.videoWidth,height:v.videoHeight,
       frames:v.getVideoPlaybackQuality().totalVideoFrames,source:v.currentSrc}));
-    assert(media.duration>60&&media.width>=960&&media.frames>0);
+    assert(Math.abs(media.duration-verifiedMedia.durationSeconds)<0.1&&media.width===verifiedMedia.width&&media.frames>0);
     const chapters=JSON.parse(fs.readFileSync(path.join(root,'lesson-12/media/chapters.json'),'utf8'));
     const chapterButtons=page.locator('#chapter-list button');
     assert.equal(await chapterButtons.count(),chapters.length);
-    await chapterButtons.nth(4).click();
-    await page.waitForFunction(start=>Math.abs(document.querySelector('video').currentTime-start)<2,
-      chapters[4].start,{timeout:10000});
+    const revisedChapters=['information','exact-rank','guards','prompts'].map(id=>{
+      const chapter=chapters.find(c=>c.id===id);
+      assert(chapter,'Missing chapter: '+id);
+      return chapter;
+    });
+    for(const chapter of revisedChapters){
+      await chapterButtons.filter({hasText:chapter.title}).click();
+      await page.waitForFunction(start=>Math.abs(document.querySelector('video').currentTime-start)<2,
+        chapter.start,{timeout:10000});
+    }
     const frames=[];
-    for (const fraction of [0.22,0.72]) {
-      const frame=await video.evaluate(async (v,f)=>{
+    for (const chapter of revisedChapters.filter(c=>['exact-rank','prompts'].includes(c.id))) {
+      const cue=chapter.cues.at(-2);
+      const seconds=Math.floor((cue.start+cue.end)/2);
+      const frame=await video.evaluate(async (v,seconds)=>{
         v.pause(); const done=new Promise(r=>v.addEventListener('seeked',r,{once:true}));
-        v.currentTime=v.duration*f;await done;
+        v.currentTime=seconds;await done;
         const c=document.createElement('canvas'); c.width=160;c.height=90;
         c.getContext('2d').drawImage(v,0,0,160,90);return c.toDataURL('image/png');
-      },fraction);
-      frames.push(sha(Buffer.from(frame.split(',')[1],'base64')));
+      },seconds);
+      frames.push({chapter:chapter.id,seconds,sha256:sha(Buffer.from(frame.split(',')[1],'base64'))});
     }
-    assert.notEqual(frames[0],frames[1]);
+    assert.notEqual(frames[0].sha256,frames[1].sha256);
     const captions=await video.evaluate(v=>({count:v.textTracks[0]?.cues?.length,lang:v.textTracks[0]?.language}));
     assert(captions.count>=10&&captions.lang==='en');
     assert.deepEqual(errors,[]);
-    evidence.contexts.push({viewport,media,frameHashes:frames,captions});
+    evidence.contexts.push({viewport,media,frames,captions,chapterSeeks:revisedChapters.map(c=>c.id)});
     if(process.env.CHECK_SCREENSHOTS){
       fs.mkdirSync(process.env.CHECK_SCREENSHOTS,{recursive:true});await page.evaluate(()=>scrollTo(0,0));
       await page.screenshot({path:path.join(process.env.CHECK_SCREENSHOTS,'course-'+viewport.width+'.png')});
     }
+    await page.goto(new URL('algorithm.html',url).href);
+    const diagram=page.locator('main img[src="algorithm.svg"]');
+    assert(await diagram.isVisible());
+    assert(await diagram.evaluate(el=>el.complete&&el.naturalWidth>0));
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Flowchart guide overflows viewport');
+    if(process.env.CHECK_SCREENSHOTS) await diagram.screenshot({path:path.join(process.env.CHECK_SCREENSHOTS,'diagram-'+viewport.width+'.png')});
     await page.close();
   }
   const ctx=await browser.newContext();
   const home=await ctx.request.get(new URL('../',url).href);assert.equal(home.status(),200);
   assert.match(await home.text(),/href=["'](?:\.\/)?lesson-12\/["']/);
-  for(const doc of ['prompts','organization','reproduce','project-charter','novelty','discovery-prompts']){
+  for(const doc of ['prompts','organization','reproduce','project-charter','novelty','discovery-prompts','algorithm','discovery-method']){
     const resp=await ctx.request.get(new URL(doc+'.html',url).href);assert.equal(resp.status(),200);
     assert.match(await resp.text(),/<h1>/);evidence.documents.push(doc);
   }
-  for(const file of ['media/session12.mp4','media/session12.vtt','lab.py','evidence/Source_and_Data.zip','evidence/Manuscript.pdf']){
-    const resp=await ctx.request.get(new URL(file,url).href,{timeout:120000});assert.equal(resp.status(),200);
+  for(const file of ['media/session12.mp4','media/session12.vtt','media/chapters.json','media/transcript.txt','media/poster.jpg',
+                      'algorithm.mmd','algorithm.svg','lab.py','evidence/Source_and_Data.zip','evidence/Manuscript.pdf']){
+    const href=new URL(file.startsWith('media/')?file+'?v=rank-proof':file,url).href;
+    const resp=await ctx.request.get(href,{timeout:120000});assert.equal(resp.status(),200);
     const downloaded=await resp.body();
     const expected=fs.readFileSync(path.join(root,'lesson-12',file));
     // Git normalizes text assets to LF and retains the exact binary bytes.
-    const binary=!/\.(py|vtt)$/.test(file);
+    const binary=!/\.(py|vtt|json|txt|mmd|svg)$/.test(file);
     const digest=b=>sha(binary?b:Buffer.from(b.toString('utf8').replaceAll('\r\n','\n')));
     assert.equal(digest(downloaded),digest(expected),file);evidence.byteChecks[file]=digest(downloaded);
+    if(file==='media/session12.mp4') assert.equal(sha(downloaded),verifiedMedia.sha256);
   }
   console.log(JSON.stringify(evidence,null,2));
 } finally {

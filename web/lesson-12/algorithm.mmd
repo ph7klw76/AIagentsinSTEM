@@ -1,0 +1,19 @@
+flowchart TD
+    input["Input: independent short/long H₂ choices, n sites, error ε"]
+    guard{"Uniform molecular certificate passes?"}
+    stop["Abstain. Record the failed or unverified premise."]
+    loss["Compute allowed projection loss δ = (ε + 2η)/γ"]
+    fixed["Fixed chart: accumulate binary shell weights to 1 − δ"]
+    fixedout["Return a necessary rank lower bound"]
+    sort["Sorted chart: permute all orbital blocks and Hamiltonian terms"]
+    span["N = n + 1 histogram products give a span of rank at most N"]
+    test{"Does κ exceed Nδ?"}
+    exact["Yes: sorted rank is exactly N"]
+    interval["No: report certified lower and upper bounds"]
+    input --> guard
+    guard -->|No or unknown| stop
+    guard -->|Yes| loss
+    loss --> fixed --> fixedout
+    loss --> sort --> span --> test
+    test -->|Strict inequality holds| exact
+    test -->|Otherwise| interval

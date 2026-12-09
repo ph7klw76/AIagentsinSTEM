@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How three mathematical analogies led to a testable molecular result · Session 12</title><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="guides.css"></head>
+<body><a class="skip" href="#reading">Skip to reading</a>
+<header><nav aria-label="Course"><a href="../">AI Agents in STEM</a><a href="./">Session 12</a></nav></header>
+<main id="reading"><p class="series">Session 12 · Research materials</p><h1>How three mathematical analogies led to a testable molecular result</h1>
+<p>Imagine a shelf of hydrogen molecules. Each molecule has either a short bond (S) or a long bond (L). A chemist gives you the arrangement and asks for its lowest electronic energy. Now add a constraint: the electronic solver must draw its answer for <strong>every</strong> arrangement from <strong>one shared collection of directions</strong>. How large must that collection be? A direction is an independent way to build a trial wave function. Its count is the dimension, or rank, of the shared space.</p>
+<p>The four-site patterns <strong>LSLS</strong> and <strong>SLLS</strong> give the puzzle in miniature. They have the same counts and different neighbors. Three pieces of mathematics tell us what can safely be reused.</p>
+<h2>1. Quantum compression suggests what to count</h2>
+<p>In quantum source coding, suppose signals come from a known distribution of states. The mixture of these states has weights p₁, p₂, … along independent directions. Its von Neumann entropy in bits is <strong>S = −Σ pᵢ log₂ pᵢ</strong>. When all weight lies in one direction, S is zero. Two equally weighted, orthogonal directions give one bit. For a long source sequence, entropy controls how many directions are needed to retain most of the signal weight. <a href="https://doi.org/10.1103/PhysRevA.51.2738">Schumacher, <em>Quantum coding</em></a></p>
+<p>The molecular question asks for accurate <strong>energy</strong> on even the worst arrangement. The bridge is the excitation gap γ, the least energy needed to leave the isolated ground state. If the shared space loses a fraction d of that state's squared length, every trial state in the space pays at least γd in isolated-system energy. If coupling changes the Hamiltonian by at most η in operator norm, the full ground energy and its restricted trial estimate can each move by η. To meet energy error ε, a necessary condition is therefore <strong>d ≤ (ε + 2η)/γ</strong>. This turns a chemistry target measured in hartree into a dimensionless weight that the space may discard.</p>
+<p>There is no assumed frequency of short and long bonds in the test set. For the lower bound, a space that works on every arrangement must work on average for <em>any</em> mixture the proof chooses. Choose the local mixture of maximum entropy. For the upper bound, the proof also constructs a single space that captures enough weight for <em>every</em> allowed product. In the two-length STO-3G example this gives <strong>0.426886 bits per site</strong> as the leading rate of the logarithm of the fixed-order rank. Obtaining the 32-site bound requires the finite calculation; raising two to that leading rate times 32 does not reproduce it. <a href="evidence/Supporting_Information.pdf#page=1">Proof and finite calculation, SI S1</a> · <a href="https://doi.org/10.1103/PhysRevLett.81.1714">Universal quantum information compression</a></p>
+<h2>2. Counting letters suggests a different coordinate system</h2>
+<p>In combinatorics, a <em>type</em> records how often each letter occurs in a word. Sorting LSLS and SLLS gives SSLL in both cases. For n binary sites there are 2ⁿ input words but only <strong>n + 1 counts</strong> of long bonds, from zero to n. With k fixed letter types, the histogram count is <strong>(n + k − 1)! / [n! (k − 1)!]</strong>.</p>
+<p>Translate that observation carefully. The solver reads the geometry and gives the same orbital labels to all S fragments first, followed by all L fragments. It carries every electronic coupling, particle-exchange sign and interaction with the relabeling. The original nuclei stay in place. The two example arrangements can have different interaction energies even after sorting. What they now share is an isolated-fragment <strong>reference product</strong>. When the total coupling is sufficiently small, the span of those products supplies a trial space at the requested accuracy.</p>
+<p>This change of representation gives an upper bound. Counting 33 products on 32 sites alone cannot show that all 33 are needed: nearly parallel quantum states might still be approximated by fewer directions. <a href="bond-order.svg">Coordinate schematic</a> · <a href="algorithm.html">Algorithm and input assumptions</a></p>
+<h2>3. A change-point matrix supplies the missing lower bound</h2>
+<p>Compare two sorted strings containing i and j long bonds. They differ at exactly |i − j| sites. Equal local states overlap by one; the overlap of a short-bond and a long-bond state has magnitude s. In a consistent phase convention the overlap of the product states is therefore <strong>Kᵢⱼ = s^|i−j|</strong>. All entries one step from the diagonal are s, all entries two steps away are s², and so on. A matrix constant along its diagonals is called <em>Toeplitz</em>. The same Gram matrix occurs when physicists ask where a source changed from one quantum signal to another. <a href="https://doi.org/10.1103/PhysRevLett.117.150502">Sentís et al., <em>Quantum Change Point</em></a></p>
+<p>Here the question is how much weight disappears if one shared direction is removed. A lower bound on the smallest eigenvalue of K gives the answer: for a uniform mixture of N sorted products, that loss is at least <strong>(1 − s) / [(1 + s)N]</strong>. For N = 33 it exceeds <strong>0.00289</strong>. The energy tolerance permits at most <strong>0.000416</strong>. Losing even one direction is too expensive, so the sorted dimension is exactly <strong>33</strong>. The independently calculated fixed-order lower bound is <strong>38,982,644</strong>. This comparison is for the constructed, extremely dilute hydrogen array at 1 µEh total error. A simple sum of isolated-fragment energies already achieves the scalar energy target there. <a href="evidence/Supporting_Information.pdf#page=2">Derivation of the Gram bound, SI S1</a> · <a href="reproduce.html">Replay the rational checks</a></p>
+<h2>Which kinds of creativity can we see in the work?</h2>
+<table>
+<thead>
+<tr>
+  <th>Scientific move</th>
+  <th>Evidence a reader can inspect</th>
+  <th>A test that could have overturned it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Connect two subjects</td>
+  <td>The gap inequality turns quantum compression's discarded weight into an energy condition with units and explicit constants.</td>
+  <td>Close the gap or increase total coupling until the bound loses predictive power.</td>
+</tr>
+<tr>
+  <td>Change the representation</td>
+  <td>Sorting collapses exponentially many binary arrangements into linearly many reference products. The Gram calculation checks how many directions can actually be discarded.</td>
+  <td>Keep the site order fixed, or make the two local states parallel so the second letter contributes no new direction.</td>
+</tr>
+<tr>
+  <td>Use a failure to tighten the claim</td>
+  <td>In a separated H₂/HeH⁺ example, giving one electron to the other fragment lowers the energy by <strong>11.525 millihartree</strong>. The theorem therefore calls for a charge-sector check.</td>
+  <td>Solve the charged sectors alongside the nominal neutral product. Large spacing by itself does not decide the ground occupation.</td>
+</tr>
+<tr>
+  <td>Ask what another molecule preserves</td>
+  <td>In methane, three equivalent moving bonds allow both a measure of distortion size and a signed product of the three length changes. The signed product distinguishes two distortions of equal size.</td>
+  <td>Omit both terms involving the signed product and refit using the same five energies. On 20 other geometries the worst error rose from <strong>0.01648</strong> to <strong>219.73 µEh</strong>. A conventional fit using the same invariant terms exactly ties the candidate.</td>
+</tr>
+</tbody>
+</table>
+<p>The methane example is a separate use of symmetry in a bonded molecule. For a new molecule, identify which coordinates its symmetry interchanges, check that the target electronic state stays isolated, and fit and test new coefficients. As a transfer challenge, label one of the three equivalent atoms as a different element. Which permutations still preserve the Hamiltonian? Which terms should now be allowed in the energy fit? <a href="evidence/Manuscript.pdf#page=3">Methane equations and evidence</a> · <a href="lab.py">Try the local lab</a></p>
+<h2>What the historical record establishes</h2>
+<p>The original brief asked for competing scientific roles, independent tests, proof attempts, prior-art checks and explicit failures. The follow-up instructions specifically requested corrected MBE2 and direct Lanczos controls, tighter tolerances and transfer to bonded molecules. The versioned research charter assigned a coordinator, two discovery specialists and an evaluator who controlled the protected tests. The archive preserves outcomes and reviewer corrections. These records support the scientific connections described above; they do not establish which analogy first occurred to an individual or whether a particular prompt caused the discovery. <a href="project-charter.html">Original brief</a> · <a href="discovery-prompts.html">Verbatim follow-ups and their provenance</a> · <a href="organization.html">Organization and handoffs</a></p>
+<p>To repeat the <strong>approach</strong> on a new problem, the teaching prompts turn the documented roles into explicit instructions. Give the theory lead a candidate analogy, the numerical lead a conventional control, and the evaluator a fresh case likely to break the analogy. Specify in advance which observation will settle the comparison. On the six new five- and six-H₂ arrays, the fragment method met 1 µEh on only two and optimized bare MBE2 was faster on both. Keeping that result in the record is what lets the next team tell a useful mathematical principle from a claim of general solver speed. <a href="prompts.html">Reconstructed role prompts</a> · <a href="evidence/Source_and_Data.zip">Original source and tests</a></p>
+</main>
+<footer><a href="./">Return to the lesson</a><a href="discovery-method.md" download>Download Markdown source</a></footer>
+</body></html>

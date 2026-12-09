@@ -93,7 +93,7 @@ async function addVideoChapters() {
   const list = document.getElementById("chapter-list");
   const video = document.getElementById("lecture");
   const status = document.getElementById("seek-status");
-  const response = await fetch("media/chapters.json");
+  const response = await fetch("media/chapters.json?v=rank-proof");
   if (!response.ok) return;
   const chapters = await response.json();
   const links = [];

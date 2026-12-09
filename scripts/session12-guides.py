@@ -6,10 +6,18 @@ import mistune
 
 ROOT = Path(__file__).resolve().parents[1]
 LESSON = ROOT / "web/lesson-12"
-GUIDES = ("prompts", "organization", "reproduce", "project-charter", "novelty", "discovery-prompts")
+GUIDES = ("prompts", "organization", "reproduce", "project-charter", "novelty", "discovery-prompts",
+          "algorithm", "discovery-method")
 markdown = mistune.create_markdown(escape=True, plugins=["table", "url"])
 for slug in GUIDES:
     source = (LESSON / f"{slug}.md").read_text(encoding="utf-8")
+    if slug == "algorithm":
+        graph = (LESSON / "algorithm.mmd").read_text(encoding="utf-8").rstrip()
+        fence = f"```mermaid\n{graph}\n```"
+        if source.count(fence) != 1:
+            raise ValueError("The flowchart in algorithm.md must match algorithm.mmd")
+        source = source.replace(fence, "![Flowchart of the physical checks, the fixed-order bound "
+                                "and the exact-rank decision in sorted coordinates.](algorithm.svg)")
     title = escape(next(line[2:] for line in source.splitlines() if line.startswith("# ")))
     article = markdown(source)
     for page in GUIDES:

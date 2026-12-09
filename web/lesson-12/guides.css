@@ -6,3 +6,4 @@ main{max-width:52rem;margin:auto;padding:clamp(1.3rem,5vw,3rem) clamp(1.2rem,5vw
 h1,h2,h3{font-family:Georgia,serif;line-height:1.16;letter-spacing:-.02em}h1{font-size:clamp(2.1rem,5.3vw,3.3rem);margin:.25em 0 .6em}h2{font-size:1.67rem;margin:1.7em 0 .65em}h3{font-size:1.27rem}li{margin:.35em 0}
 pre{font: .9rem/1.55 ui-monospace,Consolas,monospace;border-left:3px solid var(--accent);background:#eaf1ed;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:ui-monospace,Consolas,monospace}table{width:100%;border-collapse:collapse;font-size:.94rem}td,th{border-bottom:1px solid var(--line);padding:.4em;text-align:left;vertical-align:top}
 blockquote{border-left:2px solid var(--line);margin-left:0;padding-left:1em}footer{border-top:1px solid var(--line);font-size:.92rem}
+main img{display:block;max-width:100%;height:auto;margin:1rem auto}

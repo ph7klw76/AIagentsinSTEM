@@ -86,10 +86,14 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 
 ## Session 12 · Sorting quantum states
 
-[Watch Session 12 and try the interactive demonstrations](https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/). Follow short and stretched hydrogen dimers, try a symmetry argument in methane, then compare the costs of certifying a field scan. The film is hosted with the course. English captions and a transcript accompany it.
+[Watch the revised Session 12 film](https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/#film). Why would even the best 32 directions fail? The film walks through the proof, tests the conditions for transferring it to another molecule and traces the questions that guided the discovery. [Download the captioned MP4](https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/media/session12.mp4?v=rank-proof) · [Read the transcript](web/lesson-12/media/transcript.txt)
 
 **What is novel?** We prove when relabeling molecular orbitals changes the minimum size of one reusable electronic state space from exponential to polynomial at the same guaranteed total-energy accuracy. For 32 sufficiently dilute H₂ molecules in STO-3G, fixed site labels require **at least 38,982,644 directions**; sorting by observed bond type requires **exactly 33** at **1 µEh on every allowed geometry**. The lower bound rules out every 32-dimensional sorted space. The proof requires stable fragment charges, a gap and uniformly small total interaction. A general runtime advantage for bonded molecules remains open. [Novelty, prior work and physical limits](web/lesson-12/novelty.md)
 
 **Which prompts produced the study?** Start with the [original master prompt](web/lesson-12/project-charter.md) and the [verbatim research directions that followed it](web/lesson-12/discovery-prompts.md). The latter document also includes a clearly labeled, copy-ready assignment for a new team. [Reusable role prompts](web/lesson-12/prompts.md) · [Research organization](web/lesson-12/organization.md)
+
+**How does the algorithm work?** Trace one short/stretched input through the orbital permutation, the physical checks and the test for whether a smaller space must fail. [Programmer’s flowchart and pseudocode](web/lesson-12/algorithm.md) · [Editable Mermaid source](web/lesson-12/algorithm.mmd)
+
+**What kind of creativity can we document?** The research record shows a change of question, a connection to quantum source coding and change-point detection, and a proof strengthened after review. It also records a charge-transfer counterexample that limits where the construction works. [Analogies, creative decisions and evidence](web/lesson-12/discovery-method.md)
 
 [Reproduce the experiments](web/lesson-12/reproduce.md) · [Editable video sources](content/session-12/video/) · [Research manuscript](web/lesson-12/evidence/Manuscript.pdf)
