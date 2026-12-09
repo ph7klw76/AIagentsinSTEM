@@ -96,4 +96,6 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 
 **What kind of creativity can we document?** The research record shows a change of question, a connection to quantum source coding and change-point detection, and a proof strengthened after review. It also records a charge-transfer counterexample that limits where the construction works. [Analogies, creative decisions and evidence](web/lesson-12/discovery-method.md)
 
-[Reproduce the experiments](web/lesson-12/reproduce.md) · [Editable video sources](content/session-12/video/) · [Research manuscript](web/lesson-12/evidence/Manuscript.pdf)
+[Reproduce the experiments](web/lesson-12/reproduce.md) · [Editable video sources](content/session-12/video/)
+
+**Revised manuscript and supporting information.** The revision distinguishes the certified trimer spacing of 2 raised to the 70th power bohr from a new 270-bohr control, corrects the derivation of an overlap bound and provides the numerical inputs for the field certificates. [Research article (PDF)](web/lesson-12/evidence/Manuscript.pdf) · [Editable article (Word)](web/lesson-12/evidence/Manuscript.docx) · [Supporting information (PDF)](web/lesson-12/evidence/Supporting_Information.pdf) · [Response and reproducible revision files](content/session-12/manuscript-revision/)
