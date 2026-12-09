@@ -90,6 +90,18 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 
 **What is novel?** We prove when relabeling molecular orbitals changes the minimum size of one reusable electronic state space from exponential to polynomial at the same guaranteed total-energy accuracy. For 32 sufficiently dilute H₂ molecules in STO-3G, fixed site labels require **at least 38,982,644 directions**; sorting by observed bond type requires **exactly 33** at **1 µEh on every allowed geometry**. The lower bound rules out every 32-dimensional sorted space. The proof requires stable fragment charges, a gap and uniformly small total interaction. A general runtime advantage for bonded molecules remains open. [Novelty, prior work and physical limits](web/lesson-12/novelty.md)
 
+### Larger basis sets and different molecules
+
+The shared electronic-space method worked in **cc-pVTZ**, a triple-zeta orbital basis. For each molecule, the solver computes correlated wave functions at a few training geometries. At a new geometry it recalculates the molecular Hamiltonian and finds its lowest energy in the space spanned by those training states. Each molecule supplies its own states.
+
+| Orbital basis | Molecule and calculation | Evidence against full configuration interaction (FCI) in the same basis |
+|---|---|---|
+| cc-pVTZ | Three-electron He₂⁺, shared electronic space | Five states represented a 10,584-determinant problem. All 64 held bond lengths were within 0.001 µEh of FCI. |
+| cc-pVTZ | Four-electron BeH⁺, H₄ and He + H₂, shared electronic spaces | Three to nine anchors per region sufficed on 320/320 fresh geometries. The largest error was 0.195 µEh on near-square H₄. He + H₂ was a new composition. |
+| cc-pVQZ | Stretched H₂, scalar energy interpolation | In this larger quadruple-zeta basis, a quartic fit to five FCI energies passed 12/12 held bond lengths with a worst error of about 0.00122 µEh. Electronic wave-function projection in cc-pVQZ remains untested in these benchmarks. |
+
+The exact minimum of 33 directions belongs to the specified dilute STO-3G fragment array. The larger-basis results establish what sufficed at the sampled geometries. [Illustrated course section](https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/#basis-transfer) · [Research article §7](web/lesson-12/evidence/Manuscript.pdf) · [Supporting information S7](web/lesson-12/evidence/Supporting_Information.pdf) · [Data and replay instructions](content/session-12/manuscript-revision/#triple-zeta-transfer-revision)
+
 **Which prompts produced the study?** Start with the [original master prompt](web/lesson-12/project-charter.md) and the [verbatim research directions that followed it](web/lesson-12/discovery-prompts.md). The latter document also includes a clearly labeled, copy-ready assignment for a new team. [Reusable role prompts](web/lesson-12/prompts.md) · [Research organization](web/lesson-12/organization.md)
 
 **How does the algorithm work?** Trace one short/stretched input through the orbital permutation, the physical checks and the test for whether a smaller space must fail. [Programmer’s flowchart and pseudocode](web/lesson-12/algorithm.md) · [Editable Mermaid source](web/lesson-12/algorithm.mmd)
@@ -97,7 +109,5 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 **What kind of creativity can we document?** The research record shows a change of question, a connection to quantum source coding and change-point detection, and a proof strengthened after review. It also records a charge-transfer counterexample that limits where the construction works. [Analogies, creative decisions and evidence](web/lesson-12/discovery-method.md)
 
 [Reproduce the experiments](web/lesson-12/reproduce.md) · [Editable video sources](content/session-12/video/)
-
-**Triple-zeta transfer in the revised manuscript (§7; SI S7).** Molecule-specific shared electronic spaces reached the 1 µEh target on 320 fresh BeH⁺, H₄ and He + H₂ geometries in cc-pVTZ. A separate five-state He₂⁺ example passed 64/64. The exact dimension of 33 remains specific to the original STO-3G fragment array. [Transfer evidence and replay instructions](content/session-12/manuscript-revision/#triple-zeta-transfer-revision)
 
 **Earlier review corrections retained.** The revision distinguishes the certified trimer spacing of 2 raised to the 70th power bohr from a new 270-bohr control, corrects the derivation of an overlap bound and provides the numerical inputs for the field certificates. [Research article (PDF)](web/lesson-12/evidence/Manuscript.pdf) · [Editable article (Word)](web/lesson-12/evidence/Manuscript.docx) · [Supporting information (PDF)](web/lesson-12/evidence/Supporting_Information.pdf) · [Response and reproducible revision files](content/session-12/manuscript-revision/)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="A visual introduction to electronic ground states, orbital coordinates and a reproducible test of when sorting molecular fragments reduces the size of a shared quantum basis.">
+  <meta name="description" content="Explore the 33-state fragment theorem, shared electronic spaces for different molecules in cc-pVTZ, and a separate quadruple-zeta energy test on stretched hydrogen.">
   <title>One basis for many molecules · Session 12 · AI Agents in STEM</title>
   <link rel="stylesheet" href="style.css">
   <script src="lesson.js" defer></script>
@@ -18,7 +18,7 @@
   <div class="actions"><a class="button" href="#film">Watch the lesson <span aria-hidden="true">▶</span></a><a class="text-link" href="#sort">Try the sorting experiment ↓</a></div></div>
   <figure class="hero-figure"><img src="bond-order.svg" alt="Four labelled hydrogen pairs in site order and after sorting. Sites 1 and 4 have short bonds, sites 2 and 3 have stretched bonds. Only the labels’ order changes."><figcaption>Two descriptions of the same four H₂ molecules. Each pair of dots represents two hydrogen nuclei.</figcaption></figure>
 </div></div>
-<nav class="contents" aria-label="Lesson sections"><div class="wrap"><a href="#film">Video</a><a href="#energy">Energy</a><a href="#sort">Sorting</a><a href="#chemistry">Chemical examples</a><a href="#research">Research team</a><a href="#replay">Reproduce</a></div></nav>
+<nav class="contents" aria-label="Lesson sections"><div class="wrap"><a href="#film">Video</a><a href="#energy">Energy</a><a href="#sort">Sorting</a><a href="#chemistry">Chemical examples</a><a href="#basis-transfer">Larger bases and other molecules</a><a href="#research">Research team</a><a href="#replay">Reproduce</a></div></nav>
 <div class="reading">
 <section id="film" class="section">
   <p class="kicker">Watch · Revised film</p><h2>Why does the 33rd direction matter?</h2>
@@ -91,6 +91,18 @@
   <details><summary>Read the certificate as an energy interval</summary><p>For a normalized trial state, let <i>e</i> be its average energy and <i>σ</i> = ‖<i>Hψ</i> − <i>eψ</i>‖ its residual, a measure of how well it obeys the eigenvalue equation. Suppose a verified lower bound β on the second level satisfies β &gt; <i>e</i>. Temple’s inequality gives</p><p class="eq-line"><i>e</i> − σ²/(β − <i>e</i>) ≤ <i>E</i>₀ ≤ <i>e</i>.</p><p>The upper limit comes from the trial energy. A small residual and a well-separated next level squeeze the lower limit toward it. A small residual alone can also describe an excited state.</p></details>
   <p>The revised method was tested on five fresh systems. For 1,024 field queries, the complete audited cost was about <strong>59 versus 77 ms</strong> for the H₃ radical and <strong>14 versus 37 ms</strong> for stretched H₄, compared with a conventional certified approach. Three other cases had closely overlapping timing ranges. When only tested point predictions were required, conventional predictors were faster in all five.</p>
   <figure class="paper-figure"><a href="evidence/fig3_field.png"><img loading="lazy" src="evidence/fig3_field.png" alt="Two of five field systems show a clear reduction in verified cost with the endpoint method. Timing ranges cross equal performance for the other three." width="2882" height="1350"></a><figcaption><strong>Figure 3.</strong> Both timing methods include preparation, fitting, verification, and queries. The bars show observed component variability. <a href="evidence/fig3_field.png">Enlarge figure</a>.</figcaption></figure>
+</section>
+<section id="basis-transfer" class="section">
+  <h2>Does the method work in a larger basis and on a different molecule?</h2>
+  <p><strong>Yes, on the molecules tested in cc-pVTZ.</strong> An orbital basis gives a calculation building blocks for describing where electrons can be. The triple-zeta basis, cc-pVTZ, gives that description more flexibility than the minimal STO-3G basis. From this larger calculation, the solver saves a few many-electron wave functions at selected geometries. When a bond moves, it combines those states to estimate the new energy. For a different molecule it calculates fresh training states.</p>
+  <h3>Five electronic states for a helium molecular ion</h3>
+  <p>He₂⁺ has three electrons. Its cc-pVTZ calculation included 10,584 electron configurations. Five training wave functions sufficed to predict the total energy at <strong>all 64 held bond lengths</strong> within 0.001 µEh of full configuration interaction (FCI), the reference calculation using all configurations in the same orbital basis.</p>
+  <h3>From a bonded ion to a hydrogen cluster and a helium–hydrogen complex</h3>
+  <p>After development on LiH, a four-electron solver used the same procedure on BeH⁺, H₄ and He + H₂. The helium complex was a new composition. Both the H–H bond and the distance of helium from H₂ varied. With three to nine training states per region, <strong>all 320 fresh geometries</strong> met the 1 µEh target without falling back to direct FCI. The largest error was 0.195 µEh on near-square H₄.</p>
+  <figure class="paper-figure"><a href="evidence/fig4_transfer.png"><img loading="lazy" src="evidence/fig4_transfer.png" width="1609" height="626" alt="All five cc-pVTZ regions have projection errors below 1 microhartree. Projection also takes less time than direct FCI in each 64-geometry batch."></a><figcaption><strong>Figure 4.</strong> Each row covers 64 fresh geometries. The times include training, qualification and predictions. Projection beat optimized direct FCI in all three timing runs in each region. Simpler energy fits were faster in four of the five regions. <a href="evidence/fig4_transfer.png">Enlarge figure</a>.</figcaption></figure>
+  <h3>What has been tested in an even larger basis?</h3>
+  <p>For stretched H₂, a calculation in the <strong>quadruple-zeta basis, cc-pVQZ</strong>, used five FCI energies to fit an energy curve. All 12 held bond lengths between 3.88 and 4.12 bohr passed, with a largest error of about 0.00122 µEh. This test used energies alone. Shared wave-function projection at quadruple-zeta quality is still an open test.</p>
+  <p>The earlier proof of <strong>exactly 33</strong> establishes the smallest possible dimension for a specified dilute STO-3G fragment family. Here the measured anchor counts tell us how many states sufficed at the tested geometries. <a href="evidence/Manuscript.pdf">Article §7</a> · <a href="evidence/Supporting_Information.pdf">Supporting information S7</a> · <a href="evidence/Four_Electron_Transfer.zip">Four-electron data and code</a> · <a href="evidence/Triple_Zeta_Benchmark.zip">He₂⁺ and stretched H₂ data and code</a>.</p>
 </section>
 <section id="research" class="section">
   <p class="kicker">The research organization</p><h2>How could another team test a general claim?</h2>
