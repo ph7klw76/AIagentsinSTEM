@@ -1,0 +1,329 @@
+WEBVTT
+
+00:00:00.360 --> 00:00:03.539
+Imagine four hydrogen molecules in a row.
+
+00:00:03.840 --> 00:00:07.061
+Each contains two nuclei and two electrons.
+
+00:00:07.340 --> 00:00:11.713
+The nuclei in each pair can sit close together
+or farther apart.
+
+00:00:11.990 --> 00:00:13.761
+Count the bond patterns.
+
+00:00:14.040 --> 00:00:17.778
+The first molecule has two choices, the next has
+two more.
+
+00:00:18.040 --> 00:00:21.472
+Four molecules give sixteen ordered
+possibilities.
+
+00:00:21.740 --> 00:00:24.513
+If the molecules are extremely far apart,
+
+00:00:24.790 --> 00:00:28.129
+could we organize those possibilities more
+economically?
+
+00:00:28.390 --> 00:00:31.825
+Watch what happens when we group the short bonds
+together.
+
+00:00:32.090 --> 00:00:35.439
+Two short and two long bonds now share one
+label.
+
+00:00:35.740 --> 00:00:38.748
+We are sorting the labels in our calculation.
+
+00:00:39.040 --> 00:00:41.557
+The actual nuclei stay where they are.
+
+00:00:42.660 --> 00:00:46.903
+A quantum state gives probabilities for the
+outcomes of a measurement.
+
+00:00:47.190 --> 00:00:51.882
+Here is a deliberately simple example with just
+two possible energies.
+
+00:00:52.190 --> 00:00:57.407
+Assign three quarters of the probability to zero
+and one quarter to four units.
+
+00:00:57.690 --> 00:01:01.338
+Repeating the measurement gives an average of
+one unit.
+
+00:01:01.640 --> 00:01:04.940
+The general equation is the same weighted
+average.
+
+00:01:05.240 --> 00:01:09.413
+Multiply each possible energy by its
+probability, then add.
+
+00:01:09.690 --> 00:01:11.674
+The probabilities sum to one.
+
+00:01:11.940 --> 00:01:16.740
+For a molecule, the Hamiltonian is the operator
+that represents energy.
+
+00:01:17.040 --> 00:01:20.703
+The lowest possible energy is called the ground
+energy.
+
+00:01:20.990 --> 00:01:25.022
+A normalized trial state gives an average at
+least that high.
+
+00:01:26.110 --> 00:01:31.368
+A trial space is a set of electronic patterns we
+allow ourselves to mix.
+
+00:01:31.640 --> 00:01:36.120
+Imagine its best pattern as an arrow pointing
+near the true ground state.
+
+00:01:36.390 --> 00:01:41.432
+The squared projection is the fraction of
+ground-state weight the space can capture.
+
+00:01:41.740 --> 00:01:43.575
+Call the missing fraction d.
+
+00:01:43.840 --> 00:01:46.635
+Perfect alignment gives zero missing weight.
+
+00:01:46.940 --> 00:01:51.248
+The gap is the energy from the ground state to
+the first excitation.
+
+00:01:51.540 --> 00:01:55.252
+If one percent of the weight must sit above a
+gap of two units,
+
+00:01:55.540 --> 00:01:59.081
+the excess energy is at least two hundredths of
+a unit.
+
+00:01:59.390 --> 00:02:02.142
+That is our bridge from physics to geometry.
+
+00:02:02.440 --> 00:02:08.285
+A sufficiently accurate trial space has to
+capture most of every relevant ground state.
+
+00:02:08.590 --> 00:02:13.283
+Weak interactions enter the full bound through a
+separate, explicit allowance.
+
+00:02:14.360 --> 00:02:17.688
+Now give every fragment two possible bond
+lengths.
+
+00:02:17.990 --> 00:02:22.805
+In a fixed order, one shared space has to fit
+every independent choice.
+
+00:02:23.090 --> 00:02:28.222
+A local overlap tells us how distinguishable the
+two electronic patterns are.
+
+00:02:28.490 --> 00:02:33.242
+For these hydrogen bonds the overlap is about
+zero point eight two six.
+
+00:02:33.540 --> 00:02:42.455
+The entropy of the optimal mixture gives about
+zero point four two seven bits per fragment in
+the leading logarithm of the required dimension.
+
+00:02:42.740 --> 00:02:46.153
+In the sorted order, count how many bonds are
+long.
+
+00:02:46.440 --> 00:02:50.676
+With thirty-two molecules that count runs from
+zero to thirty-two.
+
+00:02:50.940 --> 00:02:53.308
+There are thirty-three possible counts.
+
+00:02:53.590 --> 00:02:57.750
+The proof gives at least thirty-eight million
+directions in the fixed chart,
+
+00:02:58.040 --> 00:03:03.053
+and exactly thirty-three after sorting, at one
+microhartree total error.
+
+00:03:03.340 --> 00:03:07.756
+A microhartree is one millionth of a hartree, a
+unit of energy.
+
+00:03:08.040 --> 00:03:09.425
+Here is the catch.
+
+00:03:09.690 --> 00:03:14.884
+The proven sufficient spacing at this size
+exceeds ten to the twenty-fourth bohr.
+
+00:03:15.190 --> 00:03:18.262
+These molecules are extraordinarily isolated.
+
+00:03:18.540 --> 00:03:21.153
+The number measures a reusable space.
+
+00:03:21.440 --> 00:03:25.003
+Summing isolated fragment energies is already
+cheap.
+
+00:03:26.110 --> 00:03:29.161
+Methane has one carbon and four hydrogens.
+
+00:03:29.440 --> 00:03:31.936
+Keep one bond and all angles fixed.
+
+00:03:32.240 --> 00:03:35.593
+Stretch three bonds while keeping their mean
+length unchanged.
+
+00:03:35.890 --> 00:03:39.282
+One pattern lengthens a single bond and shortens
+two.
+
+00:03:39.590 --> 00:03:41.509
+Reverse all three changes.
+
+00:03:41.790 --> 00:03:45.005
+Their mean squared change, called u, stays the
+same.
+
+00:03:45.290 --> 00:03:48.245
+Multiply the three signed changes to get v.
+
+00:03:48.540 --> 00:03:49.915
+Its sign flips.
+
+00:03:50.190 --> 00:03:55.725
+Both quantities stay unchanged when we exchange
+labels of identical hydrogens.
+
+00:03:55.990 --> 00:03:59.872
+Together they preserve information a radius
+alone loses.
+
+00:04:00.140 --> 00:04:03.809
+Symmetry leaves five polynomial terms through
+fifth order.
+
+00:04:04.090 --> 00:04:07.653
+Five reference energies determine their
+coefficients.
+
+00:04:07.940 --> 00:04:14.713
+On twenty other geometries the largest error was
+zero point zero one six five microhartree.
+
+00:04:14.990 --> 00:04:21.729
+Using the radius alone with those same five
+energies missed by about two hundred and twenty
+microhartree.
+
+00:04:21.990 --> 00:04:27.301
+A conventional fit using both invariants gives
+exactly the same result.
+
+00:04:27.590 --> 00:04:31.652
+The methane test covers these points on one
+distortion plane.
+
+00:04:32.760 --> 00:04:35.960
+Apply an electric field along a fixed direction.
+
+00:04:36.240 --> 00:04:43.987
+In the chosen finite basis the Hamiltonian is a
+base matrix plus the field strength times a
+response matrix.
+
+00:04:44.290 --> 00:04:47.661
+A few exact electronic solves anchor the curve.
+
+00:04:47.940 --> 00:04:51.747
+A spectral bound checks the error between
+anchors as well.
+
+00:04:52.040 --> 00:04:55.325
+That is a stronger task than testing a few
+points.
+
+00:04:55.590 --> 00:04:59.409
+For one thousand and twenty-four predictions,
+the audited cost
+
+00:04:59.690 --> 00:05:04.789
+on the hydrogen radical fell from about seventy-
+seven to fifty-nine milliseconds.
+
+00:05:05.090 --> 00:05:09.762
+On stretched four-atom hydrogen it fell from
+thirty-seven to fourteen.
+
+00:05:10.040 --> 00:05:13.478
+On the other three systems timing ranges
+overlapped.
+
+00:05:13.740 --> 00:05:19.963
+On all five, conventional point predictors were
+faster when only point accuracy was required.
+
+00:05:20.240 --> 00:05:23.141
+Specify the job before comparing the clocks.
+
+00:05:24.210 --> 00:05:29.460
+The proposing group chooses a representation and
+states a falsifiable claim.
+
+00:05:29.740 --> 00:05:35.950
+A different evaluator seals the test molecules,
+tolerance and baseline before seeing scores.
+
+00:05:36.240 --> 00:05:41.437
+Run both routes at the same total-energy error
+and count setup, training and checking.
+
+00:05:41.740 --> 00:05:42.997
+Keep the misses.
+
+00:05:43.290 --> 00:05:49.485
+A failed charge-transfer check can invalidate a
+fragment picture even at large separation.
+
+00:05:49.790 --> 00:05:54.675
+To transfer the idea, ask what could be
+exchanged without changing the energy.
+
+00:05:54.940 --> 00:05:58.225
+For symmetric bonds, test the allowed
+invariants.
+
+00:05:58.490 --> 00:06:03.631
+For fragment libraries, check charge stability,
+the gap and the total interaction.
+
+00:06:03.940 --> 00:06:10.276
+You can rerun the rank calculation, refit
+methane and inspect the field timings in this
+lesson.
+
+00:06:10.540 --> 00:06:15.617
+The scientific result is knowing which
+restrictions buy a smaller calculation,
+
+00:06:15.890 --> 00:06:18.642
+and having a test that can tell when they fail.

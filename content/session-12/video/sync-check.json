@@ -1,0 +1,56 @@
+{
+  "mp4SHA256": "de800a2e296350d4289298a48d8633276637c14675756527db721c0b21245ac9",
+  "captionCues": 87,
+  "canonicalWords": 859,
+  "checks": [
+    {
+      "chapter": "puzzle",
+      "timeSeconds": 13.9,
+      "meanAbsoluteRGBError": 1.477,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9409
+    },
+    {
+      "chapter": "state",
+      "timeSeconds": 54.1,
+      "meanAbsoluteRGBError": 1.586,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9803
+    },
+    {
+      "chapter": "gap",
+      "timeSeconds": 98.3,
+      "meanAbsoluteRGBError": 1.577,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9848
+    },
+    {
+      "chapter": "sorting",
+      "timeSeconds": 150.4,
+      "meanAbsoluteRGBError": 1.593,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9875
+    },
+    {
+      "chapter": "methane",
+      "timeSeconds": 217.8,
+      "meanAbsoluteRGBError": 1.543,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.995
+    },
+    {
+      "chapter": "field",
+      "timeSeconds": 286.2,
+      "meanAbsoluteRGBError": 1.629,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9964
+    },
+    {
+      "chapter": "transfer",
+      "timeSeconds": 338.15,
+      "meanAbsoluteRGBError": 1.722,
+      "audioLagMilliseconds": 0.0,
+      "audioCorrelation": 0.9943
+    }
+  ]
+}

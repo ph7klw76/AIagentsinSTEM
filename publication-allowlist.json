@@ -52,6 +52,14 @@
     "web/lesson-11/nitrogen/nitrogen.mp4": {
       "reason": "Finished course-hosted section 11 nitrogen lecture.",
       "maxFileBytes": 15000000
+    },
+    "web/lesson-12/media/session12.mp4": {
+      "maxFileBytes": 25000000,
+      "reason": "Finished course-hosted Session 12 teaching film with English narration and companion captions."
+    },
+    "web/lesson-12/evidence/Source_and_Data.zip": {
+      "maxFileBytes": 16000000,
+      "reason": "Versioned source, proof scripts, datasets and manuscript bundle for reproducing the Session 12 results."
     }
   }
 }

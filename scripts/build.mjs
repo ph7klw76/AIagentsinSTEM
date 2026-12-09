@@ -22,6 +22,10 @@ await fs.cp('web/lesson-10',`${output}/lesson-10`,{recursive:true});
 await buildSwarm(context,output);
 await buildFrozen(context,output);
 await buildQuantum(context,output);
+await fs.cp('web/lesson-12', `${output}/lesson-12`, {
+  recursive:true,
+  filter: source => !source.endsWith('__pycache__')
+});
 await fs.mkdir(`${output}/resources`,{recursive:true});
 await fs.copyFile(`web/${paper}`,`${output}/${paper}`);
 await fs.copyFile('course.config.json',`${output}/course.config.json`);

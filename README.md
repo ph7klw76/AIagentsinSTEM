@@ -83,3 +83,9 @@ Section 9 YouTube source: https://youtu.be/XlVUdMu1Ueg. The uploaded MP4 remains
 ![Discovery workflow from specialist assignments through independent evaluation, release decisions and round-to-round skill revision](web/lesson-11/discovery-workflow.svg)
 
 [Open the workflow with its nitrogen example and text description](https://ph7klw76.github.io/AIagentsinSTEM/lesson-11/#workflow).
+
+## Session 12 · Sorting quantum states
+
+[Watch Session 12 and try the interactive demonstrations](https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/). Follow short and stretched hydrogen dimers, try a symmetry argument in methane, then compare the costs of certifying a field scan. The film is hosted with the course. English captions and a transcript accompany it.
+
+[Master prompts](web/lesson-12/prompts.md) · [Research organization](web/lesson-12/organization.md) · [Reproduce the experiments](web/lesson-12/reproduce.md) · [Editable video sources](content/session-12/video/) · [Research manuscript](web/lesson-12/evidence/Manuscript.pdf)

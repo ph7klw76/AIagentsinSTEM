@@ -10,3 +10,6 @@
 *.zip binary
 *.png binary
 *.jpg binary
+*.mp4 binary
+*.pdf binary
+*.vtt text eol=lf
