@@ -50,9 +50,10 @@ try {
     const page=await browser.newPage({viewport});
     const errors=[];
     page.on('pageerror',err=>errors.push(err.message));
-    const response=await page.goto(url,{waitUntil:'networkidle',timeout:60000});
+    const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
     assert.equal(response.status(),200);
     assert.equal(await page.locator('h1').count(),1);
+    await page.locator('#sites button').first().waitFor({state:'visible'});
     const layout=await page.evaluate(()=>({vw:innerWidth,width:document.documentElement.scrollWidth}));
     assert(layout.width<=layout.vw+1,JSON.stringify(layout));
     await page.locator('#weight').press('End');

@@ -1,0 +1,64 @@
+{
+  "contexts": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 840
+      },
+      "media": {
+        "duration": 379.35,
+        "width": 1280,
+        "height": 720,
+        "frames": 23,
+        "source": "https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/media/session12.mp4"
+      },
+      "frameHashes": [
+        "78fbecae7fc5c88ec616fdf9cf4746ec8d5c216c4dde5b290ad9ae82604b5848",
+        "5621ea1179d143e4f8321f35e8691a012a72383de88993df906ee908a60809ec"
+      ],
+      "captions": {
+        "count": 87,
+        "lang": "en"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "media": {
+        "duration": 379.35,
+        "width": 1280,
+        "height": 720,
+        "frames": 23,
+        "source": "https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/media/session12.mp4"
+      },
+      "frameHashes": [
+        "78fbecae7fc5c88ec616fdf9cf4746ec8d5c216c4dde5b290ad9ae82604b5848",
+        "5621ea1179d143e4f8321f35e8691a012a72383de88993df906ee908a60809ec"
+      ],
+      "captions": {
+        "count": 87,
+        "lang": "en"
+      }
+    }
+  ],
+  "documents": [
+    "prompts",
+    "organization",
+    "reproduce",
+    "project-charter"
+  ],
+  "byteChecks": {
+    "media/session12.mp4": "de800a2e296350d4289298a48d8633276637c14675756527db721c0b21245ac9",
+    "media/session12.vtt": "6cde3c5658e3ba20c6a48ae9fdede42d4c52b74a3e7797b633bef4650057d90b",
+    "lab.py": "db752da5dda942dcead2c7e4424465ba5ef1cf6c3f2139e9e389c6e15ce49768",
+    "evidence/Source_and_Data.zip": "16101f65d049b1c743ad8a2d40535ca57a9c879fa43565b0ec75325a1e49be35",
+    "evidence/Manuscript.pdf": "5882bda85f7523ce7584d3cc99e2e40dbbe04a65c680c1783753356249504b53"
+  },
+  "url": "https://ph7klw76.github.io/AIagentsinSTEM/lesson-12/",
+  "checkedAt": "2026-12-09T09:32:50.554091+00:00",
+  "verifiedDeploymentRevision": "784864b9fe78e9f647517bef0807e1d76e4dd59b",
+  "deploymentRun": "https://github.com/ph7klw76/AIagentsinSTEM/actions/runs/48269278133",
+  "method": "Playwright with headless Microsoft Edge; two viewport sizes; real playback, methane chapter seek, seven chapter controls, English cues, two decoded frames compared with the local edition and public download hashes; DOM readiness."
+}
