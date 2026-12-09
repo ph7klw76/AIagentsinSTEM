@@ -122,7 +122,8 @@ try {
   }
   for(const file of ['media/session12.mp4','media/session12.vtt','media/chapters.json','media/transcript.txt','media/poster.jpg',
                       'algorithm.mmd','algorithm.svg','lab.py','evidence/Source_and_Data.zip','evidence/Manuscript.pdf',
-                      'evidence/Manuscript.docx','evidence/Supporting_Information.pdf']){
+                      'evidence/Manuscript.docx','evidence/Supporting_Information.pdf',
+                      'evidence/Triple_Zeta_Benchmark.zip','evidence/Four_Electron_Transfer.zip']){
     const href=new URL(file.startsWith('media/')?file+'?v=rank-proof':file,url).href;
     const resp=await ctx.request.get(href,{timeout:120000});assert.equal(resp.status(),200);
     const downloaded=await resp.body();

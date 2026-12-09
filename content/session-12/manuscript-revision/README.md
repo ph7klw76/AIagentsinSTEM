@@ -2,6 +2,22 @@
 
 [Revised article (PDF)](../../../web/lesson-12/evidence/Manuscript.pdf) · [Editable article (Word)](../../../web/lesson-12/evidence/Manuscript.docx) · [Revised supporting information (PDF)](../../../web/lesson-12/evidence/Supporting_Information.pdf)
 
+## Triple-zeta transfer revision
+
+Article §7 and SI S7 report two tests of shared electronic spaces. Five independent He₂⁺ states reproduced 64 cc-pVTZ energies within 0.001 µEh. On five four-electron panels, one projection procedure with molecule-specific anchors met 1 µEh on 320/320 fresh geometries without direct-FCI fallback. The three-repeat timings favor projection over direct FCI on all five 64-query batches. Other qualifying fits were faster in four of them. The exact minimum of 33 remains the proven STO-3G binary-array result.
+
+| Reproduction package | Contents | SHA-256 |
+|---|---|---|
+| [Triple-zeta benchmark](../../../web/lesson-12/evidence/Triple_Zeta_Benchmark.zip) | He₂⁺ projected Hamiltonian, 64 FCI references, exterior challenges | `92de30667667789b86ccb50f106cc328d62416900effb2ba9c8e4ea32eeb7526` |
+| [Four-electron transfer](../../../web/lesson-12/evidence/Four_Electron_Transfer.zip) | Solver, frozen protocols, initial failure and repair, energies, timings and independent audits | `e47be232bda44eeb86c436c8ccb68811912dcaa813c2fc4c4b4b06e4bf616768` |
+
+Read the [transfer methods and results](transfer_si.md). The [pinned evidence commit](https://github.com/ph7klw76/AIagentsinSTEM/commit/664c030bb8b128af4792da337286ffce4cd3a08d) preserves both archives. To replay the four-electron accuracy audit after extracting the ZIP, run the following from its `four-electron-transfer` folder. For a fresh calculation see its `REPRODUCE.md`; the two commands below rescore the recorded energies.
+
+~~~sh
+python evaluation/audit.py --out initial-replay.json
+python evaluation/audit_followup.py --out followup-replay.json
+~~~
+
 ## What changed after scientific review?
 
 | Review finding | Revision and evidence |
@@ -35,7 +51,7 @@ The first scientific check recomputes the finite rank, methane fits and field-co
 
 ## Rebuild the papers
 
-Use a fresh extraction of the original archive. Copy the four files `main.md`, `rank_si.md`, `energy_si.md` and `methods_si.md` from this revision over the files of the same names in `original/paper/`. That directory contains the vector figures, raster versions for Word, and both document builders. The PDF builder assembles the three SI sources in the order S1–S6.
+Use a fresh extraction of the original archive. Copy `main.md`, `rank_si.md`, `energy_si.md`, `methods_si.md`, `transfer_si.md` and `build_paper.py` from this revision to `original/paper/`. Copy the supplied Figure 4 PDF and PNG from this revision’s `figures/` to `original/paper/figures/`, alongside the original figures. Alternatively, with Matplotlib installed and the four-electron ZIP downloaded, run `python plot_transfer.py Four_Electron_Transfer.zip original/paper/figures` to regenerate Figure 4 from the timing and accuracy records. The revised builder assembles S1–S7.
 
 Use Pandoc 3.9 and the Typst Python package 0.15.2 for the PDFs. Put Pandoc on the executable path or set the `PANDOC` environment variable to its executable. The Word builder additionally uses python-docx and lxml. Run from the revision directory and replace the final `--pandoc` argument with the installed executable's path.
 

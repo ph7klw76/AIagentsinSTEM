@@ -19,6 +19,10 @@ The smallest eigenvalue of that matrix is at least κ = (1 − *s*)/(1 + *s*). G
 
 In energy units the gap is at least 2,600 µEh, and each variational minimum can shift by at most 0.04 µEh under the interaction. The worst geometry for any proposed 32-dimensional space therefore costs at least `2,600 × (κ/33) − 2 × 0.04 ≥ 7.44 µEh`. With the 33 reference directions the error is at most `2 × 0.04 = 0.08 µEh` on every geometry. The target of **1 µEh** lies between those two guarantees. [Energy and projection bounds, SI §S1](evidence/Supporting_Information.pdf)
 
+## Shared spaces in a triple-zeta basis
+
+A separate cc-pVTZ test reused five independent electronic states of He₂⁺ to predict energies at 64 held bond lengths. All 64 agreed with full configuration interaction within 0.001 µEh. For BeH⁺, H₄ and He + H₂, the same four-electron projection procedure used separate molecular training states and passed 320/320 fresh geometry checks at 1 µEh. Near-square H₄ gave the largest error, 0.195 µEh. The result supports reuse across geometries and transfer of the *procedure* to other tested molecules. Proving that a space has the smallest possible dimension requires an additional lower bound. [Article §7](evidence/Manuscript.pdf) · [Supporting information S7](evidence/Supporting_Information.pdf)
+
 ## What generalizes, and where the physics enters
 
 For a fixed catalogue of distinct fragment states, the leading exponent in a fixed orbital order is determined by the maximum entropy of their local mixtures. If every site admits the same fixed number of bond types, sorting reduces the optimal dimension to the order of the number of distinct count patterns. For two types, this count is the number of fragments plus one. The finite proof above also determines the exact minimum at the stated example size.
