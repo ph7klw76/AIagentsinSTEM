@@ -1,4 +1,4 @@
-# How three mathematical analogies led to a testable molecular result
+# Three mathematical analogies in the molecular proof
 
 Imagine a shelf of hydrogen molecules. Each molecule has either a short bond (S) or a long bond (L). A chemist gives you the arrangement and asks for its lowest electronic energy. Now add a constraint: the electronic solver must draw its answer for **every** arrangement from **one shared collection of directions**. How large must that collection be? A direction is an independent way to build a trial wave function. Its count is the dimension, or rank, of the shared space.
 

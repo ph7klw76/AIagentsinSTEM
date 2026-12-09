@@ -3,6 +3,15 @@
   "sorted": 33,
   "overlap": 0.825699243,
   "rate": 0.4268859394561061,
+  "mixtureWeights": [
+    0.9128496214999999,
+    0.08715037850000001
+  ],
+  "overlapCap": 0.825699245,
+  "gramFloor": 0.09547068361744325,
+  "minMeanLoss": 0.0028930510187104015,
+  "lossBudget": 0.00041538461538461537,
+  "histogramsThreeLettersFourSites": 15,
   "methane": {
     "example": [
       [
