@@ -48,6 +48,12 @@ The exact minimum of 33 directions belongs to the specified dilute STO-3G fragme
 
 ## Proposed Lesson 13 · Ground-state geometry optimization
 
-[Research plan (PDF, 14 December 2026)](section-13/ground-state-geometry-optimization-research-plan.pdf)
+[Research plan, version 2 (PDF, 14 December 2026)](section-13/ground-state-geometry-optimization-research-plan.pdf)
 
-Can reusing correlated wavefunctions reduce the cost of finding a molecular geometry while preserving energy and force accuracy? The plan starts with an H₂ reference calculation and sets out independent tests for larger molecules. The accuracy and speed targets are goals for future experiments.
+When should a molecular optimizer reuse a correlated wavefunction, and when should it solve again? A check on H₂ shows why an accurate energy at one geometry can still give a poor estimate of the bond length.
+
+- **Pages 1–2** compare the Lesson 12 evidence with [Orbformer](https://www.nature.com/articles/s41467-026-76604-2) and explain why the reported errors measure different things.
+- **Pages 3–4** describe the proposed optimizer, the H₂ spline test and the conditions needed to bound the distance to a local minimum.
+- **Pages 5–7** define ten test systems, separate energy and geometry benchmarks, ionization tests for N₂ and controls for evaluating new methods against [existing wavefunction interpolation](https://www.nature.com/articles/s41467-025-57134-9).
+
+The comparison with Orbformer is a planned experiment. Accuracy and speed targets remain open.
