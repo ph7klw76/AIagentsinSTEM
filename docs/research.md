@@ -45,3 +45,9 @@ The exact minimum of 33 directions belongs to the specified dilute STO-3G fragme
 [Reproduce the experiments](../web/lesson-12/reproduce.md) · [Editable video sources](../content/session-12/video/)
 
 **Earlier review corrections retained.** The revision distinguishes the certified trimer spacing of 2 raised to the 70th power bohr from a new 270-bohr control, corrects the derivation of an overlap bound and provides the numerical inputs for the field certificates. [Research article (PDF)](../web/lesson-12/evidence/Manuscript.pdf) · [Editable article (Word)](../web/lesson-12/evidence/Manuscript.docx) · [Supporting information (PDF)](../web/lesson-12/evidence/Supporting_Information.pdf) · [Response and reproducible revision files](../content/session-12/manuscript-revision/)
+
+## Proposed Lesson 13 · Ground-state geometry optimization
+
+[Research plan (PDF, 14 December 2026)](section-13/ground-state-geometry-optimization-research-plan.pdf)
+
+Can reusing correlated wavefunctions reduce the cost of finding a molecular geometry while preserving energy and force accuracy? The plan starts with an H₂ reference calculation and sets out independent tests for larger molecules. The accuracy and speed targets are goals for future experiments.
